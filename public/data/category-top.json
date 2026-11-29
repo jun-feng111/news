@@ -9,7 +9,7 @@
       "category": "AI",
       "published": "2026-11-28T17:46:47.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "category": "AI",
       "published": "2026-11-28T22:28:01.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "category": "AI",
       "published": "2026-11-28T20:45:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -149,18 +149,6 @@
       "tags": []
     },
     {
-      "id": "1d5cd8806475",
-      "title": "《2026人才指数报告》解读 |从门店到产线 数据分析人才的新机会",
-      "url": "https://www.sohu.com/a/1106970776_121124379",
-      "summary": "2026年10月，制造业在招聘样本中有10,780个数据分析岗位，位居11个行业之首。批发和零售业有2,272个岗位，人才需求指数却从上一年的末位升到第一",
-      "source": "数据分析·就业分析",
-      "category": "就业",
-      "published": "2026-11-26T07:11:00.000Z",
-      "image": "https://q5.itc.cn/q_70/images03/20261127/5bb2ef6f5fb844a8a767f73d32151704.png",
-      "score": 60,
-      "tags": []
-    },
-    {
       "id": "53f8c7c568b8",
       "title": "一句自然语言，生成十几步设计流程！AMD Ross让嵌入式开发更省力",
       "url": "https://news.qq.com/rain/a/20261019A099VZ00",
@@ -171,6 +159,68 @@
       "image": "https://inews.gtimg.com/om_ls/OYcWd2y5zyo41Xu1G-FJLVFGSv-PJX3u9q17E8f0euk8cAA_330330/0",
       "score": 60,
       "tags": []
+    },
+    {
+      "id": "40f91a92f0f2",
+      "title": "调查：雇主更有针对性的招聘 明年加薪幅度趋保守",
+      "url": "https://www.zaobao.com.sg/news/singapore/story20261125-10056157",
+      "summary": "一些招聘业者发现，本地雇主对招聘和加薪持更谨慎态度， 招聘更集中在需精专技能的工作。科技类职务如网络安全、数据和人工智能工程师的需求仍强劲",
+      "source": "安全工程师·就业分析",
+      "category": "就业",
+      "published": "2026-11-25T11:57:00.000Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/408f1f19de549aa90168c720c6eb4f0553b361b6ac12b6067291df5df09a76d5",
+      "score": 60,
+      "tags": []
+    }
+  ],
+  "开发": [
+    {
+      "id": "03ebb55ff96b",
+      "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+      "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布",
+      "source": "阮一峰",
+      "category": "开发",
+      "published": "2026-11-27T00:10:30.000Z",
+      "image": "",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "6627d5b7fb11",
+      "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-11-29T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/75/cd/7563dd0ace8edabdb650fddaaf060fcd.jpg"
+    },
+    {
+      "id": "708596be54f5",
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-11-29T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/9c/35/9c1297e00755aaed61f90e728dd4f035.jpg"
+    },
+    {
+      "id": "5383cad7f86a",
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-11-29T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/10/a3/10a1ca53cfb37d17880d885936ced8a3.png"
+    },
+    {
+      "id": "b63a39fd9644",
+      "title": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+      "url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-11-29T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/90/ac/9013fe5fa8075da51d8f06f051595bac.jpg"
     }
   ],
   "社会": [
@@ -187,15 +237,15 @@
       "tags": []
     },
     {
-      "id": "73157bb906ab",
-      "title": "奖助学金陆续到账 学生需提防这五种诈骗套路",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-24/10737044.shtml",
-      "summary": "全国学生资助管理中心发布防骗提醒",
+      "id": "b0216d98f985",
+      "title": "北大探索“师生共创”：学生当CEO，跨越成果转化“死亡谷”",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-27/10738617.shtml",
+      "summary": "老师找合伙人、学校对接资源、学生推动落地 北京大学创新创业学院探索创业教育新路径",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-11-24T08:44:02.000Z",
+      "published": "2026-11-27T03:16:56.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
+      "score": 50,
       "tags": []
     },
     {
@@ -237,18 +287,6 @@
   ],
   "政策": [
     {
-      "id": "0675241e68e0",
-      "title": "大学生一人创业多人帮 石家庄市举办OPC创业服务进校园活动",
-      "url": "https://www.msn.cn/zh-cn/news/other/大学生一人创业多人帮-石家庄市举办opc创业服务进校园活动/ar-AA2iakv4",
-      "summary": "大学生一人公司怎样借助AI工具迈出创业第一步。注册公司、申请扶持，又该找谁咨询",
-      "source": "Bing·大学生创业扶持政策",
-      "category": "政策",
-      "published": "2026-11-25T07:21:00.000Z",
-      "image": "",
-      "score": 55,
-      "tags": []
-    },
-    {
       "id": "63277aad8665",
       "title": "长沙举办“向阳而生、创启湘江” 大学生创业金融服务专场活动",
       "url": "https://finance.sina.com.cn/jjxw/2026-11-23/doc-iniztwiy0456193.shtml",
@@ -268,7 +306,6 @@
       "source": "就业创业政策",
       "category": "政策",
       "published": "2026-09-18T01:57:00.000Z",
-      "image": "",
       "score": 55,
       "tags": []
     },
@@ -281,6 +318,18 @@
       "category": "政策",
       "published": "2026-11-25T12:06:00.000Z",
       "image": "https://q1.itc.cn/q_70/images03/20261126/4842d7dccc35483d88fbf62ba35d52c2.jpeg",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "df80e59ba2e6",
+      "title": "全力促进2027届高校毕业生高质量充分就业，四川这样干",
+      "url": "https://www.sc.chinanews.com.cn/shouye/2026-11-27/252665.html",
+      "summary": "11月26日，2027届全省普通高校毕业生就业创业工作会在成都召开。记者从会上了解到，我省将从政策运用、岗位开拓、培训提能、就业服务、供需适配和就业安全等六个方面狠抓落实，全力促进2027届高校毕业生",
+      "source": "Bing·大学生就业政策",
+      "category": "政策",
+      "published": "2026-11-27T00:03:00.000Z",
+      "image": "//i2.chinanews.com/thumbnailzhi44.png",
       "score": 50,
       "tags": []
     },
@@ -299,96 +348,49 @@
   ],
   "财经": [
     {
-      "id": "dbd23197131c",
-      "title": "福州海丝文旅合作再拓新圈",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739454.shtml",
+      "id": "eedef918ae80",
+      "title": "大额存单新规来了！起存门槛降到10万",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739557.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-28T14:17:08.000Z",
+      "published": "2026-11-29T05:30:50.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "910effdc817e",
-      "title": "美国媒体人：中国电动汽车何以领跑全球？",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
+      "id": "31c10afa9f22",
+      "title": "1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739541.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-28T14:01:09.000Z",
+      "published": "2026-11-29T04:16:08.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "38d33a7bb0dd",
-      "title": "高交会观察：AI技术成果迭代升级 加速场景落地",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739440.shtml",
+      "id": "88b96b5d9186",
+      "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739524.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-28T13:28:08.000Z",
+      "published": "2026-11-29T03:20:57.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "d597f60ff965",
-      "title": "福建首条直飞非洲客运航线在厦门开通",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739416.shtml",
+      "id": "df056d621c4b",
+      "title": "金观平：稳资本市场就是稳发展大局",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-28T13:07:53.000Z",
+      "published": "2026-11-29T02:04:11.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "9979c987d0ca",
-      "title": "第五届赣南脐橙国际博览会签订脐橙销售合同11.48万吨",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739394.shtml",
+      "id": "df8cfdd1ab0f",
+      "title": "前十个月物流需求向新 新动能支撑明显",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739499.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-28T12:44:29.000Z",
+      "published": "2026-11-29T01:52:14.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    }
-  ],
-  "开发": [
-    {
-      "id": "346b69107ebc",
-      "title": "技术没有按时改变世界，但有些事正在发生｜与 Werner 聊 2027 技术趋势的一小时",
-      "url": "https://www.infoq.cn/article/FBXHYmfe2kQm7gTAu4yK?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-28T12:07:43.000Z",
-      "image": "https://static001.infoq.cn/resource/image/aa/06/aa22f61a6a96f44551efac9ef3594906.jpg"
-    },
-    {
-      "id": "665bc1e03339",
-      "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
-      "url": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-28T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/e7/8a/e792335fc029cc3f64b3013777499b8a.jpg"
-    },
-    {
-      "id": "15c686ae57c1",
-      "title": "华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力",
-      "url": "https://www.infoq.cn/article/SfAOlgtjHYikEQUKrRVT?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-28T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/9f/ed/9fa92761855c3a4f0yy3cf168f5d8aed.png"
-    },
-    {
-      "id": "87fd733a6cb7",
-      "title": "Netflix将GPU可靠性视为分布式系统的问题",
-      "url": "https://www.infoq.cn/article/PdhfyXFhNVWNK5055l2H?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-28T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/9a/63/9a7cc826bf1ef06b8c74e5ec28cc9863.jpg"
-    },
-    {
-      "id": "c3a1ab9f1c78",
-      "title": "谷歌发布新一代 TPU，开发者：真正重要的不是芯片",
-      "url": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-28T08:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/9f/7c/9fd3ca1166970447bbc8e5de87b2877c.jpg"
     }
   ]
 }

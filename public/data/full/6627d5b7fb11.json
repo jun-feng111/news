@@ -1,0 +1,7 @@
+{
+  "id": "6627d5b7fb11",
+  "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+  "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&amp;utm_medium=article",
+  "contentZh": "",
+  "contentFull": "Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架。刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能。该候选版本于 2026 年 10 月 1 日发布，地址为 @qwik.dev/core@2.0.0-rc.0，距离当初的设计文章“迈向 Qwik 2.0”发布已经过去约两年零八个月。在 v1 中，Qwik 通过在渲染后的正文中穿插  和  等 HTML 注释标记来传播状态更新，以此标记组件边界以及需要更新的文本节点。这种方法强制要求进行单次有序写入，增加了 CPU 和内存开销，并且使得乱序流式传输无法实现，因为一次缓慢的读取操作会阻塞其后的所有操作。在 v2 中，这些注释已经被移除，取而代之的是将状态和虚拟节点信息压缩为两个 "
+}
