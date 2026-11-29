@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:54:14.723Z",
+  "updated": "2026-11-29T15:12:28.553Z",
   "count": 123,
   "sources": {
     "V2EX": 7,
@@ -9,6 +9,26 @@
     "Adzuna": 0
   },
   "jobs": [
+    {
+      "id": "v2ex-1260725",
+      "title": "SHEIN 内推：广告/搜推算法/多模态/后端/大数据， 30-90K",
+      "company": "rowena1225",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "深圳 11.29 岗位更新",
+      "salaryMin": 11.29,
+      "salaryMax": 11.29,
+      "salaryCurrency": "USD",
+      "skills": [
+        "c++",
+        "hadoop"
+      ],
+      "category": "后端",
+      "postedDate": "2026-11-29",
+      "url": "https://www.v2ex.com/t/1260725",
+      "source": "V2EX",
+      "region": "domestic"
+    },
     {
       "id": "v2ex-1260696",
       "title": "New Opportunities： C++、区块链开发（跨链）、链上数据开发、服务端开发、EVM 交易路由开发、CBO/CMO/做市与对冲、合规/产品/运营/商务/BD。",
@@ -136,23 +156,141 @@
       "region": "domestic"
     },
     {
-      "id": "v2ex-1260004",
-      "title": "西安、宝鸡找一个 FDE，要求 Java 技术栈",
-      "company": "danikeng7890",
-      "location": "国内",
+      "id": "remoteok-1138257",
+      "title": "Appointment Setter",
+      "company": "Convertros",
+      "location": "Remote",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "education",
+        "marketing",
+        "sales",
+        "full time",
+        "non tech"
+      ],
+      "category": "education",
+      "postedDate": "2026-11-28",
+      "url": "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138256",
+      "title": "Senior Account Manager â Environmental Analytical Services",
+      "company": "SGS",
+      "location": "US Only",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "java"
+        "sales"
       ],
-      "category": "其他",
-      "postedDate": "2026-11-26",
-      "url": "https://www.v2ex.com/t/1260004",
-      "source": "V2EX",
-      "region": "domestic"
+      "category": "sales",
+      "postedDate": "2026-11-28",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-environmental-analytical-services-sgs-1138256",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138255",
+      "title": "Clinical Account Executive, Oncology - Charlotte, NC",
+      "company": "AbbVie",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-11-28",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138254",
+      "title": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",
+      "company": "AbbVie",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-11-28",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-virology-hcv-greater-seattle-tacoma-wa-alaska-abbvie-1138254",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138253",
+      "title": "Account Manager",
+      "company": "Veremark",
+      "location": "UK Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-11-28",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138252",
+      "title": "Clinical Sales Representative",
+      "company": "Intuitive",
+      "location": "UK Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-11-28",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-sales-representative-intuitive-1138252",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138251",
+      "title": "Endoluminal Sales Representative",
+      "company": "Intuitive",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-11-28",
+      "url": "https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138250",
@@ -1939,139 +2077,6 @@
       "category": "sales",
       "postedDate": "2026-11-25",
       "url": "https://remoteOK.com/remote-jobs/remote-manager-account-managment-agiloft-1138147",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138146",
-      "title": "Creative Director",
-      "company": "Luxury Presence",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-25",
-      "url": "https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138145",
-      "title": "Account Executive",
-      "company": "IDMWORKS",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-25",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-idmworks-1138145",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138144",
-      "title": "Lifecycle Marketing Manager",
-      "company": "Lifeforce",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-25",
-      "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138143",
-      "title": "Director of Sales, North America",
-      "company": "Insider One",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-25",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-sales-north-america-insider-one-1138143",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138142",
-      "title": "Regional Sales Manager (Automotive Software Sales)",
-      "company": "Keyloop",
-      "location": "Canada Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-25",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-automotive-software-sales-keyloop-1138142",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138141",
-      "title": "Enterprise Sales Executive",
-      "company": "Loadsmart",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-25",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-executive-loadsmart-1138141",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138140",
-      "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Data",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-25",
-      "url": "https://remoteOK.com/remote-jobs/remote-english-to-belarusian-review-lead-for-ui-marketing-product-content-welo-data-1138140",
       "source": "RemoteOK",
       "region": "foreign"
     },
