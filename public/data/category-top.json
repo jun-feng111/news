@@ -1,14 +1,38 @@
 {
   "AI": [
     {
-      "id": "84c409f3f85d",
-      "title": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "summary": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "id": "090b7bccd051",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "summary": "Apple strikes deals with news publishers to make Siri AI more useful",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-11-30T00:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800",
+      "published": "2026-11-30T15:05:53.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648",
+      "score": 80,
+      "tags": []
+    },
+    {
+      "id": "4653c68c6e63",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "summary": "This startup uses AI to predict building and bridge collapses from space",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-11-30T14:23:06.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/amit-helman-tech-wide.png?resize=1200,670",
+      "score": 80,
+      "tags": []
+    },
+    {
+      "id": "60279c4a7523",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "summary": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-11-30T13:47:50.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600",
       "score": 75,
       "tags": []
     },
@@ -25,19 +49,43 @@
       "tags": []
     },
     {
-      "id": "d4abf7264236",
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "summary": "SpaceX denies that Starlink was used by Iranian military against U",
+      "id": "84c409f3f85d",
+      "title": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "summary": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-11-29T19:46:59.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
+      "published": "2026-11-30T00:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800",
       "score": 70,
       "tags": []
     }
   ],
   "科技": [
+    {
+      "id": "ef1e405a4f6b",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "summary": "Next-gen CPU startup Nuvacore hits $2。2B valuation",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-11-30T14:11:43.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "580f72f319d3",
+      "title": "Google to roll out SMS verification to resolve automated account locks",
+      "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+      "summary": "Google to roll out SMS verification to resolve automated account locks",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-11-30T14:07:49.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/google-logo.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "ad01a40ad357",
       "title": "Is the newsletter business slowing down?",
@@ -51,52 +99,25 @@
       "tags": []
     },
     {
+      "id": "944f2102adf2",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-11-29T21:54:57.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
+      "score": 60,
+      "tags": []
+    },
+    {
       "id": "f1479f866c23",
       "title": "Trump-backed crypto token takes another dive",
       "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-      "summary": "Trump-backed crypto token takes another dive",
       "source": "TechCrunch",
       "category": "科技",
       "published": "2026-11-29T18:38:49.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/trump-2267050833.jpg?resize=1200,800",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "a3551a6786c9",
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-      "summary": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-11-29T17:35:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/cadillac-vistiq-2027-front-mid-view.jpg?resize=1200,800",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "b4c7211ea4b4",
-      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo&#8217;s turf",
-      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-      "summary": "TechCrunch Mobility: Uber and Nuro enter Waymo&#8217;s turf",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-11-29T17:06:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/uber-nuro-Driverless-Image-.jpg?resize=1200,675",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "fbd59acf27cc",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-11-29T15:36:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
-      "score": 70,
-      "tags": []
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/trump-2267050833.jpg?resize=1200,800"
     }
   ],
   "就业": [
@@ -110,6 +131,18 @@
       "published": "2026-09-03T03:36:00.000Z",
       "image": "https://img3.chinadaily.com.cn/static/2024cn_articleandcolumn/img/Mobile/Artical_Share_Icon1.png",
       "score": 65,
+      "tags": []
+    },
+    {
+      "id": "22e242905243",
+      "title": "从BOSS直聘财报，看AI如何打开招聘平台的增长空间",
+      "url": "https://www.sohu.com/a/1106857632_121000872",
+      "summary": "过去两年，围绕AI和就业的讨论，大多集中在一个问题上：哪些人的工作会被AI取代。 程序员、设计师、客服、翻译，几乎每隔一段时间，就有一个职业被推到讨论中心",
+      "source": "Bing·BOSS直聘",
+      "category": "就业",
+      "published": "2026-11-28T08:04:00.000Z",
+      "image": "//q6.itc.cn/images01/20261126/f1a53bd403154facbdd0456f511947d8.jpeg",
+      "score": 60,
       "tags": []
     },
     {
@@ -147,33 +180,9 @@
       "image": "",
       "score": 60,
       "tags": []
-    },
-    {
-      "id": "8a959fed6fa5",
-      "title": "5年运维人自述：年轻人去乌兰察布看机房，真能月薪3万吗？",
-      "url": "https://news.qq.com/rain/a/20261104A03U5J00",
-      "summary": "任谁都想不到，一座以农牧业为主，GDP排名常年靠后的五线小城，竟会踩中AI红利，一跃成为香饽饽。 从2023年快手自建智算中心，到今年4月DeepSeek发布高薪岗位，在乌兰察布招聘多个数据中心岗位，",
-      "source": "就业报告",
-      "category": "就业",
-      "published": "2026-11-04T01:17:00.000Z",
-      "image": "https://inews.gtimg.com/news_ls/OI537F2477zo81mYmwNgsZy4ofJXogCJhvjfzeYyH8hhkAA_330330/0",
-      "score": 60,
-      "tags": []
     }
   ],
   "开发": [
-    {
-      "id": "270d826f7c76",
-      "title": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
-      "url": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/zRubhYcrBMTrOvzjlPQN",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-27T16:15:06.000Z",
-      "image": "https://static001.infoq.cn/resource/image/47/fa/47173446f9a0c0858d3e49b06ab030fa.png",
-      "score": 60,
-      "tags": []
-    },
     {
       "id": "03ebb55ff96b",
       "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
@@ -187,40 +196,40 @@
       "tags": []
     },
     {
-      "id": "56eb7962d5c4",
-      "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
-      "url": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/FDR8k5bNu9eWklHh9NmI",
+      "id": "24e993a4c2b1",
+      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
+      "url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-11-27T19:56:26.000Z",
-      "image": "https://static001.infoq.cn/resource/image/a8/b5/a8de48345e88ae04a9db4705a7f70bb5.png",
-      "score": 55,
-      "tags": []
+      "published": "2026-11-30T18:10:11.000Z",
+      "image": "https://static001.infoq.cn/resource/image/4e/2c/4e9f0ba8f49edc6279f210d51e50ce2c.png"
     },
     {
-      "id": "98b85f1ca7b1",
-      "title": "“观测未来大会”前瞻 | AI 时代，可观测性将迎来怎样的进化？",
-      "url": "https://www.infoq.cn/article/deKZOTSuqBy0T3VYMpTE?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/deKZOTSuqBy0T3VYMpTE",
+      "id": "3be6eef2bd83",
+      "title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
+      "url": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-11-27T18:53:18.000Z",
-      "image": "https://static001.infoq.cn/resource/image/27/b7/277eaa98a4d79c8df33fe1d88597c7b7.jpg",
-      "score": 55,
-      "tags": []
+      "published": "2026-11-30T17:45:16.000Z",
+      "image": "https://static001.infoq.cn/resource/image/c6/dc/c69f33989b3bda4f868a37178bd0e2dc.png"
     },
     {
-      "id": "82597c5c90c4",
-      "title": "如何让Agent 记得住、查得准、改得对？",
-      "url": "https://www.infoq.cn/article/DUG6LEgK9Vi4sGy6QYTW?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/DUG6LEgK9Vi4sGy6QYTW",
+      "id": "6d622900c8a2",
+      "title": "别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍",
+      "url": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-11-27T17:25:02.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f8/d0/f8e0e4459b714d10090e5280fcac71d0.png",
-      "score": 55,
-      "tags": []
+      "published": "2026-11-30T15:34:59.000Z",
+      "image": "https://static001.infoq.cn/resource/image/e7/1a/e7e047df11eb5432ee477bde2f08181a.png"
+    },
+    {
+      "id": "33dcbb3643e6",
+      "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
+      "url": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-11-30T15:18:38.000Z",
+      "image": "https://static001.infoq.cn/resource/image/99/18/9971c28647b436c85ccf5c05e9742718.png"
     }
   ],
   "社会": [
@@ -237,49 +246,49 @@
       "tags": []
     },
     {
-      "id": "b87d0d337701",
-      "title": "“不可忘却的记忆”国家公祭日主题思政教育活动在南京举行",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-28/10739117.shtml",
-      "summary": "中新网南京11月28日电 (记者 朱晓颖)“不可忘却的记忆”国家公祭日主题思政教育活动27日在南京市金陵中学举行",
+      "id": "61dd7d04593a",
+      "title": "辽宁非遗首次走进东北大学 精准对接艺术教学实践",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-28/10739339.shtml",
+      "summary": "中新网沈阳11月28日电 (记者 韩宏)“文润冬日雪舞歌飞”——辽宁非遗走进东北大学活动，28日至29日亮相东北大学何世礼教学馆",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-11-28T01:35:47.000Z",
+      "published": "2026-11-28T10:54:21.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     },
     {
-      "id": "17c9c2743fe4",
-      "title": "国家特殊教育课程教学资源中心建设启动 助力特殊教育高质量发展",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-27/10738803.shtml",
-      "summary": "中新网南京11月27日电(冷晴 宋宁宁 泱波)26日，国家特殊教育课程教学资源中心建设启动会暨2026“光明未来计划”全国视障学生阅读教育活动在南京特殊教育师范学院举办。活动聚焦特殊教育资源共建共享，",
+      "id": "a4ea270984df",
+      "title": "全国500余家单位长春揽才 教育就业市场呈现新趋势",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-28/10739326.shtml",
+      "summary": "中新网长春11月28日电 (记者 郭佳)全国高校2027届毕业生教育人才招聘会28日在长春举办，共有500余家用人单位提供1。5万余个岗位，吸引来自全国182所高校的1",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-11-27T08:37:01.000Z",
+      "published": "2026-11-28T10:38:10.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     },
     {
-      "id": "b0216d98f985",
-      "title": "北大探索“师生共创”：学生当CEO，跨越成果转化“死亡谷”",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-27/10738617.shtml",
-      "summary": "老师找合伙人、学校对接资源、学生推动落地 北京大学创新创业学院探索创业教育新路径",
+      "id": "706e6687cd97",
+      "title": "探索语言科学交叉创新 上海交大携手香港理工大学成立语言科学联合研究院",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-28/10739280.shtml",
+      "summary": "中新网上海11月28日电 (记者 许婧)上海交通大学—香港理工大学语言科学联合研究院成立大会暨语言科学发展论坛27日在上海交大闵行校区举行。来自沪港两校、行业龙头企业、全国多所知名高校及研究机构的专家",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-11-27T03:16:56.000Z",
+      "published": "2026-11-28T08:50:49.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     },
     {
-      "id": "b8a4cc6dc3ec",
-      "title": "广东中小学卫生与健康教育授课比赛在汕头举行",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-26/10737999.shtml",
-      "summary": "中新网广东汕头11月26日电(李怡青 林大森)2026年广东省中小学卫生与健康教育授课比赛和学校卫生专业技术人员技能比赛26日在广东汕头开幕。经过广东各地市层层选拔，21个地市及省属学校的130名健康",
+      "id": "e011bc17bcfc",
+      "title": "《考古学报》创刊90周年 考古学期刊建设国际研讨会在北京举办",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-28/10739181.shtml",
+      "summary": "中新网北京11月28日电 (记者 孙自法)在《考古学报》创刊90周年之际，中国社会科学院考古研究所(中国历史研究院考古研究所)近日在北京举办“回望与前瞻——考古学期刊建设国际研讨会”，中外考古学界专家",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-11-26T03:48:05.000Z",
+      "published": "2026-11-28T04:45:13.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
@@ -299,26 +308,14 @@
       "tags": []
     },
     {
-      "id": "0675241e68e0",
+      "id": "acb8935b0861",
       "title": "大学生一人创业多人帮 石家庄市举办OPC创业服务进校园活动",
-      "url": "https://www.msn.cn/zh-cn/news/other/大学生一人创业多人帮-石家庄市举办opc创业服务进校园活动/ar-AA2iakv4",
+      "url": "https://news.qq.com/rain/a/20261125A04K8K00",
       "summary": "大学生一人公司怎样借助AI工具迈出创业第一步。注册公司、申请扶持，又该找谁咨询",
       "source": "Bing·大学生创业扶持政策",
       "category": "政策",
-      "published": "2026-11-25T07:21:00.000Z",
+      "published": "2026-11-25T00:57:00.000Z",
       "image": "",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "63277aad8665",
-      "title": "长沙举办“向阳而生、创启湘江” 大学生创业金融服务专场活动",
-      "url": "https://finance.sina.com.cn/jjxw/2026-11-23/doc-iniztwiy0456193.shtml",
-      "summary": "长沙晚报掌上长沙11月20日讯（通讯员 侯英伦）11月20日，“向阳而生、创启湘江”长沙市大学生创业企业金融服务专场活动在中南大学科技园举行，吸引大学生创业企业、专精特新及科技型中小企业负责人与银行、",
-      "source": "Bing·大学生创业扶持政策",
-      "category": "政策",
-      "published": "2026-11-23T05:32:00.000Z",
-      "image": "//n.sinaimg.cn/sinakd20261123s/481/w800h481/20261123/ffa0-f8043b75b287790975ca253b48eaef5d.png",
       "score": 55,
       "tags": []
     },
@@ -342,55 +339,66 @@
       "source": "就业创业政策",
       "category": "政策",
       "published": "2026-09-18T01:57:00.000Z",
-      "image": "",
       "score": 55,
+      "tags": []
+    },
+    {
+      "id": "78012b377f71",
+      "title": "聚力企业服务年&#183;护航青春创业梦——湘潭市大学生就业创业主题 ...",
+      "url": "https://www.sohu.com/a/1106437928_121123789",
+      "summary": "“原来大学生创业可以享受这么多扶持政策，法律风险防范更是创业必修课。”11月24日下午，在团省委指导下，团市委联合市司法局、市教育局、湘潭电化产投等单位，在湖南科技大学举办大学生就业创业主题宣讲进校园",
+      "source": "Bing·大学生就业政策",
+      "category": "政策",
+      "published": "2026-11-25T12:06:00.000Z",
+      "image": "https://q1.itc.cn/q_70/images03/20261126/4842d7dccc35483d88fbf62ba35d52c2.jpeg",
+      "score": 50,
       "tags": []
     }
   ],
   "财经": [
     {
-      "id": "23e3bb0ada62",
-      "title": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739995.shtml",
+      "id": "82ee00bee00a",
+      "title": "广西将高质量推进城市更新 推动闲置资产盘活利用",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740331.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T03:51:16.000Z",
+      "published": "2026-11-30T14:39:43.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "9ded83d8eb51",
-      "title": "汽车之家广州车展超级直播周观察：见证中国品牌向上，服务用户购车决策",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739993.shtml",
+      "id": "8f0b5bc602ab",
+      "title": "银川推出40余项冬季文旅活动 邀游客乐享塞上暖冬",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740326.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T03:48:20.000Z",
+      "published": "2026-11-30T14:30:06.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "47eedfe6f690",
-      "title": "大家人寿发布服务品牌“大家有福”",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739988.shtml",
+      "id": "7e69698a326b",
+      "title": "广西有色金属及关键金属产业绿色转型迈入快车道",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740321.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T03:42:57.000Z",
+      "published": "2026-11-30T14:25:48.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b20ae2a11914",
-      "title": "第四届“嘉庚论坛”在上海举行",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739987.shtml",
+      "id": "43d2f97aeaa3",
+      "title": "金饰克价涨破1100元！业内人士提醒→",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740316.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T03:41:55.000Z",
+      "published": "2026-11-30T14:14:29.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "13060d1eccd5",
-      "title": "金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739986.shtml",
+      "id": "93bec191e66b",
+      "title": "民生调查局 | 警惕！你的关注、点赞和收藏正在被交易",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740310.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T03:41:27.000Z",
+      "published": "2026-11-30T13:55:12.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]

@@ -1,14 +1,74 @@
 {
-  "updated": "2026-11-30T04:01:12.880Z",
-  "count": 123,
+  "updated": "2026-11-30T15:09:23.017Z",
+  "count": 122,
   "sources": {
     "V2EX": 7,
     "RemoteOK": 100,
-    "Remotive": 16,
+    "Remotive": 15,
     "Arbeitnow": 0,
     "Adzuna": 0
   },
   "jobs": [
+    {
+      "id": "v2ex-1261082",
+      "title": "Senior Java Engineer (Spring Boot + React)，该岗位直接参与德国团队，要求英语口语流利。",
+      "company": "Vauman",
+      "location": "全职远程",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "java",
+        "go",
+        "react",
+        "spring",
+        "docker",
+        "kubernetes",
+        "aws",
+        "scala"
+      ],
+      "category": "其他",
+      "postedDate": "2026-11-30",
+      "url": "https://www.v2ex.com/t/1261082",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1260945",
+      "title": "之江实验室 科学数据枢纽研究中心 招 大模型 / 搜索 / 数据平台 工程师（校招+社招+博后）",
+      "company": "pozhenzi998",
+      "location": "杭州",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [],
+      "category": "数据",
+      "postedDate": "2026-11-30",
+      "url": "https://www.v2ex.com/t/1260945",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1260924",
+      "title": "Kimi AI | Design Engineer 全职",
+      "company": "lhclaudiochak",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [],
+      "category": "算法/AI",
+      "postedDate": "2026-11-30",
+      "url": "https://www.v2ex.com/t/1260924",
+      "source": "V2EX",
+      "region": "domestic"
+    },
     {
       "id": "v2ex-1260725",
       "title": "SHEIN 内推：广告/搜推算法/多模态/后端/大数据， 30-90K",
@@ -91,69 +151,42 @@
       "region": "domestic"
     },
     {
-      "id": "v2ex-1260282",
-      "title": "量子计算初创公司招聘发开运维工程师（50%基础设施运维 + 50%全栈开发）",
-      "company": "joywho",
-      "location": "上海张江",
-      "remote": false,
-      "salaryText": "35-45W/年",
-      "salaryMin": 35,
-      "salaryMax": 45,
-      "salaryCurrency": "USD",
-      "skills": [
-        "python",
-        "java",
-        "go",
-        "c++",
-        "kubernetes",
-        "linux"
-      ],
-      "category": "全栈",
-      "postedDate": "2026-11-27",
-      "url": "https://www.v2ex.com/t/1260282",
-      "source": "V2EX",
-      "region": "domestic"
-    },
-    {
-      "id": "v2ex-1260125",
-      "title": "微软 CoreAI 团队，招人！",
-      "company": "formulahendry",
-      "location": "内推",
+      "id": "remoteok-1138346",
+      "title": "Field Service Engineer - Glasgow",
+      "company": "Tomra",
+      "location": "UK Only",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
-      "skills": [],
-      "category": "算法/AI",
-      "postedDate": "2026-11-26",
-      "url": "https://www.v2ex.com/t/1260125",
-      "source": "V2EX",
-      "region": "domestic"
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-11-29",
+      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-glasgow-tomra-1138346",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
-      "id": "v2ex-1260112",
-      "title": "VAST (Tripo AI) 招 AI 全栈研发实习生 | 500 元/天 + Claude/Codex Token 自由 | 附全岗位内推",
-      "company": "az09py",
-      "location": "北京",
+      "id": "remoteok-1138345",
+      "title": "Field Service Engineer - Derby",
+      "company": "Tomra",
+      "location": "UK Only",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "python",
-        "go",
-        "typescript",
-        "react",
-        "vue",
-        "node"
+        "programming"
       ],
-      "category": "全栈",
-      "postedDate": "2026-11-26",
-      "url": "https://www.v2ex.com/t/1260112",
-      "source": "V2EX",
-      "region": "domestic"
+      "category": "programming",
+      "postedDate": "2026-11-29",
+      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-derby-tomra-1138345",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138344",
@@ -209,25 +242,6 @@
       "category": "programming",
       "postedDate": "2026-11-29",
       "url": "https://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138341",
-      "title": "Account Development Rep, Emerging Brands",
-      "company": "NielsenIQ",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-29",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-development-rep-emerging-brands-nielseniq-1138341",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1348,25 +1362,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138206",
-      "title": "Social Media & Community Manager",
-      "company": "The Global Talent Co.",
-      "location": "Africa",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-27",
-      "url": "https://remoteOK.com/remote-jobs/remote-social-media-community-manager-the-global-talent-co-1138206",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138205",
       "title": "VP of Brand and Communications",
       "company": "Oscilar",
@@ -1469,25 +1464,6 @@
       "category": "sales",
       "postedDate": "2026-11-26",
       "url": "https://remoteOK.com/remote-jobs/remote-msp-account-executive-dach-rubrik-job-board-1138195",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138194",
-      "title": "Account Manager - UK/I",
-      "company": "ElevenLabs",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-uk-i-elevenlabs-1138194",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -2081,6 +2057,25 @@
       "region": "foreign"
     },
     {
+      "id": "remoteok-1138161",
+      "title": "Brazilian Subject Matter Expert in Home & Garden",
+      "company": "Welo Data",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "marketing"
+      ],
+      "category": "marketing",
+      "postedDate": "2026-11-26",
+      "url": "https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-home-garden-welo-data-1138161",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
       "id": "remotive-2091212",
       "title": "Produktspezialist:in (German-speaking)",
       "company": "Creative Force",
@@ -2461,36 +2456,6 @@
       "category": "Writing",
       "postedDate": "2026-11-02",
       "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "source": "Remotive",
-      "region": "foreign"
-    },
-    {
-      "id": "remotive-2091165",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "remote": true,
-      "salaryText": "$3.5k–$5k/month",
-      "salaryMin": 3500,
-      "salaryMax": 5000,
-      "salaryCurrency": "USD",
-      "skills": [
-        "admin",
-        "api",
-        "AWS",
-        "backend",
-        "cloud",
-        "docker",
-        "frontend",
-        "fullstack",
-        "javascript",
-        "react",
-        "security",
-        "UI/UX"
-      ],
-      "category": "Software Development",
-      "postedDate": "2026-10-29",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
       "source": "Remotive",
       "region": "foreign"
     }
