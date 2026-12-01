@@ -1,123 +1,176 @@
 {
+  "开发": [
+    {
+      "id": "9e95cbc0d1b2",
+      "title": "Africa&#8217;s Loftyinc Capital closes $60M fund to back early-stage startups",
+      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+      "summary": "Africa&#8217;s Loftyinc Capital closes $60M fund to back early-stage startups",
+      "source": "TechCrunch",
+      "category": "开发",
+      "published": "2026-12-01T06:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Loftyinc-Capital.jpg?resize=1200,857",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "03ebb55ff96b",
+      "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+      "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布",
+      "source": "阮一峰",
+      "category": "开发",
+      "published": "2026-11-27T00:10:30.000Z",
+      "image": "",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "cc70e5bed9c6",
+      "title": "AI4S 再进一步：中国中化发布化工新材料大模型V1.0！首批上线四类科研智能体",
+      "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-01T14:11:12.000Z",
+      "image": "https://static001.infoq.cn/resource/image/fb/a3/fba0338e445ca26f4c674f034c1f9da3.png"
+    },
+    {
+      "id": "659ed9901c01",
+      "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+      "url": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-01T14:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/79/95/79d304c215a40e7cade1d133ee696695.jpg"
+    },
+    {
+      "id": "dd537db54f00",
+      "title": "早咖啡｜直击亚马逊云科技 re:Invent 2026 高光时刻 Day 1",
+      "url": "https://www.infoq.cn/article/8jgQZPlA5o7NQmuxbEyg?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-01T13:48:03.000Z",
+      "image": "https://static001.infoq.cn/resource/image/e1/2c/e101471c12a4773d1ab57a95e8c12f2c.png"
+    }
+  ],
   "AI": [
     {
-      "id": "090b7bccd051",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "summary": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "id": "c6ad67448680",
+      "title": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-11-30T15:05:53.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "4653c68c6e63",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "summary": "This startup uses AI to predict building and bridge collapses from space",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-30T14:23:06.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/amit-helman-tech-wide.png?resize=1200,670",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "60279c4a7523",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "summary": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-30T13:47:50.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600",
+      "published": "2026-11-30T21:17:40.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
       "score": 75,
       "tags": []
     },
     {
-      "id": "865ce5501845",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "summary": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "id": "d7b7832ddeef",
+      "title": "UK says cyberattack on pensions department was &#8216;AI-enabled&#8217;",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "summary": "UK says cyberattack on pensions department was &#8216;AI-enabled&#8217;",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-11-29T21:29:31.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675",
+      "published": "2026-11-30T17:28:24.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/dwp-parliament-burnham.jpg?resize=1200,762",
       "score": 75,
       "tags": []
     },
     {
-      "id": "84c409f3f85d",
-      "title": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "summary": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "id": "24b907e80d48",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "New AI-driven chemistry discovery points the way to ‘alien science’",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-11-30T00:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800",
-      "score": 70,
+      "published": "2026-11-30T17:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "f3d15cb1efc4",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "Google backtracks on controversial AI training policy",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-11-30T16:44:41.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "acd6906d6a9a",
+      "title": "OpenAI&#8217;s latest model cracked a  historical mystery. That&#8217;s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI&#8217;s latest model cracked a  historical mystery。 That&#8217;s a warning for the future",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-11-30T20:09:28.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+      "score": 65,
       "tags": []
     }
   ],
   "科技": [
     {
-      "id": "ef1e405a4f6b",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "summary": "Next-gen CPU startup Nuvacore hits $2。2B valuation",
+      "id": "c6f833d49a88",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "summary": "Allstate’s tech outage enters second week as some systems come back online",
       "source": "TechCrunch",
       "category": "科技",
-      "published": "2026-11-30T14:11:43.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "580f72f319d3",
-      "title": "Google to roll out SMS verification to resolve automated account locks",
-      "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
-      "summary": "Google to roll out SMS verification to resolve automated account locks",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-11-30T14:07:49.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/google-logo.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "ad01a40ad357",
-      "title": "Is the newsletter business slowing down?",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "summary": "Is the newsletter business slowing down",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-11-29T20:20:12.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800",
+      "published": "2026-11-30T23:27:25.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
       "score": 70,
       "tags": []
     },
     {
-      "id": "944f2102adf2",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "summary": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "id": "4a01e4b3ef24",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "summary": "Nine European gadgets worth gifting this holiday season",
       "source": "TechCrunch",
       "category": "科技",
-      "published": "2026-11-29T21:54:57.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
+      "published": "2026-11-30T22:40:40.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2200759894.jpeg?resize=1200,794",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "f8eefe69f882",
+      "title": "Automattic&#8217;s troubles continue with more layoffs, sources say",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "summary": "Automattic&#8217;s troubles continue with more layoffs, sources say",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-11-30T19:14:57.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/wordpress-automattic-v2.jpg?resize=1200,800",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "8e4078ff415a",
+      "title": "Nvidia is reportedly considering &#8216;sweeping changes&#8217; to its board following the Jensen Huang crisis",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "summary": "Nvidia is reportedly considering &#8216;sweeping changes&#8217; to its board following the Jensen Hu",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-11-30T20:59:55.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2219673294.jpg?resize=1200,750",
       "score": 60,
       "tags": []
     },
     {
-      "id": "f1479f866c23",
-      "title": "Trump-backed crypto token takes another dive",
-      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "id": "e4fb80341473",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
       "source": "TechCrunch",
       "category": "科技",
-      "published": "2026-11-29T18:38:49.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/trump-2267050833.jpg?resize=1200,800"
+      "published": "2026-11-30T16:15:45.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800"
     }
   ],
   "就业": [
@@ -146,6 +199,18 @@
       "tags": []
     },
     {
+      "id": "904643f5baf7",
+      "title": "BOSS直聘Q3：押中了AI，但简历正在失效",
+      "url": "https://news.qq.com/rain/a/20261128A0EHLD00",
+      "summary": "今年秋天，BOSS直聘在一线城市推进了一场定价改革，过去免费的职位发布名额和每天1元的超低价名额陆续退场。创始人赵鹏在三季报电话会上交了底：调价之后，放弃使用平台的招聘者比例不到2%，每付费用户平均收",
+      "source": "Bing·BOSS直聘",
+      "category": "就业",
+      "published": "2026-11-28T13:22:00.000Z",
+      "image": "https://inews.gtimg.com/om_ls/OHF3QEZanvLDd2lf39A6zLiVdKJC9xWdAbwpEjafo7rP0AA_330330/0",
+      "score": 60,
+      "tags": []
+    },
+    {
       "id": "19f013546b6e",
       "title": "[北京五道口][500 元/天] VAST（Tripo）招 AI 全栈研发实习生，做运营工具和 Agent",
       "url": "https://www.v2ex.com/t/1259822#reply1",
@@ -158,91 +223,41 @@
       "tags": []
     },
     {
-      "id": "56614ed4522b",
-      "title": "闪电快讯｜智联招聘CEO康雁：“组织智能”仍在摸索中，企业卡点 ...",
-      "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahkve7358319.shtml",
-      "summary": "11月27日晚，2026中国年度最佳雇主颁奖盛典正式举办，并发布《2026雇佣关系趋势报告》。中国年度最佳雇主评选始于2005年，由智联招聘、北京大学社会调查研究中心、北京大学国家发展研究院共同发起",
-      "source": "智联招聘",
+      "id": "ebc064c53367",
+      "title": "2026年东北电力运维培训中心，可靠之选看这里",
+      "url": "https://www.sohu.com/a/1106563753_123003178",
+      "summary": "随着 双碳 目标持续推进，新能源电力行业进入快速发展期。2025年国家能源局发布的数据显示，全国风电、光伏发电装机容量已突破14亿千瓦",
+      "source": "Bing·测试运维薪资",
       "category": "就业",
-      "published": "2026-11-27T16:00:00.000Z",
-      "image": "//n.sinaimg.cn/front20261128ac/298/w700h398/20261128/8458-8ba9cd644c54d7358bbdebb7d02a96b7.png",
+      "published": "2026-11-28T21:42:00.000Z",
+      "image": "//q8.itc.cn/images01/20261126/f00e76f8f5214ae7bfa18bcf5a26bc99.jpeg",
       "score": 60,
       "tags": []
-    },
-    {
-      "id": "53250bd99a1a",
-      "title": "65%的AI岗要求Java能力，薪资比纯后端高63%——Java没有被AI埋掉，是 ...",
-      "url": "https://www.sohu.com/a/1103952269_122839655",
-      "summary": "过去两年，写Java的人听到最多的一句话大概是“Java要完了”。但招聘数据给出的是另一个故事：65%的AI相关岗位要求候选人具备Java能力，同一批岗位薪资相对纯后端岗有约63%的溢价；AI应用开发",
-      "source": "就业报告",
-      "category": "就业",
-      "published": "2026-11-20T01:43:00.000Z",
-      "image": "",
-      "score": 60,
-      "tags": []
-    }
-  ],
-  "开发": [
-    {
-      "id": "03ebb55ff96b",
-      "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
-      "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
-      "summary": "这里记录每周值得分享的科技内容，周五发布",
-      "source": "阮一峰",
-      "category": "开发",
-      "published": "2026-11-27T00:10:30.000Z",
-      "image": "",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "24e993a4c2b1",
-      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
-      "url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-30T18:10:11.000Z",
-      "image": "https://static001.infoq.cn/resource/image/4e/2c/4e9f0ba8f49edc6279f210d51e50ce2c.png"
-    },
-    {
-      "id": "3be6eef2bd83",
-      "title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
-      "url": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-30T17:45:16.000Z",
-      "image": "https://static001.infoq.cn/resource/image/c6/dc/c69f33989b3bda4f868a37178bd0e2dc.png"
-    },
-    {
-      "id": "6d622900c8a2",
-      "title": "别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍",
-      "url": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-30T15:34:59.000Z",
-      "image": "https://static001.infoq.cn/resource/image/e7/1a/e7e047df11eb5432ee477bde2f08181a.png"
-    },
-    {
-      "id": "33dcbb3643e6",
-      "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
-      "url": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-11-30T15:18:38.000Z",
-      "image": "https://static001.infoq.cn/resource/image/99/18/9971c28647b436c85ccf5c05e9742718.png"
     }
   ],
   "社会": [
     {
-      "id": "cd170796cc14",
-      "title": "学生课间说方言被认定违纪？四川宜宾通报：责令校方立即废止不当规定",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-26/10737942.shtml",
-      "summary": "中新网11月26日电 据“翠屏教育”微信公众号消息，四川省宜宾市翠屏区教育和体育局11月25日发布情况通报，内容如下：",
+      "id": "8c0ac2e4e101",
+      "title": "多所高校探索建设无手机自习室 “主动隔绝”手机为何受热捧？",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-29/10739478.shtml",
+      "summary": "近期有多所高校通过发布倡议、提供配套措施等方式，帮助学生做好手机管理。其中，“无手机自习室”相当受欢迎",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-11-26T02:00:30.000Z",
+      "published": "2026-11-29T00:44:21.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 55,
+      "tags": []
+    },
+    {
+      "id": "677ca466583a",
+      "title": "文艺并重、素养为先 2027年艺术类专业省级统考陆续开考",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-29/10739535.shtml",
+      "summary": "2027年艺术类专业省级统考陆续开考，按照各地考试安排，部分省份统考将持续到2027年1月中下旬",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-11-29T03:47:13.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
       "tags": []
     },
     {
@@ -277,18 +292,6 @@
       "source": "中新网教育",
       "category": "社会",
       "published": "2026-11-28T08:50:49.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "e011bc17bcfc",
-      "title": "《考古学报》创刊90周年 考古学期刊建设国际研讨会在北京举办",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-28/10739181.shtml",
-      "summary": "中新网北京11月28日电 (记者 孙自法)在《考古学报》创刊90周年之际，中国社会科学院考古研究所(中国历史研究院考古研究所)近日在北京举办“回望与前瞻——考古学期刊建设国际研讨会”，中外考古学界专家",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-11-28T04:45:13.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
@@ -332,13 +335,14 @@
       "tags": []
     },
     {
-      "id": "e6c32086fd86",
+      "id": "7d3c7875897c",
       "title": "最高可贷50万元，湖南优化政策为大学生创业送上金融“活水”",
-      "url": "https://edu.rednet.cn/content/646043/52/16288673.html",
+      "url": "https://hn.rednet.cn/content/646043/52/16289261.html",
       "summary": "近日，湖南省出台《关于进一步优化创业担保贷款政策全力支持大学生等重点群体创业的通知》，扩大创业担保贷款覆盖范围、提高贷款额度、降低融资成本，拿出实打实举措，助力青年创新创业。 按照新政策，创业担保贷款",
       "source": "就业创业政策",
       "category": "政策",
-      "published": "2026-09-18T01:57:00.000Z",
+      "published": "2026-09-18T03:29:00.000Z",
+      "image": "",
       "score": 55,
       "tags": []
     },
@@ -357,48 +361,48 @@
   ],
   "财经": [
     {
-      "id": "82ee00bee00a",
-      "title": "广西将高质量推进城市更新 推动闲置资产盘活利用",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740331.shtml",
+      "id": "103b8e89f4de",
+      "title": "中老铁路开通五周年 惠及25个国家和地区",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740576.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T14:39:43.000Z",
+      "published": "2026-12-01T06:10:38.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "8f0b5bc602ab",
-      "title": "银川推出40余项冬季文旅活动 邀游客乐享塞上暖冬",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740326.shtml",
+      "id": "c8dfebbdd8ab",
+      "title": "AI广告引发公众反感，根源何在？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740541.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T14:30:06.000Z",
+      "published": "2026-12-01T05:09:02.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "7e69698a326b",
-      "title": "广西有色金属及关键金属产业绿色转型迈入快车道",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740321.shtml",
+      "id": "6180da1e92d4",
+      "title": "A股午评：超3900只个股飘绿，三大指数集体收跌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740524.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T14:25:48.000Z",
+      "published": "2026-12-01T03:51:14.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "43d2f97aeaa3",
-      "title": "金饰克价涨破1100元！业内人士提醒→",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740316.shtml",
+      "id": "3a8a48124699",
+      "title": "云南谋求新跨越　这手“明牌”如何出新出彩？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740511.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T14:14:29.000Z",
+      "published": "2026-12-01T03:35:31.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "93bec191e66b",
-      "title": "民生调查局 | 警惕！你的关注、点赞和收藏正在被交易",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740310.shtml",
+      "id": "27d07ee121a5",
+      "title": "爱尔眼科六度登榜中国服务业企业500强，尽显发展韧性",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740516.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-11-30T13:55:12.000Z",
+      "published": "2026-12-01T03:32:25.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
