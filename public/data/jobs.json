@@ -1,18 +1,56 @@
 {
-  "updated": "2026-12-01T06:30:17.679Z",
-  "count": 123,
+  "updated": "2026-12-02T04:02:33.270Z",
+  "count": 125,
   "sources": {
-    "V2EX": 8,
+    "V2EX": 9,
     "RemoteOK": 100,
-    "Remotive": 15,
+    "Remotive": 16,
     "Arbeitnow": 0,
     "Adzuna": 0
   },
   "jobs": [
     {
-      "id": "v2ex-1261240",
-      "title": "年末找工作的人多吗，12 月和 1 月的 hc 是不是会大幅缩减啊",
-      "company": "YanSeven",
+      "id": "v2ex-1261519",
+      "title": "航旅纵横 27 届秋招内推~",
+      "company": "yanyiming",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "java",
+        "c++",
+        "linux"
+      ],
+      "category": "其他",
+      "postedDate": "2026-12-02",
+      "url": "https://www.v2ex.com/t/1261519",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1261494",
+      "title": "Crypto CEX 诚聘 新加坡行政实习生 薪水 3000-4000 新币 纯远程办公 新加坡在读生",
+      "company": "AriaWanax",
+      "location": "国内",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [],
+      "category": "其他",
+      "postedDate": "2026-12-02",
+      "url": "https://www.v2ex.com/t/1261494",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1261385",
+      "title": "HC 充足",
+      "company": "kjackgm",
       "location": "国内",
       "remote": false,
       "salaryText": "",
@@ -22,7 +60,44 @@
       "skills": [],
       "category": "其他",
       "postedDate": "2026-12-01",
-      "url": "https://www.v2ex.com/t/1261240",
+      "url": "https://www.v2ex.com/t/1261385",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1261349",
+      "title": "New Opportunities（字节/阿里/腾讯等大厂背景也可以）： @Web3/量化/做市赛道 后端开发工程师（账号体系与账号安全方向） 做市系统后端开发工程师（交易/对冲/撮合引擎）",
+      "company": "justinX",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "go",
+        "redis"
+      ],
+      "category": "后端",
+      "postedDate": "2026-12-01",
+      "url": "https://www.v2ex.com/t/1261349",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1261300",
+      "title": "战略投资经理 18000 元/月-25000 元/月",
+      "company": "vz685",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [],
+      "category": "其他",
+      "postedDate": "2026-12-01",
+      "url": "https://www.v2ex.com/t/1261300",
       "source": "V2EX",
       "region": "domestic"
     },
@@ -40,6 +115,25 @@
       "category": "人力/HR",
       "postedDate": "2026-12-01",
       "url": "https://www.v2ex.com/t/1261231",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1261195",
+      "title": "上海游戏公司招 Java 全栈开发工程师了",
+      "company": "wlf2mydream",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "java"
+      ],
+      "category": "全栈",
+      "postedDate": "2026-12-01",
+      "url": "https://www.v2ex.com/t/1261195",
       "source": "V2EX",
       "region": "domestic"
     },
@@ -78,82 +172,308 @@
       "region": "domestic"
     },
     {
-      "id": "v2ex-1260924",
-      "title": "Kimi AI | Design Engineer 全职",
-      "company": "lhclaudiochak",
-      "location": "国内",
+      "id": "remoteok-1138380",
+      "title": "Compliance Engineer",
+      "company": "TRM Labs",
+      "location": "US Only",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
-      "skills": [],
-      "category": "算法/AI",
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-compliance-engineer-trm-labs-1138380",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138379",
+      "title": "Staff Product Engineer, Client Marketing - US (Remote)",
+      "company": "Luxury Presence",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138378",
+      "title": "Pipeline MSL, Immunology - French Speaking",
+      "company": "AbbVie",
+      "location": "UK Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other"
+      ],
+      "category": "other",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-pipeline-msl-immunology-french-speaking-abbvie-1138378",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138376",
+      "title": "Public Sector Partnerships - Australia",
+      "company": "ElevenLabs",
+      "location": "Oceania",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other"
+      ],
+      "category": "other",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-australia-elevenlabs-1138376",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138375",
+      "title": "Senior Customer Success Manager",
+      "company": "Ping Identity",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-ping-identity-1138375",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138373",
+      "title": "Software Engineer in Test",
+      "company": "Veeva Systems",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "product"
+      ],
+      "category": "product",
       "postedDate": "2026-11-30",
-      "url": "https://www.v2ex.com/t/1260924",
-      "source": "V2EX",
-      "region": "domestic"
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
-      "id": "v2ex-1260725",
-      "title": "SHEIN 内推：广告/搜推算法/多模态/后端/大数据， 30-90K",
-      "company": "rowena1225",
-      "location": "国内",
-      "remote": false,
-      "salaryText": "深圳 11.29 岗位更新",
-      "salaryMin": 11.29,
-      "salaryMax": 11.29,
-      "salaryCurrency": "USD",
-      "skills": [
-        "c++",
-        "hadoop"
-      ],
-      "category": "后端",
-      "postedDate": "2026-11-29",
-      "url": "https://www.v2ex.com/t/1260725",
-      "source": "V2EX",
-      "region": "domestic"
-    },
-    {
-      "id": "v2ex-1260696",
-      "title": "New Opportunities： C++、区块链开发（跨链）、链上数据开发、服务端开发、EVM 交易路由开发、CBO/CMO/做市与对冲、合规/产品/运营/商务/BD。",
-      "company": "justinX",
-      "location": "国内",
+      "id": "remoteok-1138372",
+      "title": "Underwriting Consultant",
+      "company": "Protective Life",
+      "location": "US Only",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "python",
-        "go",
-        "c++",
-        "linux"
+        "other"
       ],
-      "category": "后端",
-      "postedDate": "2026-11-29",
-      "url": "https://www.v2ex.com/t/1260696",
-      "source": "V2EX",
-      "region": "domestic"
+      "category": "other",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-underwriting-consultant-protective-life-1138372",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
-      "id": "v2ex-1260615",
-      "title": "阿里云智能-全球战略伙伴部-开发工程师招聘",
-      "company": "ebingtel",
-      "location": "国内",
+      "id": "remoteok-1138371",
+      "title": "Senior Underwriting Consultant",
+      "company": "Protective Life",
+      "location": "US Only",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "阿里云"
+        "other"
       ],
-      "category": "人力/HR",
-      "postedDate": "2026-11-28",
-      "url": "https://www.v2ex.com/t/1260615",
-      "source": "V2EX",
-      "region": "domestic"
+      "category": "other",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-underwriting-consultant-protective-life-1138371",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138370",
+      "title": "Senior BI Specialist (Sigma Computing) - R01574344",
+      "company": "Brillio",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other"
+      ],
+      "category": "other",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-bi-specialist-sigma-computing-r01574344-brillio-1138370",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138369",
+      "title": "Senior Accountant (R14389)",
+      "company": "Oportun",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "finance"
+      ],
+      "category": "finance",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138368",
+      "title": "Manager, SMB Regional Sales",
+      "company": "GitLab",
+      "location": "EMEA",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-smb-regional-sales-gitlab-1138368",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138367",
+      "title": "Intermediate Backend Engineer",
+      "company": "GitLab",
+      "location": "Canada Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-intermediate-backend-engineer-gitlab-1138367",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138366",
+      "title": "Senior District Manager",
+      "company": "Snowflake",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-district-manager-snowflake-1138366",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138365",
+      "title": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
+      "company": "Welo Data",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "marketing"
+      ],
+      "category": "marketing",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-japanese-multimedia-content-reviewer-apps-gaming-welo-data-1138365",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138363",
+      "title": "International Audio/Video Remote Mandarin/Cantonese Interpreter",
+      "company": "LSAWeb",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other"
+      ],
+      "category": "other",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-international-audio-video-remote-mandarin-cantonese-interpreter-lsaweb-1138363",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138361",
+      "title": "Mid-Market Account Manager (German Speaking)",
+      "company": "Vonage",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-11-30",
+      "url": "https://remoteOK.com/remote-jobs/remote-mid-market-account-manager-german-speaking-vonage-1138361",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138360",
@@ -266,25 +586,6 @@
       "category": "exec",
       "postedDate": "2026-11-30",
       "url": "https://remoteOK.com/remote-jobs/remote-endoluminal-market-access-manager-uk-intuitive-1138355",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138354",
-      "title": "Cost Manager / Quantity Surveyor - Data Center Construction",
-      "company": "Turner & Townsend",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "exec"
-      ],
-      "category": "exec",
-      "postedDate": "2026-11-30",
-      "url": "https://remoteOK.com/remote-jobs/remote-cost-manager-quantity-surveyor-data-center-construction-turner-townsend-1138354",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -441,25 +742,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138334",
-      "title": "Senior Product Designer - Travel & Hospitality",
-      "company": "Truelogic Software",
-      "location": "Latin America",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "exec"
-      ],
-      "category": "exec",
-      "postedDate": "2026-11-29",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-travel-hospitality-truelogic-software-1138334",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138333",
       "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production",
       "company": "Truelogic Software",
@@ -495,6 +777,36 @@
       "postedDate": "2026-11-29",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
       "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remotive-2091165",
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "$3.5k–$5k/month",
+      "salaryMin": 3500,
+      "salaryMax": 5000,
+      "salaryCurrency": "USD",
+      "skills": [
+        "admin",
+        "api",
+        "AWS",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "fullstack",
+        "javascript",
+        "react",
+        "security",
+        "UI/UX"
+      ],
+      "category": "Software Development",
+      "postedDate": "2026-11-29",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "source": "Remotive",
       "region": "foreign"
     },
     {
@@ -1040,25 +1352,6 @@
       "category": "sales",
       "postedDate": "2026-11-27",
       "url": "https://remoteOK.com/remote-jobs/remote-social-systems-lead-auditor-north-uk-sgs-1138223",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138222",
-      "title": "Senior Marketing Manager",
-      "company": "Sibylline Ltd",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-27",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-manager-sibylline-ltd-1138222",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1701,25 +1994,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138176",
-      "title": "Android Developer",
-      "company": "Airalo",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-android-developer-airalo-1138176",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138175",
       "title": "Senior Accountant",
       "company": "Ethena",
@@ -1849,234 +2123,6 @@
       "category": "sales",
       "postedDate": "2026-11-26",
       "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-western-us-agiloft-1138169",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138168",
-      "title": "Sales Director - Quality",
-      "company": "Veeva Systems",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-director-quality-veeva-systems-1138168",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138167",
-      "title": "Partner Director, Federal",
-      "company": "Netomi",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-director-federal-netomi-1138167",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138166",
-      "title": "Enterprise Account Executive - New York",
-      "company": "zimperium",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-new-york-zimperium-1138166",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138165",
-      "title": "Paid Media Manager (Remote)",
-      "company": "Silverback Strategies",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-paid-media-manager-remote-silverback-strategies-1138165",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138164",
-      "title": "Account Executive - Chicago",
-      "company": "Saviynt",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-chicago-saviynt-1138164",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138162",
-      "title": "Brazilian Subject Matter Expert in Games, Puzzles & Play",
-      "company": "Welo Data",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-games-puzzles-play-welo-data-1138162",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138160",
-      "title": "Sales Engineer, US East",
-      "company": "Secure Code Warrior",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-engineer-us-east-secure-code-warrior-1138160",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138158",
-      "title": "Consultant - People Science",
-      "company": "Veeva Systems",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-consultant-people-science-veeva-systems-1138158",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138157",
-      "title": "Strategic Account Executive - NYC",
-      "company": "Saviynt",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-nyc-saviynt-1138157",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138156",
-      "title": "Client Account Executive",
-      "company": "Jobgether",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-client-account-executive-jobgether-1138156",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138153",
-      "title": "Product Marketing Manager - Ostro",
-      "company": "Veeva Systems",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138149",
-      "title": "Commercial Manager - Europe",
-      "company": "Lyra Health",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-25",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-manager-europe-lyra-health-1138149",
       "source": "RemoteOK",
       "region": "foreign"
     },
