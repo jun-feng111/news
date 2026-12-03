@@ -1,14 +1,95 @@
 {
-  "updated": "2026-12-02T04:02:33.270Z",
-  "count": 125,
+  "updated": "2026-12-03T04:39:41.515Z",
+  "count": 126,
   "sources": {
-    "V2EX": 9,
+    "V2EX": 10,
     "RemoteOK": 100,
     "Remotive": 16,
     "Arbeitnow": 0,
     "Adzuna": 0
   },
   "jobs": [
+    {
+      "id": "v2ex-1261865",
+      "title": "社招 HC 充足",
+      "company": "kjackgm",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "go"
+      ],
+      "category": "其他",
+      "postedDate": "2026-12-03",
+      "url": "https://www.v2ex.com/t/1261865",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1261642",
+      "title": "Meshy AI｜AI Builder 招聘中~",
+      "company": "xsun92025",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [],
+      "category": "算法/AI",
+      "postedDate": "2026-12-02",
+      "url": "https://www.v2ex.com/t/1261642",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1261616",
+      "title": "招兼职嵌入式固件工程师——MFi iAP2 协议对接  项目制",
+      "company": "zhangmao72",
+      "location": "深圳优先，外地接受远程",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "c++"
+      ],
+      "category": "其他",
+      "postedDate": "2026-12-02",
+      "url": "https://www.v2ex.com/t/1261616",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1261609",
+      "title": "招聘： 资深安全工程师（Remote）",
+      "company": "justinX",
+      "location": "国内",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "python",
+        "java",
+        "go",
+        "rust",
+        "typescript",
+        "kubernetes",
+        "aws",
+        "linux"
+      ],
+      "category": "人力/HR",
+      "postedDate": "2026-12-02",
+      "url": "https://www.v2ex.com/t/1261609",
+      "source": "V2EX",
+      "region": "domestic"
+    },
     {
       "id": "v2ex-1261519",
       "title": "航旅纵横 27 届秋招内推~",
@@ -27,23 +108,6 @@
       "category": "其他",
       "postedDate": "2026-12-02",
       "url": "https://www.v2ex.com/t/1261519",
-      "source": "V2EX",
-      "region": "domestic"
-    },
-    {
-      "id": "v2ex-1261494",
-      "title": "Crypto CEX 诚聘 新加坡行政实习生 薪水 3000-4000 新币 纯远程办公 新加坡在读生",
-      "company": "AriaWanax",
-      "location": "国内",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "CNY",
-      "skills": [],
-      "category": "其他",
-      "postedDate": "2026-12-02",
-      "url": "https://www.v2ex.com/t/1261494",
       "source": "V2EX",
       "region": "domestic"
     },
@@ -138,38 +202,679 @@
       "region": "domestic"
     },
     {
-      "id": "v2ex-1261098",
-      "title": "招聘：资深 Agent 工程师 / 全栈工程师",
-      "company": "yjpeminem0604",
-      "location": "国内",
-      "remote": false,
+      "id": "remoteok-1138440",
+      "title": "Sales Representative",
+      "company": "Veta Virtual",
+      "location": "Worldwide",
+      "remote": true,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
-      "skills": [],
-      "category": "全栈",
-      "postedDate": "2026-11-30",
-      "url": "https://www.v2ex.com/t/1261098",
-      "source": "V2EX",
-      "region": "domestic"
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-representative-veta-virtual-1138440",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
-      "id": "v2ex-1260945",
-      "title": "之江实验室 科学数据枢纽研究中心 招 大模型 / 搜索 / 数据平台 工程师（校招+社招+博后）",
-      "company": "pozhenzi998",
-      "location": "杭州",
+      "id": "remoteok-1138439",
+      "title": "Regional Marketing Communications Manager â GCC",
+      "company": "Pulse iD",
+      "location": "Africa",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
-      "skills": [],
-      "category": "数据",
-      "postedDate": "2026-11-30",
-      "url": "https://www.v2ex.com/t/1260945",
-      "source": "V2EX",
-      "region": "domestic"
+      "salaryCurrency": "",
+      "skills": [
+        "marketing"
+      ],
+      "category": "marketing",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138438",
+      "title": "Account Executive",
+      "company": "EULER",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-euler-1138438",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138437",
+      "title": "Paid Media Strategist: Google & LI",
+      "company": "ProperExpression",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "marketing"
+      ],
+      "category": "marketing",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-paid-media-strategist-google-li-properexpression-1138437",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138436",
+      "title": "Proposal Pricing Analyst (Remote Opportunity)",
+      "company": "VetsEZ",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-proposal-pricing-analyst-remote-opportunity-vetsez-1138436",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138435",
+      "title": "Senior Customer Success Manager, Health Plans",
+      "company": "Urrly",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138434",
+      "title": "Customer Success Manager, Financial Institutions",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-financial-institutions-trm-labs-1138434",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138433",
+      "title": "Customer Experience Specialist",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-specialist-trm-labs-1138433",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138432",
+      "title": "Technical Support Engineer",
+      "company": "Nooks",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-nooks-1138432",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138431",
+      "title": "Senior Applied AI Specialist",
+      "company": "LaunchDarkly",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other"
+      ],
+      "category": "other",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-applied-ai-specialist-launchdarkly-1138431",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138429",
+      "title": "Cyber Support Analyst",
+      "company": "Spirit Omega Inc.",
+      "location": "Remote",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "analyst",
+        "design",
+        "hr",
+        "sys admin",
+        "infosec",
+        "customer support",
+        "exec",
+        "ops",
+        "digital nomad"
+      ],
+      "category": "analyst",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138428",
+      "title": "Senior Associate People Team",
+      "company": "Coefficient Giving",
+      "location": "Remote",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "design",
+        "hr",
+        "sys admin",
+        "infosec",
+        "education",
+        "customer support",
+        "dev",
+        "marketing",
+        "exec",
+        "payroll",
+        "c",
+        "admin"
+      ],
+      "category": "design",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138427",
+      "title": "VP Project Delivery",
+      "company": "Avalere Health",
+      "location": "US",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "design",
+        "education",
+        "customer support",
+        "marketing",
+        "finance",
+        "c",
+        "scheme",
+        "exec",
+        "senior",
+        "ops",
+        "medical",
+        "digital nomad"
+      ],
+      "category": "design",
+      "postedDate": "2026-12-02",
+      "url": "https://remoteOK.com/remote-jobs/remote-vp-project-delivery-avalere-health-1138427",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138426",
+      "title": "MSP Account Executive (SMB), ANZ",
+      "company": "Keeper Security",
+      "location": "Oceania",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-msp-account-executive-smb-anz-keeper-security-1138426",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138425",
+      "title": "DEX-Nexthink Support Engineer",
+      "company": "Anovia",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-dex-nexthink-support-engineer-anovia-1138425",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138424",
+      "title": "VP, Product Management",
+      "company": "6sense",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "product"
+      ],
+      "category": "product",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-vp-product-management-6sense-1138424",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138423",
+      "title": "Software Engineer, Financial Operations Engineering",
+      "company": "Warner Music Group",
+      "location": "Canada Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138422",
+      "title": "Enterprise Account Executive - Seattle",
+      "company": "Saviynt",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-seattle-saviynt-1138422",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138421",
+      "title": "Engineering Manager, Financial Operations Engineering",
+      "company": "Warner Music Group",
+      "location": "Canada Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138420",
+      "title": "Engagement Manager, Medicaid Analytics",
+      "company": "Arcadia",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "exec"
+      ],
+      "category": "exec",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138419",
+      "title": "Strategic Account Executive - Los Angeles",
+      "company": "Saviynt",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-los-angeles-saviynt-1138419",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138416",
+      "title": "Customer Support Specialist (Bilingual/Spanish)",
+      "company": "Super Dispatch",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-support-specialist-bilingual-spanish-super-dispatch-1138416",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138415",
+      "title": "Support Engineer",
+      "company": "EULER",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138413",
+      "title": "Manager, Customer Success & Retention",
+      "company": "Localize",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-customer-success-retention-localize-1138413",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138412",
+      "title": "L2 NOC Network Engineer",
+      "company": "Anovia",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-l2-noc-network-engineer-anovia-1138412",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138411",
+      "title": "Staff Product Designer, Design Systems",
+      "company": "Luxury Presence",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "design"
+      ],
+      "category": "design",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138410",
+      "title": "Senior Auditor, Certification Audit Forestry",
+      "company": "SGS",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "product"
+      ],
+      "category": "product",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-auditor-certification-audit-forestry-sgs-1138410",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138409",
+      "title": "Senior Recruiter, Product",
+      "company": "GitLab",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "exec"
+      ],
+      "category": "exec",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-product-gitlab-1138409",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138408",
+      "title": "Manager of Solutions Architecture",
+      "company": "Semgrep",
+      "location": "San Francisco",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "exec",
+        "design",
+        "sys admin",
+        "infosec",
+        "python",
+        "music",
+        "architecture",
+        "technical",
+        "customer support",
+        "dev",
+        "testing",
+        "speech"
+      ],
+      "category": "exec",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138389",
+      "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+      "company": "Rubrik Job Board",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-sales-specialist-cloud-dach-rubrik-job-board-1138389",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138383",
+      "title": "Market Specialist",
+      "company": "Quinto",
+      "location": "Remote",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other",
+        "analyst",
+        "crypto",
+        "finance",
+        "remote",
+        "remote work",
+        "part time",
+        "education"
+      ],
+      "category": "other",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138382",
+      "title": "Senior Customer Success Manager",
+      "company": "Abnormal",
+      "location": "UK Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-abnormal-1138382",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138381",
+      "title": "Staff Data Scientist - Core Revenue Retention",
+      "company": "HighLevel",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-01",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138380",
@@ -419,25 +1124,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138365",
-      "title": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
-      "company": "Welo Data",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-30",
-      "url": "https://remoteOK.com/remote-jobs/remote-japanese-multimedia-content-reviewer-apps-gaming-welo-data-1138365",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138363",
       "title": "International Audio/Video Remote Mandarin/Cantonese Interpreter",
       "company": "LSAWeb",
@@ -666,25 +1352,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138343",
-      "title": "Fieldglass/Beeline/VNDLY Technology Consultant",
-      "company": "Allegis Global Solutions",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-29",
-      "url": "https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138342",
       "title": "Regional Payroll Director, Americas",
       "company": "NielsenIQ",
@@ -757,25 +1424,6 @@
       "category": "exec",
       "postedDate": "2026-11-29",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138332",
-      "title": "Senior Full-stack Engineer (Python/React) - Advertising",
-      "company": "Truelogic Software",
-      "location": "Latin America",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "exec"
-      ],
-      "category": "exec",
-      "postedDate": "2026-11-29",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1261,25 +1909,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138227",
-      "title": "Account Manager II",
-      "company": "HighLevel",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-27",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138226",
       "title": "Area Sales Representative",
       "company": "Intuitive",
@@ -1295,25 +1924,6 @@
       "category": "sales",
       "postedDate": "2026-11-27",
       "url": "https://remoteOK.com/remote-jobs/remote-area-sales-representative-intuitive-1138226",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138225",
-      "title": "Strategic Account Manager - Louisiana and Mississippi",
-      "company": "AbbVie",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-27",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-manager-louisiana-and-mississippi-abbvie-1138225",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1451,25 +2061,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138215",
-      "title": "Bilingual French Support Representative - Streaming Services",
-      "company": "Sutherland",
-      "location": "Canada Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-11-27",
-      "url": "https://remoteOK.com/remote-jobs/remote-bilingual-french-support-representative-streaming-services-sutherland-1138215",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138214",
       "title": "Subsidiary General Ledger Accountant",
       "company": "Vultr",
@@ -1603,530 +2194,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138207",
-      "title": "Senior Account Executive (US West)",
-      "company": "Coder Technologies Inc.",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-27",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138205",
-      "title": "VP of Brand and Communications",
-      "company": "Oscilar",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-27",
-      "url": "https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138202",
-      "title": "Senior Software Developer",
-      "company": "Loopio Inc.",
-      "location": "Toronto",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "dev",
-        "design",
-        "amazon",
-        "react",
-        "hr",
-        "python",
-        "education",
-        "docker",
-        "technical",
-        "customer support",
-        "transcribing",
-        "testing"
-      ],
-      "category": "dev",
-      "postedDate": "2026-11-27",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138198",
-      "title": "Partner Sales Manager - EMEA Central (Eastern Europe)",
-      "company": "Snowflake",
-      "location": "Europe",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138196",
-      "title": "District Manager, Majors Financial Services",
-      "company": "Snowflake",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-district-manager-majors-financial-services-snowflake-1138196",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138195",
-      "title": "MSP Account Executive - DACH",
-      "company": "Rubrik Job Board",
-      "location": "Europe",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-msp-account-executive-dach-rubrik-job-board-1138195",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138193",
-      "title": "Account Executive, Japan",
-      "company": "Socket",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-japan-socket-1138193",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138192",
-      "title": "Director, Demand Generation",
-      "company": "ClickUp",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138191",
-      "title": "Senior Service Delivery Manager",
-      "company": "Vultr",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-service-delivery-manager-vultr-1138191",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138190",
-      "title": "Service Delivery Manager",
-      "company": "Vultr",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-service-delivery-manager-vultr-1138190",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138189",
-      "title": "Customer Success Manager",
-      "company": "Outmarket AI",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-outmarket-ai-1138189",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138188",
-      "title": "Support Operations Lead",
-      "company": "Zip",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138187",
-      "title": "Senior Frontend Engineer",
-      "company": "LastPass",
-      "location": "Europe",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138186",
-      "title": "Customer Service Representative",
-      "company": "Vultr",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-service-representative-vultr-1138186",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138184",
-      "title": "Enterprise Sales Engineer - Germany",
-      "company": "Datadog",
-      "location": "Europe",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "devops"
-      ],
-      "category": "devops",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138183",
-      "title": "Staff Compliance Engineer",
-      "company": "LiveKit",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138182",
-      "title": "Sr Dynamics 365 App Developer (remote)",
-      "company": "Protective Life",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138181",
-      "title": "Senior Energy Markets Analyst, PJM",
-      "company": "Voltus",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138178",
-      "title": "Sales Engineer",
-      "company": "Ethena",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-engineer-ethena-1138178",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138177",
-      "title": "Senior Director, Client Service (FIT)",
-      "company": "Bounteous",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-director-client-service-fit-bounteous-1138177",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138175",
-      "title": "Senior Accountant",
-      "company": "Ethena",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-ethena-1138175",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138174",
-      "title": "Senior Engineering Manager - Agentic Products",
-      "company": "Spotify",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-agentic-products-spotify-1138174",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138173",
-      "title": "Director of Software Engineering",
-      "company": "Warner Music Group",
-      "location": "Canada Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138172",
-      "title": "Partner Solution Architect, Partner Center of Excellence",
-      "company": "agiloft",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-solution-architect-partner-center-of-excellence-agiloft-1138172",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138171",
-      "title": "Head of Professional Services, NICE",
-      "company": "TTEC Digital",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-head-of-professional-services-nice-ttec-digital-1138171",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138170",
-      "title": "Developer Advocate - Network APIs",
-      "company": "aduna",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138169",
-      "title": "Enterprise Account Executive - Western US",
-      "company": "agiloft",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-11-26",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-western-us-agiloft-1138169",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remotive-2091212",
       "title": "Produktspezialist:in (German-speaking)",
       "company": "Creative Force",
@@ -2192,7 +2259,7 @@
         "research",
         "responsive"
       ],
-      "category": "All others",
+      "category": "All Others",
       "postedDate": "2026-11-19",
       "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
       "source": "Remotive",
@@ -2476,7 +2543,7 @@
         "social media",
         "AI/ML"
       ],
-      "category": "All others",
+      "category": "All Others",
       "postedDate": "2026-11-04",
       "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
       "source": "Remotive",
