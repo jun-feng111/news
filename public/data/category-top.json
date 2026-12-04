@@ -1,6 +1,18 @@
 {
   "AI": [
     {
+      "id": "2b8705319b4a",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "The biggest obstacle to runaway AI is paying for compute",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-04T13:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+      "score": 80,
+      "tags": []
+    },
+    {
       "id": "6382ff519401",
       "title": "T. Rowe Price raises $880M for late-stage startups",
       "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
@@ -9,19 +21,7 @@
       "category": "AI",
       "published": "2026-12-04T00:38:56.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "46fbf590378c",
-      "title": "The most important indicator in AI hasn&#8217;t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "summary": "The most important indicator in AI hasn&#8217;t turned red yet",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-03T19:59:55.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -35,9 +35,33 @@
       "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
       "score": 70,
       "tags": []
+    },
+    {
+      "id": "faac7fe787b8",
+      "title": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "summary": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-04T08:50:43.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182",
+      "score": 65,
+      "tags": []
     }
   ],
   "科技": [
+    {
+      "id": "059f8ebbeab8",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "summary": "Data centers and startups face big changes with new permitting bill",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-04T14:14:01.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "99be11bca27b",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -47,7 +71,7 @@
       "category": "科技",
       "published": "2026-12-04T00:35:52.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -59,7 +83,7 @@
       "category": "科技",
       "published": "2026-12-04T00:14:12.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -85,33 +109,71 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
       "score": 70,
       "tags": []
+    }
+  ],
+  "社会": [
+    {
+      "id": "02be60ccf759",
+      "title": "聚焦AI赋能，亚欧代表共话教师发展和学生成长路径",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741519.shtml",
+      "summary": "中新网北京12月2日电 记者从北京师范大学获悉，AI赋能教师教育创新发展国际研讨会近日在北京师范大学珠海校区举行。来自亚欧十余个国家和地区的国际组织代表、教育政策与治理专家、高校学者及一线教育工作者齐",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-02T10:31:18.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 60,
+      "tags": []
     },
     {
-      "id": "da3c87d65d66",
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "summary": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-03T21:43:28.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-      "score": 70,
+      "id": "a1b474a39d97",
+      "title": "中办、国办：加大完全中学、十二年一贯制学校建设力度",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741513.shtml",
+      "summary": "中新网12月2日电(袁秀月)中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》。意见提出，加强资源动态调配",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-02T10:09:47.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "f53d3bd6955c",
+      "title": "中办、国办：严禁地方党委和政府对教育行政部门和学校下达升学指标",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741511.shtml",
+      "summary": "中新网12月2日电(袁秀月)中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》。意见提出，扭转唯分应试导向",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-02T10:07:47.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "6fd4b1b15094",
+      "title": "中办、国办：向学生提供网络行为指导，规范学生上网行为",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741509.shtml",
+      "summary": "中新网12月2日电(袁秀月)中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》。意见提出，净化青少年网络空间",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-02T10:05:11.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "04b365d75b0e",
+      "title": "中办、国办：全面推行中小学校领导人员和教师交流轮岗",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741503.shtml",
+      "summary": "中新网12月2日电(袁秀月)中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》。意见提出，推进基础教育均衡发展",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-02T09:55:58.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
       "tags": []
     }
   ],
   "就业": [
-    {
-      "id": "22e242905243",
-      "title": "从BOSS直聘财报，看AI如何打开招聘平台的增长空间",
-      "url": "https://www.sohu.com/a/1106857632_121000872",
-      "summary": "过去两年，围绕AI和就业的讨论，大多集中在一个问题上：哪些人的工作会被AI取代。 程序员、设计师、客服、翻译，几乎每隔一段时间，就有一个职业被推到讨论中心",
-      "source": "Bing·BOSS直聘",
-      "category": "就业",
-      "published": "2026-11-28T08:04:00.000Z",
-      "image": "//q6.itc.cn/images01/20261126/f1a53bd403154facbdd0456f511947d8.jpeg",
-      "score": 60,
-      "tags": []
-    },
     {
       "id": "ebc064c53367",
       "title": "2026年东北电力运维培训中心，可靠之选看这里",
@@ -159,67 +221,17 @@
       "image": "https://inews.gtimg.com/news_ls/OI537F2477zo81mYmwNgsZy4ofJXogCJhvjfzeYyH8hhkAA_330330/0",
       "score": 60,
       "tags": []
-    }
-  ],
-  "社会": [
-    {
-      "id": "d0ec3e2b3190",
-      "title": "从浙江“村小”看AI时代乡村教育：如何看见每一个人？",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-01/10740486.shtml",
-      "summary": "中新网衢州12月1日电(林波)走进浙江省衢州市开化县齐溪镇中心学校的课堂，一块黑板正在“变身”。数学老师画下一个立体几何图形，空间结构随即在屏幕上立体呈现；科学课上，学生对着AI智伴“钱小娃”追问“为",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-01T03:16:44.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
     },
     {
-      "id": "29c85e24e5c7",
-      "title": "如何培养学生做AI的主人",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741062.shtml",
-      "summary": "教育部印发《中小学生人工智能素养框架(2026年版)》——",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-01T23:13:12.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "753857fa7b7e",
-      "title": "2026年下半年中小学教师资格考试（面试）将于12月5日至6日举行",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-01/10740578.shtml",
-      "summary": "这周末教资面试，预祝顺利",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-01T06:10:32.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "c9f18ff1342a",
-      "title": "当越来越多特殊儿童走进普通班级 如何给每个孩子“适合的教育”？",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-01/10740373.shtml",
-      "summary": "当越来越多特殊儿童走进普通班级——",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-01T00:07:14.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "9abc134b11fa",
-      "title": "2026民办高校行业发展论坛西安举办 共探生源新周期下价值重构",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-30/10740296.shtml",
-      "summary": "中新网西安11月30日电 (记者 李一璠)11月30日，价值重构：生源新周期下高校品牌与招生——2026民办高校行业发展论坛在西安欧亚学院举办。来自全国多地民办高校的负责人、教育专家与行业代表齐聚西安",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-11-30T13:41:44.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
+      "id": "6b2db6ac5ab1",
+      "title": "嵌入式AI融合时代：从功能实现到系统可信的技能跃迁",
+      "url": "https://www.csdn.net/detail/webblog_53396732/63894",
+      "summary": "我带过37个嵌入式团队，从ARM7单片机时代写汇编驱动，到今天用RISC-V+AI加速器做端侧大模型推理，亲眼见过太多人把“技能地图”当成考试大纲——背八股、刷面试题、赶热点工具链，结果三年后发现学的",
+      "source": "嵌入式开发·就业分析",
+      "category": "就业",
+      "published": "2026-11-11T22:35:00.000Z",
+      "image": "",
+      "score": 60,
       "tags": []
     }
   ],
@@ -249,6 +261,18 @@
       "tags": []
     },
     {
+      "id": "6a18b2c25368",
+      "title": "2026年岳阳市大学生创业就业法律政策宣讲暨宪法宣传周活动走进岳阳 ...",
+      "url": "https://www.sohu.com/a/1109529452_121106908",
+      "summary": "12月1日下午，由共青团岳阳市委员会、岳阳市中级人民法院、岳阳市人力资源和社会保障局主办，共青团岳阳学院委员会、湖南理工大学法学院承办，岳阳市青年创业就业公共法律服务中心协办的2026年岳阳市大学生创",
+      "source": "Bing·大学生就业政策",
+      "category": "政策",
+      "published": "2026-12-02T07:17:00.000Z",
+      "image": "https://q5.itc.cn/q_70/images03/20261202/0cdfc08ef6444873a5eff260c5a77894.jpeg",
+      "score": 50,
+      "tags": []
+    },
+    {
       "id": "bdcfae2a2848",
       "title": "2026年“春蕾绽放”女大学生创业微计划高校宣讲圆满举办",
       "url": "https://sc.people.com.cn/n2/2026/1128/c345167-41763702.html",
@@ -260,121 +284,110 @@
       "tags": []
     },
     {
-      "id": "9f854f823f41",
-      "title": "聚青创力，筑梦郴州丨2026年郴州市大学生创业政策宣讲活动火热开讲",
-      "url": "https://www.sohu.com/a/1107320186_121106908",
-      "summary": "“大学生个人创业担保贷款最高50万元，我们还没毕业的在校生能申请吗。需要什么担保条件，还是必须有孵化基地入驻资格",
+      "id": "efbaff561767",
+      "title": "四川举行“春蕾绽放”女大学生创业微计划高校宣讲会",
+      "url": "http://www.sc.xinhuanet.com/20261128/3e36b55984b34310826c1f422ecf8bfd/c.html",
+      "summary": "新华网成都11月28日电（记者胥冰洁）近日，由四川省妇女联合会主办，四川旅游学院、四川工商学院、四川护理职业学院、四川卫生康复职业学院、四川长江职业学院和四川省青年创业就业基金会联合承办的2026年“",
       "source": "Bing·大学生创业扶持政策",
       "category": "政策",
-      "published": "2026-11-27T09:33:00.000Z",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "b6246e4b1ad1",
-      "title": "“创响雁城&#183;政策云播”湖南交通工程学院专场直播开讲 全链条解读 ...",
-      "url": "https://news.qq.com/rain/a/20261127A0CFQS00",
-      "summary": "红网时间新闻11月27日讯（通讯员 李水华 邓翔 刘敏）为持续做好大学生创业扶持政策宣讲，进一步擦亮学校双创育人品牌，11月25日上午10时，由衡阳市广播电视台FM98。9综合广播推出的“创响雁城&#",
-      "source": "Bing·大学生创业扶持政策",
-      "category": "政策",
-      "published": "2026-11-27T08:38:00.000Z",
-      "image": "https://inews.gtimg.com/om_ls/Oc_bjkVoeUmXwZok1b1228arzbgqpBz3PQA81JDZbKS0UAA_330330/0",
+      "published": "2026-11-28T03:26:00.000Z",
+      "image": "http://sc.news.cn/logo_fx.jpg",
       "score": 50,
       "tags": []
     }
   ],
   "财经": [
     {
-      "id": "8fe304560024",
-      "title": "AI员工开始“三班倒”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742648.shtml",
+      "id": "e0667e85fefb",
+      "title": "中国自主研发全模块化无人艇“瑶光”在珠海公开亮相",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743091.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T05:34:59.000Z",
+      "published": "2026-12-04T14:18:02.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "7d7978ec159e",
-      "title": "古都大同出入境旅客连续两年超5万人次 内陆枢纽能级跃升",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742637.shtml",
+      "id": "40c82dc060be",
+      "title": "2026年中国电子竞技产业报告在北京发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743073.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T05:22:45.000Z",
+      "published": "2026-12-04T14:12:37.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "f36313d380da",
-      "title": "（乡村行·看振兴）福建尤溪：油茶果挂满枝头 产业融合铺就增收路",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742632.shtml",
+      "id": "6567677afed9",
+      "title": "中国自然资源部：持续推动人工智能更好服务资源安全保障",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743069.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T05:21:17.000Z",
+      "published": "2026-12-04T14:09:47.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "e655ce30a040",
-      "title": "江苏高邮整治网络餐饮：夜巡补空档 AI盯后厨",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742639.shtml",
+      "id": "76e053d4497a",
+      "title": "金观平：“波澜不惊”凸显能源安全底气",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743070.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T05:19:22.000Z",
+      "published": "2026-12-04T13:52:06.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "16529859d728",
-      "title": "义乌之外，金华的AB面：硬制造不追风口，短剧工厂扛住AI",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742641.shtml",
+      "id": "7bfb1dbe5f69",
+      "title": "第四届岳商大会开幕 发布12个“迎回建”标志性项目",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743055.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T05:17:34.000Z",
+      "published": "2026-12-04T13:37:07.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ],
   "开发": [
     {
-      "id": "6ea3bb3b2a58",
-      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&amp;utm_medium=article",
+      "id": "0f108a671073",
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-04T13:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/14/66/14369817a981962f22f750a4dfa7b966.jpeg"
+      "published": "2026-12-04T18:11:03.000Z",
+      "image": "https://static001.infoq.cn/resource/image/a8/8f/a874a19a2d39c1d4507531e85034cf8f.png"
     },
     {
-      "id": "09a096608dc1",
-      "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-      "url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&amp;utm_medium=article",
+      "id": "c0e48ffbac88",
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-04T12:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/43/2d/4322ef5c68e41661f765d5105f441f2d.jpg"
+      "published": "2026-12-04T17:21:24.000Z",
+      "image": "https://static001.infoq.cn/resource/image/84/5c/845e21cff76b55126910c80eff01895c.jpg"
     },
     {
-      "id": "979fed1e110d",
-      "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
-      "url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&amp;utm_medium=article",
+      "id": "926a22788158",
+      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+      "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-04T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/bc/03/bcb99b30f6285ff516a16e572ddd7203.jpeg"
+      "published": "2026-12-04T16:16:12.000Z",
+      "image": "https://static001.infoq.cn/resource/image/63/91/63d6e290caefbc4a39601faf6a5fda91.jpg"
     },
     {
-      "id": "a2f05c9873d3",
-      "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
-      "url": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&amp;utm_medium=article",
+      "id": "bd845524fd58",
+      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+      "url": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-04T10:20:15.000Z",
-      "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
+      "published": "2026-12-04T15:17:03.000Z",
+      "image": "https://static001.infoq.cn/resource/image/1f/7d/1f213bde1bf978a1f925dec59175477d.jpg"
     },
     {
-      "id": "e51dc522f630",
-      "title": "Grafana 13.3 新增共享仪表板变量和 Notebooks 功能",
-      "url": "https://www.infoq.cn/article/D0Gdap8SePLfUIJshgRJ?utm_source=rss&amp;utm_medium=article",
+      "id": "f80355194764",
+      "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
+      "url": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-04T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/a6/f9/a6710f0fef0ea459431cb76c10a3b6f9.jpg"
+      "published": "2026-12-04T14:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/0c/12/0ce37b75b15908a503af9e8605f53612.png"
     }
   ]
 }
