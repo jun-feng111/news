@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:25:36.340Z",
+  "updated": "2026-12-04T22:22:43.585Z",
   "count": 122,
   "sources": {
     "V2EX": 6,
@@ -139,9 +139,47 @@
       "region": "domestic"
     },
     {
-      "id": "remoteok-1138518",
-      "title": "Director, Sales - Retail Analytics/Retail Media",
-      "company": "NielsenIQ",
+      "id": "remoteok-1138527",
+      "title": "Senior Civil/Structural Forensic Engineer",
+      "company": "J.S. Held LLC",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-03",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138526",
+      "title": "Technical Project Manager, Commercial Integrations",
+      "company": "QIMA",
+      "location": "UK Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "marketing"
+      ],
+      "category": "marketing",
+      "postedDate": "2026-12-03",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138524",
+      "title": "Underground Transmission Engineer - U.S. Remote",
+      "company": "AECOM",
       "location": "US Only",
       "remote": false,
       "salaryText": "",
@@ -153,7 +191,7 @@
       ],
       "category": "customer support",
       "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
+      "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -424,25 +462,6 @@
       "category": "marketing",
       "postedDate": "2026-12-03",
       "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138496",
-      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-      "company": "Grafana Labs",
-      "location": "Europe",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -2096,25 +2115,6 @@
       "category": "product",
       "postedDate": "2026-11-30",
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138372",
-      "title": "Underwriting Consultant",
-      "company": "Protective Life",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "other"
-      ],
-      "category": "other",
-      "postedDate": "2026-11-30",
-      "url": "https://remoteOK.com/remote-jobs/remote-underwriting-consultant-protective-life-1138372",
       "source": "RemoteOK",
       "region": "foreign"
     },
