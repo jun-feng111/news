@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:02:56.376Z",
+  "updated": "2026-12-05T22:11:55.823Z",
   "count": 121,
   "sources": {
     "V2EX": 7,
@@ -156,6 +156,44 @@
       "url": "https://www.v2ex.com/t/1261865",
       "source": "V2EX",
       "region": "domestic"
+    },
+    {
+      "id": "remoteok-1138580",
+      "title": "Membership Content Producer",
+      "company": "Healthy Gamer",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-04",
+      "url": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138577",
+      "title": "LATAM- Virtual Events Coordinator (Argentina Listed for Platform Purposes)",
+      "company": "Ruvixx",
+      "location": "Latin America",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "marketing"
+      ],
+      "category": "marketing",
+      "postedDate": "2026-12-04",
+      "url": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138574",
@@ -2041,44 +2079,6 @@
       "category": "marketing",
       "postedDate": "2026-12-02",
       "url": "https://remoteOK.com/remote-jobs/remote-retail-e-commerce-coordinator-crossfit-1138446",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138445",
-      "title": "Growth Manager, Marketing & Sales",
-      "company": "Silverback Strategies",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-growth-manager-marketing-sales-silverback-strategies-1138445",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138443",
-      "title": "Version2.ai Business Development Representative",
-      "company": "Givzey",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443",
       "source": "RemoteOK",
       "region": "foreign"
     },

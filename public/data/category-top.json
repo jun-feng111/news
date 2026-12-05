@@ -1,6 +1,30 @@
 {
   "AI": [
     {
+      "id": "3a1adfac57c7",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-05T18:51:03.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+      "score": 80,
+      "tags": []
+    },
+    {
+      "id": "5546d25f278a",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "summary": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-05T16:15:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
+      "score": 75,
+      "tags": []
+    },
+    {
       "id": "17f3daa48d3c",
       "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -13,27 +37,77 @@
       "tags": []
     },
     {
-      "id": "f46bdc2e5157",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "summary": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "id": "00333832e983",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-12-04T21:02:42.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+      "published": "2026-12-05T20:22:40.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "score": 70,
+      "tags": []
+    }
+  ],
+  "科技": [
+    {
+      "id": "435db3f7d382",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Jensen Huang does not recall",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-05T16:45:11.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
       "score": 75,
       "tags": []
     },
     {
-      "id": "2b8705319b4a",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "summary": "The biggest obstacle to runaway AI is paying for compute",
+      "id": "094cd3616d48",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "summary": "8 more iPhone Duo apps that put its foldable screen to good use",
       "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-04T13:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+      "category": "科技",
+      "published": "2026-12-05T15:18:36.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/iphone-duo-GettyImages-2303814147.jpg?w=1024",
       "score": 70,
+      "tags": []
+    },
+    {
+      "id": "d819e23b5d9c",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "summary": "Yo is back to remind us of a time when the internet was fun",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-04T22:22:13.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "61551e79c6fc",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "summary": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-05T17:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902",
+      "score": 65,
+      "tags": []
+    },
+    {
+      "id": "dd2258af7ac2",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-04T22:07:35.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+      "score": 65,
       "tags": []
     }
   ],
@@ -48,18 +122,6 @@
       "published": "2026-12-05T01:29:08.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
       "score": 70,
-      "tags": []
-    },
-    {
-      "id": "ebc064c53367",
-      "title": "2026年东北电力运维培训中心，可靠之选看这里",
-      "url": "https://www.sohu.com/a/1106563753_123003178",
-      "summary": "随着 双碳 目标持续推进，新能源电力行业进入快速发展期。2025年国家能源局发布的数据显示，全国风电、光伏发电装机容量已突破14亿千瓦",
-      "source": "Bing·测试运维薪资",
-      "category": "就业",
-      "published": "2026-11-28T21:42:00.000Z",
-      "image": "//q8.itc.cn/images01/20261126/f00e76f8f5214ae7bfa18bcf5a26bc99.jpeg",
-      "score": 60,
       "tags": []
     },
     {
@@ -97,66 +159,16 @@
       "image": "https://inews.gtimg.com/news_ls/OI537F2477zo81mYmwNgsZy4ofJXogCJhvjfzeYyH8hhkAA_330330/0",
       "score": 60,
       "tags": []
-    }
-  ],
-  "科技": [
-    {
-      "id": "d819e23b5d9c",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "summary": "Yo is back to remind us of a time when the internet was fun",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-04T22:22:13.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
-      "score": 70,
-      "tags": []
     },
     {
-      "id": "dd2258af7ac2",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-04T22:07:35.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "1ba4725931ac",
-      "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "summary": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-04T18:52:15.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "059f8ebbeab8",
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "summary": "Data centers and startups face big changes with new permitting bill",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-04T14:14:01.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "c988f1852cd8",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "summary": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-04T20:51:06.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024",
+      "id": "6b2db6ac5ab1",
+      "title": "嵌入式AI融合时代：从功能实现到系统可信的技能跃迁",
+      "url": "https://www.csdn.net/detail/webblog_53396732/63894",
+      "summary": "我带过37个嵌入式团队，从ARM7单片机时代写汇编驱动，到今天用RISC-V+AI加速器做端侧大模型推理，亲眼见过太多人把“技能地图”当成考试大纲——背八股、刷面试题、赶热点工具链，结果三年后发现学的",
+      "source": "嵌入式开发·就业分析",
+      "category": "就业",
+      "published": "2026-11-11T22:35:00.000Z",
+      "image": "",
       "score": 60,
       "tags": []
     }
@@ -249,6 +261,18 @@
       "tags": []
     },
     {
+      "id": "123fafc2e7d8",
+      "title": "贵州省政府新闻办举行贵州省就业工作情况新闻发布会",
+      "url": "https://www.sohu.com/a/1109777734_121106902",
+      "summary": "2026年12月3日（星期四）10:00，贵州省政府新闻办举行贵州省就业工作情况新闻发布会，邀请省人力资源社会保障厅党组书记、厅长黄家忠；省人力资源社会保障厅党组成员、副厅长，新闻发言人肖震；省民政厅",
+      "source": "Bing·人社部就业创业政策",
+      "category": "政策",
+      "published": "2026-12-03T04:43:00.000Z",
+      "image": "https://q0.itc.cn/q_70/images03/20261203/54d8c975a4d44b8783b97490812d8c76.jpeg",
+      "score": 55,
+      "tags": []
+    },
+    {
       "id": "fad238bd8b8e",
       "title": "济南落实“支持创业9条政策措施” “真金白银”支持大学生等重点 ...",
       "url": "https://sd.ifeng.com/c/8yORWLZWIyX",
@@ -268,24 +292,85 @@
       "source": "就业创业政策",
       "category": "政策",
       "published": "2026-09-18T03:29:00.000Z",
-      "image": "",
+      "score": 55,
+      "tags": []
+    }
+  ],
+  "开发": [
+    {
+      "id": "fc635f9075a8",
+      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/gR8h8g0pDgycSMZLE4MJ",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-03T18:34:15.000Z",
+      "image": "https://static001.infoq.cn/resource/image/82/c5/82b78f33e7293321c7217ee695718ac5.png",
       "score": 55,
       "tags": []
     },
     {
-      "id": "6a18b2c25368",
-      "title": "2026年岳阳市大学生创业就业法律政策宣讲暨宪法宣传周活动走进岳阳 ...",
-      "url": "https://www.sohu.com/a/1109529452_121106908",
-      "summary": "12月1日下午，由共青团岳阳市委员会、岳阳市中级人民法院、岳阳市人力资源和社会保障局主办，共青团岳阳学院委员会、湖南理工大学法学院承办，岳阳市青年创业就业公共法律服务中心协办的2026年岳阳市大学生创",
-      "source": "Bing·大学生就业政策",
-      "category": "政策",
-      "published": "2026-12-02T07:17:00.000Z",
-      "image": "https://q5.itc.cn/q_70/images03/20261202/0cdfc08ef6444873a5eff260c5a77894.jpeg",
+      "id": "29ce6b588cc1",
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/h6bhTudo7gSSKDCXsqzA",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-03T21:47:44.000Z",
+      "image": "https://static001.infoq.cn/resource/image/1d/e4/1db94875c8b1f47179d75af2180b8be4.jpeg",
       "score": 50,
       "tags": []
+    },
+    {
+      "id": "193b34b2359a",
+      "title": "企业 AI 的下一场硬仗，在数据层",
+      "url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/48uOux7Pw8YGiXpbBMMl",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-03T21:42:25.000Z",
+      "image": "https://static001.infoq.cn/resource/image/df/8c/df209292aab4c552cd21e4a6yyd3a58c.png",
+      "score": 45,
+      "tags": []
+    },
+    {
+      "id": "eb989cdcee66",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-05T11:09:13.000Z",
+      "image": "https://static001.infoq.cn/resource/image/68/af/6855765deabb64e0a9844d42d929f1af.png"
+    },
+    {
+      "id": "3108cc111435",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-05T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/b6/16/b6864ba3f31ca2e4aafc1acd7fb73816.png"
     }
   ],
   "财经": [
+    {
+      "id": "83a0fb96b63e",
+      "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
+      "source": "中新网财经",
+      "category": "财经",
+      "published": "2026-12-05T14:24:28.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+    },
+    {
+      "id": "5c794fe70f47",
+      "title": "中外科学家云南腾冲论道通用人工智能",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
+      "source": "中新网财经",
+      "category": "财经",
+      "published": "2026-12-05T14:21:54.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+    },
     {
       "id": "9fc51857cd72",
       "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
@@ -312,71 +397,6 @@
       "category": "财经",
       "published": "2026-12-05T12:31:58.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "9f9383bad15d",
-      "title": "从道地药材到全球市场：中医药供应链国际合作大会聚焦跨境协同",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743476.shtml",
-      "source": "中新网财经",
-      "category": "财经",
-      "published": "2026-12-05T12:30:50.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "25b2e0cf0c0f",
-      "title": "从舞台迈向工位 中国机器人开启“作业模式”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743433.shtml",
-      "source": "中新网财经",
-      "category": "财经",
-      "published": "2026-12-05T12:10:25.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    }
-  ],
-  "开发": [
-    {
-      "id": "eb989cdcee66",
-      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-05T11:09:13.000Z",
-      "image": "https://static001.infoq.cn/resource/image/68/af/6855765deabb64e0a9844d42d929f1af.png"
-    },
-    {
-      "id": "3108cc111435",
-      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-05T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/b6/16/b6864ba3f31ca2e4aafc1acd7fb73816.png"
-    },
-    {
-      "id": "7f603d360916",
-      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-05T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/18/d1/1803a9532f3e3b5137d1df50624487d1.png"
-    },
-    {
-      "id": "a061e4995745",
-      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
-      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-05T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/80/da/80f84cb9db9408ca07e43cc5575c5bda.jpg"
-    },
-    {
-      "id": "0f108a671073",
-      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-04T18:11:03.000Z",
-      "image": "https://static001.infoq.cn/resource/image/a8/8f/a874a19a2d39c1d4507531e85034cf8f.png"
     }
   ]
 }
