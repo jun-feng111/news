@@ -1,6 +1,18 @@
 {
   "AI": [
     {
+      "id": "17f3daa48d3c",
+      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-05T00:14:47.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "score": 80,
+      "tags": []
+    },
+    {
       "id": "f46bdc2e5157",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -9,7 +21,7 @@
       "category": "AI",
       "published": "2026-12-04T21:02:42.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -23,33 +35,83 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
       "score": 75,
       "tags": []
-    },
+    }
+  ],
+  "就业": [
     {
-      "id": "6382ff519401",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "summary": " Rowe Price raises $880M for late-stage startups",
+      "id": "6fe36d491058",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-04T00:38:56.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
-      "score": 70,
+      "category": "就业",
+      "published": "2026-12-05T01:29:08.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+      "score": 75,
       "tags": []
     },
     {
-      "id": "faac7fe787b8",
-      "title": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "summary": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-04T08:50:43.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182",
+      "id": "ebc064c53367",
+      "title": "2026年东北电力运维培训中心，可靠之选看这里",
+      "url": "https://www.sohu.com/a/1106563753_123003178",
+      "summary": "随着 双碳 目标持续推进，新能源电力行业进入快速发展期。2025年国家能源局发布的数据显示，全国风电、光伏发电装机容量已突破14亿千瓦",
+      "source": "Bing·测试运维薪资",
+      "category": "就业",
+      "published": "2026-11-28T21:42:00.000Z",
+      "image": "//q8.itc.cn/images01/20261126/f00e76f8f5214ae7bfa18bcf5a26bc99.jpeg",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "56614ed4522b",
+      "title": "闪电快讯｜智联招聘CEO康雁：“组织智能”仍在摸索中，企业卡点 ...",
+      "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahkve7358319.shtml",
+      "summary": "11月27日晚，2026中国年度最佳雇主颁奖盛典正式举办，并发布《2026雇佣关系趋势报告》。中国年度最佳雇主评选始于2005年，由智联招聘、北京大学社会调查研究中心、北京大学国家发展研究院共同发起",
+      "source": "智联招聘",
+      "category": "就业",
+      "published": "2026-11-27T16:00:00.000Z",
+      "image": "//n.sinaimg.cn/front20261128ac/298/w700h398/20261128/8458-8ba9cd644c54d7358bbdebb7d02a96b7.png",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "054c7e39ec49",
+      "title": "专家解读职场人机协作新阶段 就业友好型制度亟待配套",
+      "url": "https://finance.sina.com.cn/stock/t/2026-12-02/doc-inkatrph9392261.shtml",
+      "summary": "2026年，具备任务规划、工具调用和连续执行能力的智能体加速进入办公、客服、研发和运营等场景，人工智能从个体效率工具逐步嵌入组织任务分配与协作链条。智联招聘近期发布的《2026中国年度最佳雇主评选报告",
+      "source": "智联招聘",
+      "category": "就业",
+      "published": "2026-12-02T00:19:00.000Z",
+      "image": "https://n.sinaimg.cn/finance/transform/260/w880h180/20180326/zi4T-fysqfnf9377213.png",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "53250bd99a1a",
+      "title": "65%的AI岗要求Java能力，薪资比纯后端高63%——Java没有被AI埋掉，是 ...",
+      "url": "https://www.sohu.com/a/1103952269_122839655",
+      "summary": "过去两年，写Java的人听到最多的一句话大概是“Java要完了”。但招聘数据给出的是另一个故事：65%的AI相关岗位要求候选人具备Java能力，同一批岗位薪资相对纯后端岗有约63%的溢价；AI应用开发",
+      "source": "就业报告",
+      "category": "就业",
+      "published": "2026-11-20T01:43:00.000Z",
+      "image": "",
       "score": 60,
       "tags": []
     }
   ],
   "科技": [
+    {
+      "id": "d819e23b5d9c",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "summary": "Yo is back to remind us of a time when the internet was fun",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-04T22:22:13.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "dd2258af7ac2",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -59,7 +121,7 @@
       "category": "科技",
       "published": "2026-12-04T22:07:35.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -71,7 +133,7 @@
       "category": "科技",
       "published": "2026-12-04T18:52:15.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -87,18 +149,6 @@
       "tags": []
     },
     {
-      "id": "99be11bca27b",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "summary": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-04T00:35:52.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-      "score": 70,
-      "tags": []
-    },
-    {
       "id": "c988f1852cd8",
       "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
       "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
@@ -107,7 +157,7 @@
       "category": "科技",
       "published": "2026-12-04T20:51:06.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024",
-      "score": 65,
+      "score": 60,
       "tags": []
     }
   ],
@@ -122,6 +172,18 @@
       "published": "2026-12-02T10:31:18.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 60,
+      "tags": []
+    },
+    {
+      "id": "0df772c0ec3e",
+      "title": "基础教育重磅意见发布 体育课、实践课有这些新变化",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-03/10741865.shtml",
+      "summary": "昨天(2日)，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》(以下简称《意见》)，这是新中国成立以来首个以党中央、国务院名义对基础教育改革发展作出的系统性制度安排，《意见》立",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-03T03:10:55.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
       "tags": []
     },
     {
@@ -159,83 +221,21 @@
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 55,
       "tags": []
-    },
-    {
-      "id": "04b365d75b0e",
-      "title": "中办、国办：全面推行中小学校领导人员和教师交流轮岗",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741503.shtml",
-      "summary": "中新网12月2日电(袁秀月)中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》。意见提出，推进基础教育均衡发展",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-02T09:55:58.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    }
-  ],
-  "就业": [
-    {
-      "id": "ebc064c53367",
-      "title": "2026年东北电力运维培训中心，可靠之选看这里",
-      "url": "https://www.sohu.com/a/1106563753_123003178",
-      "summary": "随着 双碳 目标持续推进，新能源电力行业进入快速发展期。2025年国家能源局发布的数据显示，全国风电、光伏发电装机容量已突破14亿千瓦",
-      "source": "Bing·测试运维薪资",
-      "category": "就业",
-      "published": "2026-11-28T21:42:00.000Z",
-      "image": "//q8.itc.cn/images01/20261126/f00e76f8f5214ae7bfa18bcf5a26bc99.jpeg",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "054c7e39ec49",
-      "title": "专家解读职场人机协作新阶段 就业友好型制度亟待配套",
-      "url": "https://finance.sina.com.cn/stock/t/2026-12-02/doc-inkatrph9392261.shtml",
-      "summary": "2026年，具备任务规划、工具调用和连续执行能力的智能体加速进入办公、客服、研发和运营等场景，人工智能从个体效率工具逐步嵌入组织任务分配与协作链条。智联招聘近期发布的《2026中国年度最佳雇主评选报告",
-      "source": "智联招聘",
-      "category": "就业",
-      "published": "2026-12-02T00:19:00.000Z",
-      "image": "https://n.sinaimg.cn/finance/transform/260/w880h180/20180326/zi4T-fysqfnf9377213.png",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "56614ed4522b",
-      "title": "闪电快讯｜智联招聘CEO康雁：“组织智能”仍在摸索中，企业卡点 ...",
-      "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahkve7358319.shtml",
-      "summary": "11月27日晚，2026中国年度最佳雇主颁奖盛典正式举办，并发布《2026雇佣关系趋势报告》。中国年度最佳雇主评选始于2005年，由智联招聘、北京大学社会调查研究中心、北京大学国家发展研究院共同发起",
-      "source": "智联招聘",
-      "category": "就业",
-      "published": "2026-11-27T16:00:00.000Z",
-      "image": "//n.sinaimg.cn/front20261128ac/298/w700h398/20261128/8458-8ba9cd644c54d7358bbdebb7d02a96b7.png",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "53250bd99a1a",
-      "title": "65%的AI岗要求Java能力，薪资比纯后端高63%——Java没有被AI埋掉，是 ...",
-      "url": "https://www.sohu.com/a/1103952269_122839655",
-      "summary": "过去两年，写Java的人听到最多的一句话大概是“Java要完了”。但招聘数据给出的是另一个故事：65%的AI相关岗位要求候选人具备Java能力，同一批岗位薪资相对纯后端岗有约63%的溢价；AI应用开发",
-      "source": "就业报告",
-      "category": "就业",
-      "published": "2026-11-20T01:43:00.000Z",
-      "image": "",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "8a959fed6fa5",
-      "title": "5年运维人自述：年轻人去乌兰察布看机房，真能月薪3万吗？",
-      "url": "https://news.qq.com/rain/a/20261104A03U5J00",
-      "summary": "任谁都想不到，一座以农牧业为主，GDP排名常年靠后的五线小城，竟会踩中AI红利，一跃成为香饽饽。 从2023年快手自建智算中心，到今年4月DeepSeek发布高薪岗位，在乌兰察布招聘多个数据中心岗位，",
-      "source": "就业报告",
-      "category": "就业",
-      "published": "2026-11-04T01:17:00.000Z",
-      "image": "https://inews.gtimg.com/news_ls/OI537F2477zo81mYmwNgsZy4ofJXogCJhvjfzeYyH8hhkAA_330330/0",
-      "score": 60,
-      "tags": []
     }
   ],
   "政策": [
+    {
+      "id": "94d1ff1a324c",
+      "title": "集中整治・政策清单｜2026年浠水县就业创业帮扶政策",
+      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavyue9035207.shtml",
+      "summary": "群众关切在哪里，整治就跟进到哪里。群众身边不正之风和腐败问题集中整治，落脚点在办好民生实事、规范权力运行",
+      "source": "Bing·高校毕业生就业创业政策",
+      "category": "政策",
+      "published": "2026-12-03T01:16:00.000Z",
+      "image": "//n.sinaimg.cn/front20261203ac/225/w1280h545/20261203/b480-5bdee85a00b6ea1bedc450c6192a85c0.jpg",
+      "score": 55,
+      "tags": []
+    },
     {
       "id": "fad238bd8b8e",
       "title": "济南落实“支持创业9条政策措施” “真金白银”支持大学生等重点 ...",
@@ -256,7 +256,6 @@
       "source": "就业创业政策",
       "category": "政策",
       "published": "2026-09-18T03:29:00.000Z",
-      "image": "",
       "score": 55,
       "tags": []
     },
@@ -273,78 +272,102 @@
       "tags": []
     },
     {
-      "id": "efbaff561767",
-      "title": "四川举行“春蕾绽放”女大学生创业微计划高校宣讲会",
-      "url": "http://www.sc.xinhuanet.com/20261128/3e36b55984b34310826c1f422ecf8bfd/c.html",
-      "summary": "新华网成都11月28日电（记者胥冰洁）近日，由四川省妇女联合会主办，四川旅游学院、四川工商学院、四川护理职业学院、四川卫生康复职业学院、四川长江职业学院和四川省青年创业就业基金会联合承办的2026年“",
+      "id": "0c0d26efcd38",
+      "title": "对接创业搭子！临翔区百名青年现场“交换资源”",
+      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavyue9049538.shtml",
+      "summary": "12月1日，由共青团临翔区委主办、临翔区青年创业协会承办的“智汇临翔&#183;青春建功”青年创业沙龙在山雀咖啡举行。来自全区的青创协会会员、临翔村播小院青年创作者、创业青年和返乡大学生们把需求和资源",
       "source": "Bing·大学生创业扶持政策",
       "category": "政策",
-      "published": "2026-11-28T03:26:00.000Z",
-      "image": "http://sc.news.cn/logo_fx.jpg",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "581f66c36b06",
-      "title": "2026-07-01教育部办公厅 国家广播电视总局办公厅关于开展2026年高校毕业生就业典型宣传季活动的通知",
-      "url": "https://www.moe.gov.cn/srcsite/A15/s3265/202611/t20261123_1459236.html",
-      "summary": "2026-07-01教育部办公厅 国家广播电视总局办公厅关于开展2026年高校毕业生就业典型宣传季活动的通知",
-      "source": "教育部",
-      "category": "政策",
-      "published": "2026-11-23T00:00:00.000Z",
-      "image": "https://www.moe.gov.cn/srcsite/images/scy_jyb_lgo_03.png",
+      "published": "2026-12-03T01:33:00.000Z",
+      "image": "//n.sinaimg.cn/front20261203ac/225/w1280h545/20261203/775e-4f1ea5f766c10fd35497781d31c11e72.jpg",
       "score": 50,
       "tags": []
     }
   ],
   "财经": [
     {
-      "id": "8d65f9568cce",
-      "title": "【中国游记】中式“量体裁衣”火了！外国人为啥爱来这里做衣服？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743123.shtml",
+      "id": "1f4b4c70b27d",
+      "title": "11月中国大宗商品价格指数同比上涨15.5%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743212.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T15:31:08.000Z",
+      "published": "2026-12-05T03:43:19.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "51a8cf9ea9d5",
-      "title": "从产地标签到“小时级”出海：义乌市场如何通联全球",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743118.shtml",
+      "id": "fe7a46c14baa",
+      "title": "中国新型CR450动车组完成设计定型",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T15:17:13.000Z",
+      "published": "2026-12-05T03:36:31.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "e6bdd10ed0fa",
-      "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
+      "id": "ec53d76e9483",
+      "title": "甘肃亮出风光家底 明确延链强链",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743188.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T14:41:53.000Z",
+      "published": "2026-12-05T03:34:23.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "291296114c12",
-      "title": "“海南鲜品”冬交会亮出品牌体系拓展海外市场",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743112.shtml",
+      "id": "b9005e1e6051",
+      "title": "数智赋能产教融合，启牛学堂携手河北金融学院共育金融人才",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743195.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T14:38:13.000Z",
+      "published": "2026-12-05T03:33:53.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "6fa46e54353f",
-      "title": "广东出台政策性银行与地方法人机构深化同业合作实施方案",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743109.shtml",
+      "id": "16c7eeb0eedc",
+      "title": "机构调查：英国建筑业指数回落 住宅建造大幅走弱",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743177.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-04T14:34:04.000Z",
+      "published": "2026-12-05T03:14:42.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ],
   "开发": [
+    {
+      "id": "eb989cdcee66",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-05T11:09:13.000Z",
+      "image": "https://static001.infoq.cn/resource/image/68/af/6855765deabb64e0a9844d42d929f1af.png"
+    },
+    {
+      "id": "3108cc111435",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-05T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/b6/16/b6864ba3f31ca2e4aafc1acd7fb73816.png"
+    },
+    {
+      "id": "7f603d360916",
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-05T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/18/d1/1803a9532f3e3b5137d1df50624487d1.png"
+    },
+    {
+      "id": "a061e4995745",
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-05T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/80/da/80f84cb9db9408ca07e43cc5575c5bda.jpg"
+    },
     {
       "id": "0f108a671073",
       "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
@@ -353,42 +376,6 @@
       "category": "开发",
       "published": "2026-12-04T18:11:03.000Z",
       "image": "https://static001.infoq.cn/resource/image/a8/8f/a874a19a2d39c1d4507531e85034cf8f.png"
-    },
-    {
-      "id": "c0e48ffbac88",
-      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-04T17:21:24.000Z",
-      "image": "https://static001.infoq.cn/resource/image/84/5c/845e21cff76b55126910c80eff01895c.jpg"
-    },
-    {
-      "id": "926a22788158",
-      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-04T16:16:12.000Z",
-      "image": "https://static001.infoq.cn/resource/image/63/91/63d6e290caefbc4a39601faf6a5fda91.jpg"
-    },
-    {
-      "id": "bd845524fd58",
-      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "url": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-04T15:17:03.000Z",
-      "image": "https://static001.infoq.cn/resource/image/1f/7d/1f213bde1bf978a1f925dec59175477d.jpg"
-    },
-    {
-      "id": "f80355194764",
-      "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
-      "url": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-04T14:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/0c/12/0ce37b75b15908a503af9e8605f53612.png"
     }
   ]
 }

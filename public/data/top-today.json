@@ -1,5 +1,41 @@
 [
   {
+    "id": "17f3daa48d3c",
+    "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "summary": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+    "source": "TechCrunch",
+    "category": "AI",
+    "published": "2026-12-05T00:14:47.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+    "score": 80,
+    "tags": []
+  },
+  {
+    "id": "6fe36d491058",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "summary": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "source": "TechCrunch",
+    "category": "就业",
+    "published": "2026-12-05T01:29:08.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+    "score": 75,
+    "tags": []
+  },
+  {
+    "id": "d819e23b5d9c",
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+    "summary": "Yo is back to remind us of a time when the internet was fun",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-04T22:22:13.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
+    "score": 75,
+    "tags": []
+  },
+  {
     "id": "f46bdc2e5157",
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -8,30 +44,6 @@
     "category": "AI",
     "published": "2026-12-04T21:02:42.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
-    "score": 80,
-    "tags": []
-  },
-  {
-    "id": "dd2258af7ac2",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "summary": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "source": "TechCrunch",
-    "category": "科技",
-    "published": "2026-12-04T22:07:35.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-    "score": 75,
-    "tags": []
-  },
-  {
-    "id": "1ba4725931ac",
-    "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "summary": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-    "source": "TechCrunch",
-    "category": "科技",
-    "published": "2026-12-04T18:52:15.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
     "score": 75,
     "tags": []
   },
@@ -48,6 +60,30 @@
     "tags": []
   },
   {
+    "id": "dd2258af7ac2",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "summary": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-04T22:07:35.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+    "score": 70,
+    "tags": []
+  },
+  {
+    "id": "1ba4725931ac",
+    "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "summary": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-04T18:52:15.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+    "score": 70,
+    "tags": []
+  },
+  {
     "id": "059f8ebbeab8",
     "title": "Data centers and startups face big changes with new permitting bill",
     "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -60,30 +96,6 @@
     "tags": []
   },
   {
-    "id": "6382ff519401",
-    "title": "T. Rowe Price raises $880M for late-stage startups",
-    "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-    "summary": " Rowe Price raises $880M for late-stage startups",
-    "source": "TechCrunch",
-    "category": "AI",
-    "published": "2026-12-04T00:38:56.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
-    "score": 70,
-    "tags": []
-  },
-  {
-    "id": "99be11bca27b",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "summary": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "source": "TechCrunch",
-    "category": "科技",
-    "published": "2026-12-04T00:35:52.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-    "score": 70,
-    "tags": []
-  },
-  {
     "id": "c988f1852cd8",
     "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
     "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
@@ -92,7 +104,7 @@
     "category": "科技",
     "published": "2026-12-04T20:51:06.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024",
-    "score": 65,
+    "score": 60,
     "tags": []
   },
   {
@@ -104,18 +116,6 @@
     "category": "科技",
     "published": "2026-12-04T14:29:53.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800",
-    "score": 60,
-    "tags": []
-  },
-  {
-    "id": "faac7fe787b8",
-    "title": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
-    "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "summary": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
-    "source": "TechCrunch",
-    "category": "AI",
-    "published": "2026-12-04T08:50:43.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182",
     "score": 60,
     "tags": []
   }
