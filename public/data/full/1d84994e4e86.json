@@ -1,0 +1,7 @@
+{
+  "id": "1d84994e4e86",
+  "title": "29. 先进先出FIFO！ArkTS队列Queue实战全解 - 老陈说编程",
+  "url": "https://www.cnblogs.com/halfcode/p/23881803",
+  "contentZh": "",
+  "contentFull": "\n消息要按收到的顺序处理，乱了就会出问题。Queue 从尾部进去、从头部出来，先进先出，进出都是 O(1)。\n动画视频在《先进先出FIFO！ArkTS队列Queue实战全解》。\n导入与创建\n从 @kit.ArkTS 导入 Queue。用 new 建一个实例，尖括号里写 string，stationery 里就只能放字符串。\n\nimport { Queue } from '@kit.ArkTS';\nlet stationery: Queue<string> = new Queue();\n\n这行没有打印。stationery 刚建好，里面是空的。后面的入队、查看、出队都改这一个队列。\n入队\nadd(element) 把元素加到队尾。Queue 只能从尾部进，不能从头部进。下面连续加三次。Queue 没有把整个队列转成字符串的方法，加完用 for...of 逐个打出来。forEach 也可以。\n\nstationery.add('铅笔');\nstationery.add('橡皮');\nstationery.add('尺子');\nfor (let item of stationery) {\n  console.log(item);\n}\n\n三次都接到队尾。铅笔最先进去，所以排在队首，后面是橡皮、尺子。日志三行是铅笔、橡皮、尺子。\n先开启预览器，再打开日志面板，按 Ctrl + S 保存，才能看到输出。后面的 console.log 也一样。\n\n先入队的铅笔在队首，最后入队的尺子在队尾。\n查看队首\ngetFirst() 读取队首元素，只看不删，元素还在队列里。\n\nconsole.log(stationery.getFirst());\n\n队首仍是铅笔。日志打出铅笔。队列还是铅笔、橡皮、尺子。\n出队\npop() 把队首摘出来并返回。摘走的就是最早入队的那个。\n\nstationery.pop();\n\n这行没有打印。返回值是铅笔，队首被删掉。橡皮补到队首，队列变成橡皮、尺子。\n\n铅笔已经出队。橡皮成为新的队首。\n再弹出一次，取出现在的队首。\n\nstationery.pop();\n\n这次返回橡皮，橡皮被删掉。队列里只剩尺子。它既是队首，也是队尾。\n\n橡皮出队之后，只剩下尺子。\n\n"
+}
