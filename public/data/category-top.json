@@ -125,6 +125,18 @@
       "tags": []
     },
     {
+      "id": "d211cbb63dff",
+      "title": "专家解读职场人机协作新阶段 就业友好型制度亟待配套",
+      "url": "https://www.sohu.com/a/1109381365_115433",
+      "summary": "2026年，具备任务规划、工具调用和连续执行能力的智能体加速进入办公、客服、研发和运营等场景，人工智能从个体效率工具逐步嵌入组织任务分配与协作链条。智联招聘近期发布的《2026中国年度最佳雇主评选报告",
+      "source": "智联招聘",
+      "category": "就业",
+      "published": "2026-12-02T07:56:00.000Z",
+      "image": "",
+      "score": 60,
+      "tags": []
+    },
+    {
       "id": "56614ed4522b",
       "title": "闪电快讯｜智联招聘CEO康雁：“组织智能”仍在摸索中，企业卡点 ...",
       "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahkve7358319.shtml",
@@ -159,17 +171,67 @@
       "image": "https://inews.gtimg.com/news_ls/OI537F2477zo81mYmwNgsZy4ofJXogCJhvjfzeYyH8hhkAA_330330/0",
       "score": 60,
       "tags": []
+    }
+  ],
+  "开发": [
+    {
+      "id": "6ea3bb3b2a58",
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/rgfVjeeVZC3SWmwoZyF3",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-04T13:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/14/66/14369817a981962f22f750a4dfa7b966.jpeg",
+      "score": 65,
+      "tags": []
     },
     {
-      "id": "6b2db6ac5ab1",
-      "title": "嵌入式AI融合时代：从功能实现到系统可信的技能跃迁",
-      "url": "https://www.csdn.net/detail/webblog_53396732/63894",
-      "summary": "我带过37个嵌入式团队，从ARM7单片机时代写汇编驱动，到今天用RISC-V+AI加速器做端侧大模型推理，亲眼见过太多人把“技能地图”当成考试大纲——背八股、刷面试题、赶热点工具链，结果三年后发现学的",
-      "source": "嵌入式开发·就业分析",
-      "category": "就业",
-      "published": "2026-11-11T22:35:00.000Z",
+      "id": "472c4ea2cb00",
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布",
+      "source": "阮一峰",
+      "category": "开发",
+      "published": "2026-12-04T00:08:05.000Z",
       "image": "",
       "score": 60,
+      "tags": []
+    },
+    {
+      "id": "a2f05c9873d3",
+      "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
+      "url": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/video/iiYfFUQGbbC5XI5LEa2x",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-04T10:20:15.000Z",
+      "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "23b499c50278",
+      "title": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/k3hGq2X5wUd0hSqpXJIR",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-04T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/fe/16/fe7742984579a64dcfc440e1ae8c7016.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "5550d7baadf5",
+      "title": "早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术",
+      "url": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/JDTj4iFwxifPf4rLXsbG",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-04T09:30:07.000Z",
+      "image": "https://static001.infoq.cn/resource/image/5d/b5/5dff05c1cc1704bb3219e55c2a15b3b5.png",
+      "score": 55,
       "tags": []
     }
   ],
@@ -184,6 +246,30 @@
       "published": "2026-12-02T10:31:18.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 60,
+      "tags": []
+    },
+    {
+      "id": "01d1482e8277",
+      "title": "教育部：我国中小学幼儿园在校生2.2亿人，义务教育阶段教师近九成本科及以上学历",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742658.shtml",
+      "summary": "中新网北京12月4日电(记者 袁秀月)12月4日，教育部召开新闻发布会，教育部副总督学、基础教育司司长田祖荫介绍，目前我国有中小学幼儿园43万所、在校生2。2亿人、教师1577万人，在党中央坚强领导和",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-04T06:34:06.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "e70ce557fffe",
+      "title": "教育部：适龄残疾儿童义务教育入学率超97%",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742620.shtml",
+      "summary": "中新网12月4日电(记者 袁秀月)12月4日，教育部召开新闻发布会，教育部副总督学、基础教育司司长田祖荫介绍，党的十八大以来，在党中央、国务院的坚强领导下，教育部会同相关部门连续实施四期特殊教育的行动",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-04T04:24:20.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
       "tags": []
     },
     {
@@ -209,92 +295,18 @@
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 55,
       "tags": []
-    },
-    {
-      "id": "0df772c0ec3e",
-      "title": "基础教育重磅意见发布 体育课、实践课有这些新变化",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-03/10741865.shtml",
-      "summary": "昨天(2日)，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》(以下简称《意见》)，这是新中国成立以来首个以党中央、国务院名义对基础教育改革发展作出的系统性制度安排，《意见》立",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-03T03:10:55.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "a1b474a39d97",
-      "title": "中办、国办：加大完全中学、十二年一贯制学校建设力度",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741513.shtml",
-      "summary": "中新网12月2日电(袁秀月)中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》。意见提出，加强资源动态调配",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-02T10:09:47.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    }
-  ],
-  "开发": [
-    {
-      "id": "472c4ea2cb00",
-      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-      "summary": "这里记录每周值得分享的科技内容，周五发布",
-      "source": "阮一峰",
-      "category": "开发",
-      "published": "2026-12-04T00:08:05.000Z",
-      "image": "",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "e58aabfe25de",
-      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
-      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-06T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/99/d6/99e6819189cb1eec94467999602353d6.jpg"
-    },
-    {
-      "id": "bbc61aefd04f",
-      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
-      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-06T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/b0/3d/b03087b8156592c6bfb2b50e2cc5753d.jpg"
-    },
-    {
-      "id": "a42e1bf44440",
-      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
-      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-06T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/c2/b3/c2f47c80b62f6a5f336355c18dbd4eb3.jpg"
-    },
-    {
-      "id": "eb989cdcee66",
-      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-05T11:09:13.000Z",
-      "image": "https://static001.infoq.cn/resource/image/68/af/6855765deabb64e0a9844d42d929f1af.png"
     }
   ],
   "政策": [
     {
-      "id": "94d1ff1a324c",
-      "title": "集中整治・政策清单｜2026年浠水县就业创业帮扶政策",
-      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavyue9035207.shtml",
-      "summary": "群众关切在哪里，整治就跟进到哪里。群众身边不正之风和腐败问题集中整治，落脚点在办好民生实事、规范权力运行",
-      "source": "就业创业政策",
+      "id": "f6eebe140406",
+      "title": "贵州加强部门协同、健全三项机制，助力高校毕业生早就业、就好业",
+      "url": "https://www.sohu.com/a/1109808889_121106902",
+      "summary": "发布会上，新华网提问：就业是最基本的民生，高校毕业生等青年就业是重中之重。今年，贵州在帮助和促进高校毕业生等青年群体早就业、就好业方面采取了哪些政策举措",
+      "source": "Bing·高校毕业生就业创业政策",
       "category": "政策",
-      "published": "2026-12-03T01:16:00.000Z",
-      "image": "//n.sinaimg.cn/front20261203ac/225/w1280h545/20261203/b480-5bdee85a00b6ea1bedc450c6192a85c0.jpg",
+      "published": "2026-12-03T04:34:00.000Z",
+      "image": "https://q0.itc.cn/q_70/images03/20261203/afa20a7531da4af5832ad0cf4f3efcb5.jpeg",
       "score": 55,
       "tags": []
     },
@@ -323,74 +335,74 @@
       "tags": []
     },
     {
+      "id": "94d1ff1a324c",
+      "title": "集中整治・政策清单｜2026年浠水县就业创业帮扶政策",
+      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavyue9035207.shtml",
+      "summary": "群众关切在哪里，整治就跟进到哪里。群众身边不正之风和腐败问题集中整治，落脚点在办好民生实事、规范权力运行",
+      "source": "就业创业政策",
+      "category": "政策",
+      "published": "2026-12-03T01:16:00.000Z",
+      "image": "//n.sinaimg.cn/front20261203ac/225/w1280h545/20261203/b480-5bdee85a00b6ea1bedc450c6192a85c0.jpg",
+      "score": 55,
+      "tags": []
+    },
+    {
       "id": "6a18b2c25368",
       "title": "2026年岳阳市大学生创业就业法律政策宣讲暨宪法宣传周活动走进岳阳 ...",
       "url": "https://www.sohu.com/a/1109529452_121106908",
       "summary": "12月1日下午，由共青团岳阳市委员会、岳阳市中级人民法院、岳阳市人力资源和社会保障局主办，共青团岳阳学院委员会、湖南理工大学法学院承办，岳阳市青年创业就业公共法律服务中心协办的2026年岳阳市大学生创",
-      "source": "Bing·大学生创业扶持政策",
+      "source": "Bing·大学生就业政策",
       "category": "政策",
       "published": "2026-12-02T07:17:00.000Z",
       "image": "https://q5.itc.cn/q_70/images03/20261202/0cdfc08ef6444873a5eff260c5a77894.jpeg",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "581f66c36b06",
-      "title": "2026-07-01教育部办公厅 国家广播电视总局办公厅关于开展2026年高校毕业生就业典型宣传季活动的通知",
-      "url": "https://www.moe.gov.cn/srcsite/A15/s3265/202611/t20261123_1459236.html",
-      "summary": "2026-07-01教育部办公厅 国家广播电视总局办公厅关于开展2026年高校毕业生就业典型宣传季活动的通知",
-      "source": "教育部",
-      "category": "政策",
-      "published": "2026-11-23T00:00:00.000Z",
-      "image": "https://www.moe.gov.cn/srcsite/images/scy_jyb_lgo_03.png",
       "score": 50,
       "tags": []
     }
   ],
   "财经": [
     {
-      "id": "77860ee4249a",
-      "title": "二手平台卖闲置要交税？官方给说法了！",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
+      "id": "fbc460165520",
+      "title": "从“走出去”到“扎下根” 我国机械工业出口量质双升",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743870.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-06T03:19:19.000Z",
+      "published": "2026-12-06T12:42:55.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "19a5b1bfbc16",
-      "title": "以星航运美西电商快线ZX3首航厦门港",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743587.shtml",
+      "id": "a802da08c0d0",
+      "title": "第六届“海聚英才”全球创新创业大会在沪开幕",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743853.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-06T03:09:44.000Z",
+      "published": "2026-12-06T12:05:45.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "f87fdd01a22a",
-      "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml",
+      "id": "138b40af8795",
+      "title": "专家学者在沪聚焦世界经济发展的新趋势与中国经济面临的新课题",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743852.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-06T02:51:43.000Z",
+      "published": "2026-12-06T11:57:04.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "96f335617947",
-      "title": "贵阳车检集体涨价，是巧合还是串通垄断、操纵市场？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743618.shtml",
+      "id": "4a6791f0d2d6",
+      "title": "浙江余姚：工业百强县的“新”气象",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743840.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-06T02:44:09.000Z",
+      "published": "2026-12-06T11:55:50.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "7a3ac9dd618a",
-      "title": "海外短剧市场规模一年翻倍，但头部赚钱“更难了”？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743599.shtml",
+      "id": "d6763cd976c8",
+      "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743848.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-06T01:46:40.000Z",
+      "published": "2026-12-06T11:48:16.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]

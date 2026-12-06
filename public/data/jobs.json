@@ -1,14 +1,59 @@
 {
-  "updated": "2026-12-06T03:44:48.880Z",
+  "updated": "2026-12-06T12:57:02.391Z",
   "count": 121,
   "sources": {
-    "V2EX": 7,
+    "V2EX": 8,
     "RemoteOK": 99,
-    "Remotive": 15,
+    "Remotive": 14,
     "Arbeitnow": 0,
     "Adzuna": 0
   },
   "jobs": [
+    {
+      "id": "v2ex-1262556",
+      "title": "招聘： AI Lab（C++），C++ 交易系统专家，C++ 低延迟交易系统工程师，做市系统后端工程师 – Golang 职位字节/阿里/腾讯等头部互联网大厂皆可（交易 / 对冲 / 撮合引擎）",
+      "company": "justinX",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "go",
+        "golang",
+        "c++",
+        "linux",
+        "mysql",
+        "redis",
+        "mongodb",
+        "grpc"
+      ],
+      "category": "后端",
+      "postedDate": "2026-12-06",
+      "url": "https://www.v2ex.com/t/1262556",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1262523",
+      "title": "SHEIN 内推：测试/IT 采购/AI 后台/ Java /AI 安全/数据，20-60K/月",
+      "company": "rowena1225",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "广州 12.6 岗位更新",
+      "salaryMin": 12.6,
+      "salaryMax": 12.6,
+      "salaryCurrency": "USD",
+      "skills": [
+        "java"
+      ],
+      "category": "算法/AI",
+      "postedDate": "2026-12-06",
+      "url": "https://www.v2ex.com/t/1262523",
+      "source": "V2EX",
+      "region": "domestic"
+    },
     {
       "id": "v2ex-1262493",
       "title": "## 帮朋友公司招聘一名资深音频算法专家",
@@ -137,23 +182,346 @@
       "region": "domestic"
     },
     {
-      "id": "v2ex-1261896",
-      "title": "香港公司，招聘海外用户增长负责人（APP 下载量增长）、海外市场运营负责人（APP 用户留存时间增长） Base 深圳或相关，远程为主，定期香港出差或不定期海外出差 投递简历请联系邮箱 ankor.wat.theme@gmail.com",
-      "company": "LaunchPro",
-      "location": "国内",
-      "remote": true,
+      "id": "remoteok-1138620",
+      "title": "Amazon PPC & Brand Manager",
+      "company": "GNO Partners",
+      "location": "Asia",
+      "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "go"
+        "programming"
       ],
-      "category": "运营",
-      "postedDate": "2026-12-03",
-      "url": "https://www.v2ex.com/t/1261896",
-      "source": "V2EX",
-      "region": "domestic"
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138619",
+      "title": "Senior Back-End Java Engineer (CX domain)",
+      "company": "Miratech",
+      "location": "Canada Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138618",
+      "title": "Site Reliability Engineer (AWS & GCP)",
+      "company": "Miratech",
+      "location": "Canada Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138616",
+      "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
+      "company": "Nagarro",
+      "location": "Canada Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138611",
+      "title": "Managed Enterprise Account Executive - US (Remote)",
+      "company": "AireSpring",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138610",
+      "title": "Account Executive, Enterprise and Direct Sales Development - US (Remote)",
+      "company": "AireSpring",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138607",
+      "title": "Manager, Solution Engineering (Acquisition)",
+      "company": "Snowflake",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138605",
+      "title": "Head of Solutions Architecture - APJ",
+      "company": "ClickHouse",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "product"
+      ],
+      "category": "product",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138603",
+      "title": "Recruiter - India",
+      "company": "Oscilar",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "exec"
+      ],
+      "category": "exec",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138602",
+      "title": "Threat Intelligence Analyst, Asset Tracer",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138601",
+      "title": "Talent Operations",
+      "company": "ONE",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138600",
+      "title": "Senior Commercial Counsel",
+      "company": "SentiLink",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138599",
+      "title": "Principal Product Manager - ClickStack",
+      "company": "ClickHouse",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138598",
+      "title": "Account Executive - Brazil - Mid Market",
+      "company": "ElevenLabs",
+      "location": "Latin America",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138597",
+      "title": "Account Executive, Expansion Brazil",
+      "company": "Snowflake",
+      "location": "Latin America",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138596",
+      "title": "Threat Intelligence Analyst, All Source",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "marketing"
+      ],
+      "category": "marketing",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138595",
+      "title": "Senior GRC & Customer Trust Engineer",
+      "company": "Lattice",
+      "location": "Canada Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138594",
+      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+      "company": "ÅURA",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138593",
@@ -232,101 +600,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138589",
-      "title": "Senior Client Partner App Dev, APAC",
-      "company": "Reddit",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-05",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138588",
-      "title": "Senior Client Account Manager App Dev, APAC",
-      "company": "Reddit",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-05",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138587",
-      "title": "Consultant AE",
-      "company": "Talkspace",
-      "location": "Worldwide",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-05",
-      "url": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138586",
-      "title": "Consultant Engagement Manager",
-      "company": "Talkspace",
-      "location": "Worldwide",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-05",
-      "url": "https://remoteOK.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138585",
-      "title": "Senior Account Executive App Dev, APAC",
-      "company": "Reddit",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-05",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138584",
       "title": "Head of Global Campaigns",
       "company": "Asana",
@@ -342,25 +615,6 @@
       "category": "marketing",
       "postedDate": "2026-12-05",
       "url": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138583",
-      "title": "Internal Events Manager",
-      "company": "BPM",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "finance"
-      ],
-      "category": "finance",
-      "postedDate": "2026-12-05",
-      "url": "https://remoteOK.com/remote-jobs/remote-internal-events-manager-bpm-1138583",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1201,6 +1455,25 @@
       "region": "foreign"
     },
     {
+      "id": "remotive-1185979",
+      "title": "Freelance Writer",
+      "company": "IAPWE",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "$50-$75 /hour",
+      "salaryMin": 50,
+      "salaryMax": 75,
+      "salaryCurrency": "USD",
+      "skills": [
+        "REST"
+      ],
+      "category": "Writing",
+      "postedDate": "2026-12-04",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+      "source": "Remotive",
+      "region": "foreign"
+    },
+    {
       "id": "remoteok-1138527",
       "title": "Senior Civil/Structural Forensic Engineer",
       "company": "J.S. Held LLC",
@@ -1448,25 +1721,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138501",
-      "title": "Senior Strategic Events Manager",
-      "company": "Abnormal",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-strategic-events-manager-abnormal-1138501",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138500",
       "title": "Software Development Engineer 3",
       "company": "Twilio",
@@ -1581,25 +1835,6 @@
       "category": "sales",
       "postedDate": "2026-12-03",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-commercial-account-executive-acquisition-ca-remote-grafana-labs-1138492",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138491",
-      "title": "Sales Development Representative, Middle East Market",
-      "company": "Abnormal",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1892,196 +2127,6 @@
       "category": "sales",
       "postedDate": "2026-12-02",
       "url": "https://remoteOK.com/remote-jobs/remote-manager-enterprise-sales-germany-zip-1138472",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138471",
-      "title": "Engagement Manager - EMEA",
-      "company": "ClickHouse",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138470",
-      "title": "Engagement Manager - APJ",
-      "company": "ClickHouse",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-apj-clickhouse-1138470",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138469",
-      "title": "Customer Success Manager, Israel",
-      "company": "TRM Labs",
-      "location": "EMEA",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-israel-trm-labs-1138469",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138468",
-      "title": "Commercial Solutions Architect - France",
-      "company": "ClickHouse",
-      "location": "Europe",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-france-clickhouse-1138468",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138467",
-      "title": "Senior Product Marketing Manager",
-      "company": "ÅURA",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-oura-1138467",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138466",
-      "title": "Marketing Insights Analyst, Growth Marketing",
-      "company": "Coinbase",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-marketing-insights-analyst-growth-marketing-coinbase-1138466",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138465",
-      "title": "Account Executive, Healthcare (BeLux)",
-      "company": "Everpure",
-      "location": "Europe",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-healthcare-belux-everpure-1138465",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138464",
-      "title": "Senior Account Based Marketing Manager",
-      "company": "GitLab",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-based-marketing-manager-gitlab-1138464",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138463",
-      "title": "Staff Technical Account Manager",
-      "company": "Twilio",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-technical-account-manager-twilio-1138463",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138462",
-      "title": "Technical Account Manager",
-      "company": "Twilio",
-      "location": "Latin America",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-twilio-1138462",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -2435,48 +2480,6 @@
       "category": "Information Technology",
       "postedDate": "2026-11-07",
       "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "source": "Remotive",
-      "region": "foreign"
-    },
-    {
-      "id": "remotive-2091168",
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "company": "VXI Global Solutions",
-      "location": "USA",
-      "remote": true,
-      "salaryText": "$25k - $35k",
-      "salaryMin": 25000,
-      "salaryMax": 35000,
-      "salaryCurrency": "USD",
-      "skills": [
-        "healthcare",
-        "insurance"
-      ],
-      "category": "Customer Service",
-      "postedDate": "2026-11-06",
-      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "source": "Remotive",
-      "region": "foreign"
-    },
-    {
-      "id": "remotive-2091166",
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "location": "USA",
-      "remote": true,
-      "salaryText": "$14/hour",
-      "salaryMin": 14,
-      "salaryMax": 14,
-      "salaryCurrency": "USD",
-      "skills": [
-        "android",
-        "ios",
-        "social media",
-        "AI/ML"
-      ],
-      "category": "All Others",
-      "postedDate": "2026-11-04",
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
       "source": "Remotive",
       "region": "foreign"
     }
