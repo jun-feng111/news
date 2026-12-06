@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:57:02.391Z",
+  "updated": "2026-12-06T21:07:49.201Z",
   "count": 121,
   "sources": {
     "V2EX": 8,
@@ -9,6 +9,25 @@
     "Adzuna": 0
   },
   "jobs": [
+    {
+      "id": "v2ex-1262579",
+      "title": "招聘： 高级服务端开发工程师，链上数据开发工程师，EVM 交易路由工程师",
+      "company": "justinX",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "go"
+      ],
+      "category": "后端",
+      "postedDate": "2026-12-06",
+      "url": "https://www.v2ex.com/t/1262579",
+      "source": "V2EX",
+      "region": "domestic"
+    },
     {
       "id": "v2ex-1262556",
       "title": "招聘： AI Lab（C++），C++ 交易系统专家，C++ 低延迟交易系统工程师，做市系统后端工程师 – Golang 职位字节/阿里/腾讯等头部互联网大厂皆可（交易 / 对冲 / 撮合引擎）",
@@ -160,26 +179,175 @@
       "region": "domestic"
     },
     {
-      "id": "v2ex-1261938",
-      "title": "［东京］GSD 招 IT 软件开发工程师｜ Java / .NET / PHP / C++ / Python 均可，日语 N2 起",
-      "company": "GSDgsd",
-      "location": "国内",
+      "id": "remoteok-1138629",
+      "title": "QA Lead, AI Quality Engineering",
+      "company": "Urrly",
+      "location": "US Only",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "python",
-        "java",
-        "c++",
-        "php"
+        "devops"
       ],
-      "category": "其他",
-      "postedDate": "2026-12-03",
-      "url": "https://www.v2ex.com/t/1261938",
-      "source": "V2EX",
-      "region": "domestic"
+      "category": "devops",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138628",
+      "title": "Director, Strategy & Operations",
+      "company": "Urrly",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "exec"
+      ],
+      "category": "exec",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138627",
+      "title": "Technology Operations Specialist",
+      "company": "How to Manage a Small Law Firm",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138626",
+      "title": "Product Manager",
+      "company": "EULER",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "product"
+      ],
+      "category": "product",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138625",
+      "title": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other"
+      ],
+      "category": "other",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138624",
+      "title": "Technical Project Manager (Agile Delivery)",
+      "company": "Urrly",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "exec"
+      ],
+      "category": "exec",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138623",
+      "title": "Forward Deployed Engineer (Brisbane)",
+      "company": "Assignar",
+      "location": "Oceania",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138622",
+      "title": "SaaS Onboarding Coordinator, North America",
+      "company": "Machinio",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138621",
+      "title": "LATAM - Jr Solutions Developer",
+      "company": "Ruvixx",
+      "location": "Latin America",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138620",
@@ -1740,25 +1908,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138498",
-      "title": "Senior Mainframe Systems Programmer - Network",
-      "company": "Ensono",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-mainframe-systems-programmer-network-ensono-1138498",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138497",
       "title": "AI Marketer",
       "company": "Sermo",
@@ -1968,165 +2117,6 @@
       "category": "product",
       "postedDate": "2026-12-03",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138482",
-      "title": "Account Executive - 1114",
-      "company": "Lightcast",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-1114-lightcast-1138482",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138481",
-      "title": "Senior Sales Engineer - Bay Area",
-      "company": "Saviynt",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-bay-area-saviynt-1138481",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138480",
-      "title": "Senior Sales Engineer - San Francisco, Bay Area",
-      "company": "Saviynt",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-san-francisco-bay-area-saviynt-1138480",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138478",
-      "title": "Senior Vice President, Client Success & Implementation",
-      "company": "PeopleGrove",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138477",
-      "title": "Freelance AV QC Technician",
-      "company": "Wordbank",
-      "location": "Remote",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sys admin",
-        "technical",
-        "marketing",
-        "design",
-        "video",
-        "finance",
-        "ops",
-        "digital nomad"
-      ],
-      "category": "sys admin",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138475",
-      "title": "Growth Marketing Manager",
-      "company": "LiveKit",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-growth-marketing-manager-livekit-1138475",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138473",
-      "title": "Enterprise Account Executive - Japan",
-      "company": "ElevenLabs",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-japan-elevenlabs-1138473",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138472",
-      "title": "Manager, Enterprise Sales - Germany",
-      "company": "Zip",
-      "location": "Europe",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-enterprise-sales-germany-zip-1138472",
       "source": "RemoteOK",
       "region": "foreign"
     },
