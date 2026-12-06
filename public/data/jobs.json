@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:11:55.823Z",
+  "updated": "2026-12-06T03:44:48.880Z",
   "count": 121,
   "sources": {
     "V2EX": 7,
@@ -9,6 +9,23 @@
     "Adzuna": 0
   },
   "jobs": [
+    {
+      "id": "v2ex-1262493",
+      "title": "## 帮朋友公司招聘一名资深音频算法专家",
+      "company": "serlont123",
+      "location": "长沙招聘",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [],
+      "category": "算法/AI",
+      "postedDate": "2026-12-06",
+      "url": "https://www.v2ex.com/t/1262493",
+      "source": "V2EX",
+      "region": "domestic"
+    },
     {
       "id": "v2ex-1262280",
       "title": "招聘 AI Infra 工程师｜百卡 GPU 集群 / 分布式训练 / RL Infra",
@@ -139,23 +156,256 @@
       "region": "domestic"
     },
     {
-      "id": "v2ex-1261865",
-      "title": "社招 HC 充足",
-      "company": "kjackgm",
-      "location": "国内",
+      "id": "remoteok-1138593",
+      "title": "Account Executive, China",
+      "company": "Everpure",
+      "location": "Asia",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "go"
+        "sales"
       ],
-      "category": "其他",
-      "postedDate": "2026-12-03",
-      "url": "https://www.v2ex.com/t/1261865",
-      "source": "V2EX",
-      "region": "domestic"
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138592",
+      "title": "Senior Solutions Architect",
+      "company": "GitLab",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138591",
+      "title": "Regional Sales Director, Growth (Germany)",
+      "company": "Grafana Labs",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138590",
+      "title": "Strategic Account Executive, Financial Services - US West",
+      "company": "GitLab",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138589",
+      "title": "Senior Client Partner App Dev, APAC",
+      "company": "Reddit",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138588",
+      "title": "Senior Client Account Manager App Dev, APAC",
+      "company": "Reddit",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138587",
+      "title": "Consultant AE",
+      "company": "Talkspace",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138586",
+      "title": "Consultant Engagement Manager",
+      "company": "Talkspace",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138585",
+      "title": "Senior Account Executive App Dev, APAC",
+      "company": "Reddit",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138584",
+      "title": "Head of Global Campaigns",
+      "company": "Asana",
+      "location": "Worldwide",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "marketing"
+      ],
+      "category": "marketing",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138583",
+      "title": "Internal Events Manager",
+      "company": "BPM",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "finance"
+      ],
+      "category": "finance",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-internal-events-manager-bpm-1138583",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138581",
+      "title": "Senior Recruiter, Revenue & Growth",
+      "company": "Included Health",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "exec"
+      ],
+      "category": "exec",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138582",
+      "title": "Collaborative Physician Mississippi",
+      "company": "Advantmed",
+      "location": "Remote",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "infosec",
+        "consulting",
+        "c",
+        "mobile",
+        "medical",
+        "part time"
+      ],
+      "category": "infosec",
+      "postedDate": "2026-12-05",
+      "url": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138580",
@@ -1832,253 +2082,6 @@
       "category": "customer support",
       "postedDate": "2026-12-02",
       "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-twilio-1138462",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138461",
-      "title": "Customer Success Engineer, Northeast",
-      "company": "Cribl",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-engineer-northeast-cribl-1138461",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138460",
-      "title": "Technical Account Manager 3",
-      "company": "Twilio",
-      "location": "Latin America",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-3-twilio-1138460",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138458",
-      "title": "Senior Customer Success Manager",
-      "company": "Pantheon Systems, Inc",
-      "location": "North America",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-pantheon-systems-inc-1138458",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138457",
-      "title": "Senior Revenue Operations Manager - Customer Success",
-      "company": "Pantheon Systems, Inc",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-operations-manager-customer-success-pantheon-systems-inc-1138457",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138456",
-      "title": "Sr. Manager, Affiliate Operations",
-      "company": "CrossFit",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-affiliate-operations-crossfit-1138456",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138455",
-      "title": "Technical Account Manager",
-      "company": "FireMon",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "product"
-      ],
-      "category": "product",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-firemon-1138455",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138453",
-      "title": "Senior Project Manager, IT",
-      "company": "Alimentiv",
-      "location": "Canada Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-it-alimentiv-1138453",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138452",
-      "title": "Senior Machine Learning Engineer, Personalization",
-      "company": "Spotify",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138451",
-      "title": "Security Engineer - Incident Management",
-      "company": "Spotify",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-security-engineer-incident-management-spotify-1138451",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138450",
-      "title": "Future Opportunities â Design, Engineering, Product Strategy & Delivery",
-      "company": "TXI Digital",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138449",
-      "title": "Associate Society Marketing Manager",
-      "company": "Penumbra",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-society-marketing-manager-penumbra-1138449",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138447",
-      "title": "Sr. Partnerships Development Representative",
-      "company": "Lyra Health",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-partnerships-development-representative-lyra-health-1138447",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138446",
-      "title": "Retail & E-Commerce Coordinator",
-      "company": "CrossFit",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-02",
-      "url": "https://remoteOK.com/remote-jobs/remote-retail-e-commerce-coordinator-crossfit-1138446",
       "source": "RemoteOK",
       "region": "foreign"
     },
