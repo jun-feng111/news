@@ -13,18 +13,6 @@
       "tags": []
     },
     {
-      "id": "f8e458ce7bab",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "summary": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-06T21:42:49.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-      "score": 70,
-      "tags": []
-    },
-    {
       "id": "3a1adfac57c7",
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -37,6 +25,30 @@
       "tags": []
     },
     {
+      "id": "65a1f3ff5d73",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "summary": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-07T13:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639",
+      "score": 65,
+      "tags": []
+    },
+    {
+      "id": "f8e458ce7bab",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-06T21:42:49.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "score": 65,
+      "tags": []
+    },
+    {
       "id": "6f0bae459bdc",
       "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai&#8217;s role in scaling robotaxis",
       "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
@@ -46,18 +58,6 @@
       "published": "2026-12-06T17:05:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
       "score": 65,
-      "tags": []
-    },
-    {
-      "id": "00333832e983",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-05T20:22:40.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-      "score": 60,
       "tags": []
     }
   ],
@@ -99,18 +99,6 @@
       "tags": []
     },
     {
-      "id": "435db3f7d382",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "summary": "Jensen Huang does not recall",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-05T16:45:11.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-      "score": 65,
-      "tags": []
-    },
-    {
       "id": "61551e79c6fc",
       "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
       "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
@@ -121,33 +109,18 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902",
       "score": 55,
       "tags": []
+    },
+    {
+      "id": "435db3f7d382",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-05T16:45:11.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
     }
   ],
   "开发": [
-    {
-      "id": "6ea3bb3b2a58",
-      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/rgfVjeeVZC3SWmwoZyF3",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-04T13:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/14/66/14369817a981962f22f750a4dfa7b966.jpeg",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "c0e48ffbac88",
-      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/Quvj2kgAkqTjD2ysWeAm",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-04T17:21:24.000Z",
-      "image": "https://static001.infoq.cn/resource/image/84/5c/845e21cff76b55126910c80eff01895c.jpg",
-      "score": 60,
-      "tags": []
-    },
     {
       "id": "472c4ea2cb00",
       "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
@@ -161,43 +134,43 @@
       "tags": []
     },
     {
-      "id": "0f108a671073",
-      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/lohZSy8mWjkDdF4NXeUr",
+      "id": "024ac1ba84de",
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-04T18:11:03.000Z",
-      "image": "https://static001.infoq.cn/resource/image/a8/8f/a874a19a2d39c1d4507531e85034cf8f.png",
-      "score": 55,
-      "tags": []
+      "published": "2026-12-07T19:00:32.000Z",
+      "image": "https://static001.infoq.cn/resource/image/bd/92/bdac79672385e2e8a00c6c865356b692.png"
     },
     {
-      "id": "926a22788158",
-      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/W0QrZuHl44D7W774UWLw",
+      "id": "1048cdf1530b",
+      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+      "url": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-04T16:16:12.000Z",
-      "image": "https://static001.infoq.cn/resource/image/63/91/63d6e290caefbc4a39601faf6a5fda91.jpg",
-      "score": 55,
-      "tags": []
+      "published": "2026-12-07T18:50:17.000Z",
+      "image": "https://static001.infoq.cn/resource/image/8d/d9/8d6ba1df1980d3b49c7bd8665d7093d9.png"
+    },
+    {
+      "id": "0c14b1fbcac9",
+      "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+      "url": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-07T18:32:58.000Z",
+      "image": "https://static001.infoq.cn/resource/image/92/97/9229686b615c655d6216bdf3ae357697.jpg"
+    },
+    {
+      "id": "728300d05233",
+      "title": "叶军（不穷）的创业构思、待办、未来策略，以及8个值得追的问题",
+      "url": "https://www.infoq.cn/article/dpjZgrKQoOKHIxLmI6y1?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-07T18:16:42.000Z",
+      "image": "https://static001.infoq.cn/resource/image/43/42/43d687f38b33b961eaa97b4650738f42.jpg"
     }
   ],
   "就业": [
-    {
-      "id": "d211cbb63dff",
-      "title": "专家解读职场人机协作新阶段 就业友好型制度亟待配套",
-      "url": "https://www.sohu.com/a/1109381365_115433",
-      "summary": "2026年，具备任务规划、工具调用和连续执行能力的智能体加速进入办公、客服、研发和运营等场景，人工智能从个体效率工具逐步嵌入组织任务分配与协作链条。智联招聘近期发布的《2026中国年度最佳雇主评选报告",
-      "source": "智联招聘",
-      "category": "就业",
-      "published": "2026-12-02T07:56:00.000Z",
-      "image": "",
-      "score": 60,
-      "tags": []
-    },
     {
       "id": "56614ed4522b",
       "title": "闪电快讯｜智联招聘CEO康雁：“组织智能”仍在摸索中，企业卡点 ...",
@@ -211,18 +184,6 @@
       "tags": []
     },
     {
-      "id": "72f5bc7f5fe6",
-      "title": "尚贤达猎头公司：AI人才经验重定价，算法岗退潮之后，谁在被高价争抢",
-      "url": "https://www.sohu.com/a/1110174447_429665",
-      "summary": "2026年的AI人才市场，同时流传着两组互相矛盾的数字。一组说缺人：国内AI人才缺口常见口径为500万，人工智能工程师春招需供比达3",
-      "source": "就业报告",
-      "category": "就业",
-      "published": "2026-12-04T02:00:00.000Z",
-      "image": "",
-      "score": 60,
-      "tags": []
-    },
-    {
       "id": "53250bd99a1a",
       "title": "65%的AI岗要求Java能力，薪资比纯后端高63%——Java没有被AI埋掉，是 ...",
       "url": "https://www.sohu.com/a/1103952269_122839655",
@@ -230,6 +191,7 @@
       "source": "就业报告",
       "category": "就业",
       "published": "2026-11-20T01:43:00.000Z",
+      "image": "",
       "score": 60,
       "tags": []
     },
@@ -244,9 +206,45 @@
       "image": "",
       "score": 60,
       "tags": []
+    },
+    {
+      "id": "40f91a92f0f2",
+      "title": "调查：雇主更有针对性的招聘 明年加薪幅度趋保守",
+      "url": "https://www.zaobao.com.sg/news/singapore/story20261125-10056157",
+      "summary": "一些招聘业者发现，本地雇主对招聘和加薪持更谨慎态度， 招聘更集中在需精专技能的工作。科技类职务如网络安全、数据和人工智能工程师的需求仍强劲",
+      "source": "安全工程师·就业分析",
+      "category": "就业",
+      "published": "2026-11-25T11:57:00.000Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/408f1f19de549aa90168c720c6eb4f0553b361b6ac12b6067291df5df09a76d5",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "cdefe0c2bba7",
+      "title": "找工作反被要求充值、垫资？BOSS直聘严打借招聘引流的刷单套路",
+      "url": "https://www.sohu.com/a/1109469530_123032800",
+      "summary": "只负责在招聘平台发布岗位、给诈骗团伙“拉人头”，就能按人数获得佣金。看似“轻松”的赚钱方式，实则很“刑”",
+      "source": "Bing·BOSS直聘",
+      "category": "就业",
+      "published": "2026-12-02T11:25:00.000Z",
+      "image": "//q0.itc.cn/images01/20261202/63ef6a6229b44cd08b63fa47640335a8.jpeg",
+      "score": 55,
+      "tags": []
     }
   ],
   "社会": [
+    {
+      "id": "1c00d68e6a0e",
+      "title": "打造高教“超级入口” 教学智能体应用广场数字人在沪亮相",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743503.shtml",
+      "summary": "中新网上海12月5日电 (记者 许婧)在5日开幕的2026高等教育国际论坛年会上，教学智能体应用广场数字人T-Agent亮相，与同济大学师生共同进行了教学智能体展示，以济骐(GeeKey)智能体为例，",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-05T12:51:31.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
     {
       "id": "01d1482e8277",
       "title": "教育部：我国中小学幼儿园在校生2.2亿人，义务教育阶段教师近九成本科及以上学历",
@@ -284,52 +282,28 @@
       "tags": []
     },
     {
-      "id": "ab7fe46c0d32",
-      "title": "探索延长义务教育年限、提高体育等课程比重 基础教育重磅意见发布",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-03/10742329.shtml",
-      "summary": "昨天(2日)，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》(以下简称《意见》)，这是新中国成立以来首个以党中央、国务院名义对基础教育改革发展作出的系统性制度安排，《意见》立",
+      "id": "aace6496d719",
+      "title": "上海动员部署2027年港澳台侨青年学生实习计划",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743498.shtml",
+      "summary": "中新网上海12月5日电(范宇斌)近日，2026年港澳台侨青年学生实习计划总结交流会暨2027年实习计划动员部署会在上海召开。上海市政府侨办主任、上海海外联谊会副会长王霄汉出席并讲话，实习计划工作专班项",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-03T13:58:52.000Z",
+      "published": "2026-12-05T12:49:27.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "0df772c0ec3e",
-      "title": "基础教育重磅意见发布 体育课、实践课有这些新变化",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-03/10741865.shtml",
-      "summary": "昨天(2日)，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》(以下简称《意见》)，这是新中国成立以来首个以党中央、国务院名义对基础教育改革发展作出的系统性制度安排，《意见》立",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-03T03:10:55.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
+      "score": 50,
       "tags": []
     }
   ],
   "政策": [
     {
-      "id": "f6eebe140406",
-      "title": "贵州加强部门协同、健全三项机制，助力高校毕业生早就业、就好业",
-      "url": "https://www.sohu.com/a/1109808889_121106902",
-      "summary": "发布会上，新华网提问：就业是最基本的民生，高校毕业生等青年就业是重中之重。今年，贵州在帮助和促进高校毕业生等青年群体早就业、就好业方面采取了哪些政策举措",
-      "source": "Bing·高校毕业生就业创业政策",
-      "category": "政策",
-      "published": "2026-12-03T04:34:00.000Z",
-      "image": "https://q0.itc.cn/q_70/images03/20261203/afa20a7531da4af5832ad0cf4f3efcb5.jpeg",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "4f431e40af69",
-      "title": "新闻聚焦｜新增16个，工信部公布重要名单；做好岁末年初困难群众 ...",
-      "url": "https://www.sohu.com/a/1110513794_121106991",
-      "summary": "12月4日，记者从工业和信息化部获悉，经评审并向社会公示，已公布上海人工智能集群等16个集群为国家先进制造业集群。 近日，民政部办公厅印发《关于开展“助扶万家”专项行动 进一步做好岁末年初困难群众兜底",
+      "id": "123fafc2e7d8",
+      "title": "贵州省政府新闻办举行贵州省就业工作情况新闻发布会",
+      "url": "https://www.sohu.com/a/1109777734_121106902",
+      "summary": "2026年12月3日（星期四）10:00，贵州省政府新闻办举行贵州省就业工作情况新闻发布会，邀请省人力资源社会保障厅党组书记、厅长黄家忠；省人力资源社会保障厅党组成员、副厅长，新闻发言人肖震；省民政厅",
       "source": "Bing·人社部就业创业政策",
       "category": "政策",
-      "published": "2026-12-04T14:07:00.000Z",
-      "image": "",
+      "published": "2026-12-03T04:43:00.000Z",
+      "image": "https://q0.itc.cn/q_70/images03/20261203/54d8c975a4d44b8783b97490812d8c76.jpeg",
       "score": 55,
       "tags": []
     },
@@ -353,7 +327,6 @@
       "source": "就业创业政策",
       "category": "政策",
       "published": "2026-09-18T03:29:00.000Z",
-      "image": "",
       "score": 55,
       "tags": []
     },
@@ -368,52 +341,64 @@
       "image": "//n.sinaimg.cn/front20261203ac/225/w1280h545/20261203/b480-5bdee85a00b6ea1bedc450c6192a85c0.jpg",
       "score": 55,
       "tags": []
+    },
+    {
+      "id": "6a18b2c25368",
+      "title": "2026年岳阳市大学生创业就业法律政策宣讲暨宪法宣传周活动走进岳阳 ...",
+      "url": "https://www.sohu.com/a/1109529452_121106908",
+      "summary": "12月1日下午，由共青团岳阳市委员会、岳阳市中级人民法院、岳阳市人力资源和社会保障局主办，共青团岳阳学院委员会、湖南理工大学法学院承办，岳阳市青年创业就业公共法律服务中心协办的2026年岳阳市大学生创",
+      "source": "Bing·大学生就业政策",
+      "category": "政策",
+      "published": "2026-12-02T07:17:00.000Z",
+      "image": "https://q5.itc.cn/q_70/images03/20261202/0cdfc08ef6444873a5eff260c5a77894.jpeg",
+      "score": 50,
+      "tags": []
     }
   ],
   "财经": [
     {
-      "id": "4ce6ecf936b6",
-      "title": "山东枣庄翼云机场正式通航 首航开通枣庄至深圳航线",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744052.shtml",
+      "id": "5b60f8041cc0",
+      "title": "冷热饮水机新国标发布 性能、安全等体验升级",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744461.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-07T02:54:31.000Z",
+      "published": "2026-12-07T12:49:16.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "876951607ad6",
-      "title": "迈入千亿市场规模的微短剧如何回应青年需求",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744032.shtml",
+      "id": "6b24abb65807",
+      "title": "《足部防护 鞋防滑性测试方法》国家标准发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744443.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-07T02:54:13.000Z",
+      "published": "2026-12-07T12:46:06.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "9faeef3ba94e",
-      "title": "多重因素导致金价大幅波动",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744039.shtml",
+      "id": "cc7f00218e2e",
+      "title": "渭水源头黄芪“出山”记",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744451.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-07T02:49:41.000Z",
+      "published": "2026-12-07T12:09:32.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "fe79e09a1e26",
-      "title": "做科创企业的长期同行者：交通银行科技金融的全周期答卷",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744067.shtml",
+      "id": "c4aec93a7c7f",
+      "title": "定调2027年经济，中央政治局会议释放有力信号",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744409.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-07T02:47:15.000Z",
+      "published": "2026-12-07T11:14:17.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "0bc1f86c6faa",
-      "title": "旅行社，如何成为一门“新生意”？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744021.shtml",
+      "id": "d42cbbaf893d",
+      "title": "财政部有关负责人就修订出台《全国社会保障基金境内投资管理办法》答记者问",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744411.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-07T02:44:11.000Z",
+      "published": "2026-12-07T10:51:35.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
