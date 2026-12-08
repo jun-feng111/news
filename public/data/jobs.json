@@ -1,28 +1,37 @@
 {
-  "updated": "2026-12-07T13:06:19.182Z",
-  "count": 121,
+  "updated": "2026-12-08T03:24:18.139Z",
+  "count": 122,
   "sources": {
     "V2EX": 8,
-    "RemoteOK": 99,
+    "RemoteOK": 100,
     "Remotive": 14,
     "Arbeitnow": 0,
     "Adzuna": 0
   },
   "jobs": [
     {
-      "id": "v2ex-1262836",
-      "title": "招聘游戏 UI/测试/制作人/体验师（Remote）",
-      "company": "OverseasHr",
+      "id": "v2ex-1262937",
+      "title": "招聘： 资深安全工程师（Remote）， 资深安全工程师（Onsite 新加坡，提供 EP）， 全球合规负责人（地点不限）， 合规官（香港办公）",
+      "company": "justinX",
       "location": "国内",
       "remote": true,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
       "salaryCurrency": "CNY",
-      "skills": [],
-      "category": "测试",
-      "postedDate": "2026-12-07",
-      "url": "https://www.v2ex.com/t/1262836",
+      "skills": [
+        "python",
+        "java",
+        "go",
+        "rust",
+        "typescript",
+        "kubernetes",
+        "aws",
+        "linux"
+      ],
+      "category": "人力/HR",
+      "postedDate": "2026-12-08",
+      "url": "https://www.v2ex.com/t/1262937",
       "source": "V2EX",
       "region": "domestic"
     },
@@ -178,6 +187,294 @@
       "url": "https://www.v2ex.com/t/1262280",
       "source": "V2EX",
       "region": "domestic"
+    },
+    {
+      "id": "remoteok-1138691",
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "company": "Grafana Labs",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-12-07",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138690",
+      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+      "company": "Grafana Labs",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-12-07",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138689",
+      "title": "Professional Services Technical Architect, EMEA",
+      "company": "GitLab",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other"
+      ],
+      "category": "other",
+      "postedDate": "2026-12-07",
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138687",
+      "title": "Specialist, Customer Experience",
+      "company": "Zocdoc",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "other"
+      ],
+      "category": "other",
+      "postedDate": "2026-12-07",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138685",
+      "title": "Staff Integration Engineer",
+      "company": "ÅURA",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-12-07",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138684",
+      "title": "Senior Integration Engineer",
+      "company": "ÅURA",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-12-07",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138682",
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+      "company": "Grafana Labs",
+      "location": "Europe",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-07",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138681",
+      "title": "Senior Security Engineer AI and Cloud",
+      "company": "SimSpace Corporation",
+      "location": "Remote",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "infosec",
+        "design",
+        "sys admin",
+        "technical",
+        "customer support",
+        "dev",
+        "testing",
+        "marketing",
+        "exec",
+        "analyst",
+        "finance",
+        "cloud"
+      ],
+      "category": "infosec",
+      "postedDate": "2026-12-06",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138680",
+      "title": "Software Engineer",
+      "company": "BHG Financial",
+      "location": "Remote, Florida",
+      "remote": true,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "dev",
+        "design",
+        "c sharp",
+        "react",
+        "redis",
+        "front end",
+        "education",
+        "full stack",
+        "docker",
+        "technical",
+        "customer support",
+        "testing"
+      ],
+      "category": "dev",
+      "postedDate": "2026-12-06",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138679",
+      "title": "Quality Assurance Engineer (Enterprise Solutions)",
+      "company": "CFRA Research",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-12-06",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138678",
+      "title": "Sr. Product Designer",
+      "company": "Tithely",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "design"
+      ],
+      "category": "design",
+      "postedDate": "2026-12-06",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138676",
+      "title": "Data Scientist, Equity Research",
+      "company": "CFRA Research",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-06",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138675",
+      "title": "Staff DevOps Engineer",
+      "company": "ProphetX",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-06",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138674",
+      "title": "Account Director",
+      "company": "Gravity Global",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-06",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138670",
@@ -374,25 +671,6 @@
       "category": "exec",
       "postedDate": "2026-12-06",
       "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138649",
-      "title": "Senior Power Delivery Project Manager",
-      "company": "AECOM",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "exec"
-      ],
-      "category": "exec",
-      "postedDate": "2026-12-06",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1010,25 +1288,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138603",
-      "title": "Recruiter - India",
-      "company": "Oscilar",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "exec"
-      ],
-      "category": "exec",
-      "postedDate": "2026-12-05",
-      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138602",
       "title": "Threat Intelligence Analyst, Asset Tracer",
       "company": "TRM Labs",
@@ -1158,25 +1417,6 @@
       "category": "marketing",
       "postedDate": "2026-12-05",
       "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138595",
-      "title": "Senior GRC & Customer Trust Engineer",
-      "company": "Lattice",
-      "location": "Canada Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-05",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1491,25 +1731,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138565",
-      "title": "Associate Product Manager, Media Solutions",
-      "company": "Avery Dennison",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138564",
       "title": "Client Development Manager",
       "company": "Sibylline Ltd",
@@ -1525,25 +1746,6 @@
       "category": "sales",
       "postedDate": "2026-12-04",
       "url": "https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138563",
-      "title": "Product Manager, Media Solutions",
-      "company": "Avery Dennison",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1639,25 +1841,6 @@
       "category": "sales",
       "postedDate": "2026-12-04",
       "url": "https://remoteOK.com/remote-jobs/remote-public-sector-account-executive-clickhouse-1138557",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138556",
-      "title": "Software Engineer, Developer Relations",
-      "company": "Vultr",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1852,25 +2035,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138545",
-      "title": "Member & Provider Care Specialist",
-      "company": "Oscar Health",
-      "location": "Worldwide",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138544",
       "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
       "company": "Rubrik Job Board",
@@ -1924,25 +2088,6 @@
       "category": "sales",
       "postedDate": "2026-12-04",
       "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-named-east-gitlab-1138538",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138536",
-      "title": "Sr. Manager, Strategic Program and Project Management",
-      "company": "Coalfire",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "devops"
-      ],
-      "category": "devops",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -2004,115 +2149,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138532",
-      "title": "Infrastructure Engineer",
-      "company": "Maximum Technologies, Inc.",
-      "location": "Toronto",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "redis",
-        "grafana",
-        "sys admin",
-        "infosec",
-        "python",
-        "customer support",
-        "dev",
-        "testing",
-        "marketing",
-        "exec",
-        "devops",
-        "finance"
-      ],
-      "category": "redis",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138530",
-      "title": "Technical Consultant Business Central Mid Market",
-      "company": "Ramp",
-      "location": "Remote",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded",
-        "sys admin",
-        "technical",
-        "customer support",
-        "testing",
-        "travel",
-        "accounting",
-        "finance",
-        "microsoft"
-      ],
-      "category": "consulting",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138529",
-      "title": "Technical Consultant S 4HANA Enterprise",
-      "company": "Ramp",
-      "location": "Remote",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded",
-        "sys admin",
-        "technical",
-        "customer support",
-        "testing",
-        "dev",
-        "travel",
-        "accounting",
-        "finance"
-      ],
-      "category": "consulting",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138528",
-      "title": "Director, Outbound Operations & Growth Development",
-      "company": "Foodsmart",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-04",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remotive-1185979",
       "title": "Freelance Writer",
       "company": "IAPWE",
@@ -2129,25 +2165,6 @@
       "postedDate": "2026-12-04",
       "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
       "source": "Remotive",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138527",
-      "title": "Senior Civil/Structural Forensic Engineer",
-      "company": "J.S. Held LLC",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-03",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
-      "source": "RemoteOK",
       "region": "foreign"
     },
     {
