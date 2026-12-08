@@ -1,67 +1,29 @@
 {
-  "科技": [
-    {
-      "id": "370113a70837",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "summary": "Instinct and DoorDash team up for agent-led deliveries",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-07T23:21:34.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "274005d509cd",
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "summary": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-07T17:00:03.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "d314292ae28d",
-      "title": "Reddit tightens teens&#8217; access to chat, mature content, and more",
-      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-      "summary": "Reddit tightens teens&#8217; access to chat, mature content, and more",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-07T17:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "eddb97174707",
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "summary": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-07T21:52:18.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "3fca0e1c0066",
-      "title": "Kindle books are getting their own version of a director’s commentary with &#8216;Author Notes&#8217;",
-      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-      "summary": "Kindle books are getting their own version of a director’s commentary with &#8216;Author Notes&#8217",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-07T16:46:51.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?resize=1200,675",
-      "score": 60,
-      "tags": []
-    }
-  ],
   "AI": [
+    {
+      "id": "2ff78601cf2f",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "summary": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-08T14:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
+      "score": 80,
+      "tags": []
+    },
+    {
+      "id": "658230268b4f",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-08T11:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
+      "score": 80,
+      "tags": []
+    },
     {
       "id": "677b73aa45b5",
       "title": "Suno wants to redefine what counts as AI-generated music with new label",
@@ -75,26 +37,14 @@
       "tags": []
     },
     {
-      "id": "cabf1e6ecd0c",
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "summary": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "id": "04af65399c33",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "summary": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-12-07T19:56:22.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "f8c8991dda2a",
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "summary": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-07T18:39:09.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
+      "published": "2026-12-08T15:01:22.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
       "score": 70,
       "tags": []
     },
@@ -109,16 +59,66 @@
       "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
       "score": 65,
       "tags": []
+    }
+  ],
+  "科技": [
+    {
+      "id": "3efe0f082a29",
+      "title": "The Commodore Callback is the coolest and most functional flip phone",
+      "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+      "summary": "The Commodore Callback is the coolest and most functional flip phone",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-08T13:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/starlight_charm.jpg?resize=1200,488",
+      "score": 75,
+      "tags": []
     },
     {
-      "id": "5ed21a2c2022",
-      "title": "Bezos&#8217; Blue Origin raises $10B from a who&#8217;s who of Silicon Valley and Wall Street",
-      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "summary": "Bezos&#8217; Blue Origin raises $10B from a who&#8217;s who of Silicon Valley and Wall Street",
+      "id": "8b369298d27a",
+      "title": "Move over lithium-ion. Thermal batteries are heating up.",
+      "url": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
+      "summary": "Move over lithium-ion。 Thermal batteries are heating up",
       "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-07T18:37:57.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941",
+      "category": "科技",
+      "published": "2026-12-08T11:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/earthen-thermal-battery.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "370113a70837",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Instinct and DoorDash team up for agent-led deliveries",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-07T23:21:34.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "d1b1a7ff9ff2",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "summary": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ de",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-08T14:56:14.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802",
+      "score": 65,
+      "tags": []
+    },
+    {
+      "id": "eddb97174707",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "summary": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-07T21:52:18.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
       "score": 60,
       "tags": []
     }
@@ -173,14 +173,14 @@
       "tags": []
     },
     {
-      "id": "53f8c7c568b8",
-      "title": "一句自然语言，生成十几步设计流程！AMD Ross让嵌入式开发更省力",
-      "url": "https://news.qq.com/rain/a/20261019A099VZ00",
-      "summary": "这些年，AI芯片性能越发强大，而且越来越强的AI能力，也在反哺芯片设计，不少厂商都在芯片设计中融入AI能力，大大提升效率，尤其是随着AI智能体的兴起和普及，芯片设计更是走上了AI快车道。 近日，AMD",
-      "source": "嵌入式开发·就业分析",
+      "id": "40f91a92f0f2",
+      "title": "调查：雇主更有针对性的招聘 明年加薪幅度趋保守",
+      "url": "https://www.zaobao.com.sg/news/singapore/story20261125-10056157",
+      "summary": "一些招聘业者发现，本地雇主对招聘和加薪持更谨慎态度， 招聘更集中在需精专技能的工作。科技类职务如网络安全、数据和人工智能工程师的需求仍强劲",
+      "source": "安全工程师·就业分析",
       "category": "就业",
-      "published": "2026-10-19T09:03:00.000Z",
-      "image": "https://inews.gtimg.com/om_ls/OYcWd2y5zyo41Xu1G-FJLVFGSv-PJX3u9q17E8f0euk8cAA_330330/0",
+      "published": "2026-11-25T11:57:00.000Z",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/408f1f19de549aa90168c720c6eb4f0553b361b6ac12b6067291df5df09a76d5",
       "score": 60,
       "tags": []
     }
@@ -199,43 +199,55 @@
       "tags": []
     },
     {
-      "id": "2c50a3299203",
-      "title": "Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
-      "url": "https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&amp;utm_medium=article",
+      "id": "57f7e89b989c",
+      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+      "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-08T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/0a/a6/0a6228ec5dcc145ef1a96b5e4b7daea6.png"
+      "published": "2026-12-08T18:45:27.000Z",
+      "image": "https://static001.infoq.cn/resource/image/a9/46/a921e7d4b73fc8cdeb574ab4705ee946.png"
     },
     {
-      "id": "ec1df38416ae",
-      "title": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
-      "url": "https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI?utm_source=rss&amp;utm_medium=article",
+      "id": "c0af238bbb77",
+      "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+      "url": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-08T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/41/58/41cc3b300136d7d09a5855a972yy6458.jpg"
+      "published": "2026-12-08T18:33:56.000Z",
+      "image": "https://static001.infoq.cn/resource/image/d1/32/d14df103f7dfca1e1dfe8d9f45e34732.jpg"
     },
     {
-      "id": "024ac1ba84de",
-      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
-      "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&amp;utm_medium=article",
+      "id": "77cc81debb0f",
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-07T19:00:32.000Z",
-      "image": "https://static001.infoq.cn/resource/image/bd/92/bdac79672385e2e8a00c6c865356b692.png"
+      "published": "2026-12-08T18:24:43.000Z",
+      "image": "https://static001.infoq.cn/resource/image/c6/08/c6a053d9ee80dcbd039939d5b1d84608.png"
     },
     {
-      "id": "1048cdf1530b",
-      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
-      "url": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&amp;utm_medium=article",
+      "id": "6d1463c6a719",
+      "title": "HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名",
+      "url": "https://www.infoq.cn/article/DbDBSiA5sPcs0VKL2Q0Y?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-07T18:50:17.000Z",
-      "image": "https://static001.infoq.cn/resource/image/8d/d9/8d6ba1df1980d3b49c7bd8665d7093d9.png"
+      "published": "2026-12-08T18:17:21.000Z",
+      "image": "https://static001.infoq.cn/resource/image/48/0c/4896039fc1c121c6yy622d80e7bdca0c.png"
     }
   ],
   "社会": [
+    {
+      "id": "9a3c2b228720",
+      "title": "2026国际产学研用合作会议\"智能交互与人机融合\"分论坛在沪开幕  多项成果发布",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743759.shtml",
+      "summary": "中新网上海12月6日电(记者 陈静)2026国际产学研用合作会议——数智科技与前沿科学分论坛“智能交互与人机融合”(下称：分论坛)6日在沪开幕。华东师大智能交互学院多个科研团队发布最新成果",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-06T10:38:56.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
     {
       "id": "1c00d68e6a0e",
       "title": "打造高教“超级入口” 教学智能体应用广场数字人在沪亮相",
@@ -249,55 +261,67 @@
       "tags": []
     },
     {
-      "id": "01d1482e8277",
-      "title": "教育部：我国中小学幼儿园在校生2.2亿人，义务教育阶段教师近九成本科及以上学历",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742658.shtml",
-      "summary": "中新网北京12月4日电(记者 袁秀月)12月4日，教育部召开新闻发布会，教育部副总督学、基础教育司司长田祖荫介绍，目前我国有中小学幼儿园43万所、在校生2。2亿人、教师1577万人，在党中央坚强领导和",
+      "id": "11342279e38a",
+      "title": "第四届黑龙江省中华职业教育创新创业大赛决赛落幕",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743909.shtml",
+      "summary": "中新网哈尔滨12月6日电 (韩雪)6日，第四届黑龙江省中华职业教育创新创业大赛现场决赛在黑龙江农垦职业学院举办。黑龙江省人大常委会副主任、民建省委主委、省职教社主任方传龙出席颁奖仪式并讲话",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-04T06:34:06.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "e70ce557fffe",
-      "title": "教育部：适龄残疾儿童义务教育入学率超97%",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742620.shtml",
-      "summary": "中新网12月4日电(记者 袁秀月)12月4日，教育部召开新闻发布会，教育部副总督学、基础教育司司长田祖荫介绍，党的十八大以来，在党中央、国务院的坚强领导下，教育部会同相关部门连续实施四期特殊教育的行动",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-04T04:24:20.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "e586c323df05",
-      "title": "城区初中在校生5年增加超3成，全国高中2029年迎来入学高峰",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743602.shtml",
-      "summary": "城区初中在校生5年增加超3成，全国高中2029年迎来入学高峰",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-06T01:56:06.000Z",
+      "published": "2026-12-06T13:24:31.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     },
     {
-      "id": "aace6496d719",
-      "title": "上海动员部署2027年港澳台侨青年学生实习计划",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743498.shtml",
-      "summary": "中新网上海12月5日电(范宇斌)近日，2026年港澳台侨青年学生实习计划总结交流会暨2027年实习计划动员部署会在上海召开。上海市政府侨办主任、上海海外联谊会副会长王霄汉出席并讲话，实习计划工作专班项",
+      "id": "1738a6511081",
+      "title": "粤港澳三地师生在穗“造”机器人“守护地球”",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743858.shtml",
+      "summary": "中新网广州12月6日电 (记者 王坚)为期两天的第十五届广东省创意机器人大赛6日在广州落幕。来自广东及香港、澳门等地的309支队伍1800多名师生围绕“地球守护者”主题同台竞技、交流互鉴，集中呈现青少",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-05T12:49:27.000Z",
+      "published": "2026-12-06T12:05:55.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "f922b20abe05",
+      "title": "“丝路环游记”海外版开播 覆盖10国13校",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743806.shtml",
+      "summary": "中新网西安12月6日电 (记者 阿琳娜)由陕西省文物局指导，陕西省博物馆教育联盟主办、陕西历史博物馆承办，西安一鸣实景教育科技有限公司支持的“丝路环游记”海外版“博物馆奇妙之旅”系列线上课程5日正式开",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-06T10:58:31.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     }
   ],
   "政策": [
+    {
+      "id": "8282f9aced91",
+      "title": "就业有门 创业有路 成才有道——克拉玛依市2026年就业创业服务能力 ...",
+      "url": "https://www.sohu.com/a/1111115348_121123817",
+      "summary": "举办244场招聘会，发布就业岗位4。3万个，推动全市实现城镇新增就业3954人，三项指标分别达年度目标的271",
+      "source": "Bing·人社部就业创业政策",
+      "category": "政策",
+      "published": "2026-12-06T10:33:00.000Z",
+      "image": "https://q1.itc.cn/q_70/images03/20261206/00abe685dbe645b498ef293550997a9e.jpeg",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "123fafc2e7d8",
+      "title": "贵州省政府新闻办举行贵州省就业工作情况新闻发布会",
+      "url": "https://www.sohu.com/a/1109777734_121106902",
+      "summary": "2026年12月3日（星期四）10:00，贵州省政府新闻办举行贵州省就业工作情况新闻发布会，邀请省人力资源社会保障厅党组书记、厅长黄家忠；省人力资源社会保障厅党组成员、副厅长，新闻发言人肖震；省民政厅",
+      "source": "Bing·人社部就业创业政策",
+      "category": "政策",
+      "published": "2026-12-03T04:43:00.000Z",
+      "image": "https://q0.itc.cn/q_70/images03/20261203/54d8c975a4d44b8783b97490812d8c76.jpeg",
+      "score": 55,
+      "tags": []
+    },
     {
       "id": "ed0822808f9b",
       "title": "温州发布专项政策指南 为残疾人大学生就业创业“撑腰”",
@@ -323,18 +347,6 @@
       "tags": []
     },
     {
-      "id": "7d3c7875897c",
-      "title": "最高可贷50万元，湖南优化政策为大学生创业送上金融“活水”",
-      "url": "https://hn.rednet.cn/content/646043/52/16289261.html",
-      "summary": "近日，湖南省出台《关于进一步优化创业担保贷款政策全力支持大学生等重点群体创业的通知》，扩大创业担保贷款覆盖范围、提高贷款额度、降低融资成本，拿出实打实举措，助力青年创新创业。 按照新政策，创业担保贷款",
-      "source": "就业创业政策",
-      "category": "政策",
-      "published": "2026-09-18T03:29:00.000Z",
-      "image": "",
-      "score": 55,
-      "tags": []
-    },
-    {
       "id": "94d1ff1a324c",
       "title": "集中整治・政策清单｜2026年浠水县就业创业帮扶政策",
       "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavyue9035207.shtml",
@@ -345,64 +357,52 @@
       "image": "//n.sinaimg.cn/front20261203ac/225/w1280h545/20261203/b480-5bdee85a00b6ea1bedc450c6192a85c0.jpg",
       "score": 55,
       "tags": []
-    },
-    {
-      "id": "6a18b2c25368",
-      "title": "2026年岳阳市大学生创业就业法律政策宣讲暨宪法宣传周活动走进岳阳 ...",
-      "url": "https://www.sohu.com/a/1109529452_121106908",
-      "summary": "12月1日下午，由共青团岳阳市委员会、岳阳市中级人民法院、岳阳市人力资源和社会保障局主办，共青团岳阳学院委员会、湖南理工大学法学院承办，岳阳市青年创业就业公共法律服务中心协办的2026年岳阳市大学生创",
-      "source": "Bing·大学生就业政策",
-      "category": "政策",
-      "published": "2026-12-02T07:17:00.000Z",
-      "image": "https://q5.itc.cn/q_70/images03/20261202/0cdfc08ef6444873a5eff260c5a77894.jpeg",
-      "score": 50,
-      "tags": []
     }
   ],
   "财经": [
     {
-      "id": "ac629c98bd25",
-      "title": "二〇二六中国经济高频词",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744714.shtml",
+      "id": "53691040b3cb",
+      "title": "中国提出到2028年制修订重点消费品国家标准400项以上",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745120.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-08T03:14:59.000Z",
+      "published": "2026-12-08T13:41:17.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "22ebb2c27d88",
-      "title": "《人民币存贷款利率管理规定》明年施行 有哪些变化",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744710.shtml",
+      "id": "35df1e9e5288",
+      "title": "首届潮生大会（浙港科创论坛）在杭州举办",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745146.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-08T03:08:55.000Z",
+      "published": "2026-12-08T13:32:26.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "af69c2203081",
-      "title": "今年前11个月我国货物贸易进出口同比增长20.8%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744698.shtml",
+      "id": "3c4291244186",
+      "title": "湖北“二手经济”持续升温 青年成消费主力",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745144.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-08T03:02:24.000Z",
+      "published": "2026-12-08T13:31:16.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "9577b5dba982",
-      "title": "旧塘焕新“蟹”逅机遇 银川兴庆盐碱地里闯出振兴新路",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744693.shtml",
+      "id": "76faa0f6637a",
+      "title": "两名消费者投诉充电宝充电时起火，倍思科技回应",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745127.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-08T02:43:11.000Z",
+      "published": "2026-12-08T13:23:54.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "e67f8a86cba1",
-      "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744689.shtml",
+      "id": "f806318974f2",
+      "title": "辽宁大连：五艘大型油轮同日命名  刷新造船行业纪录",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745111.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-08T02:33:45.000Z",
+      "published": "2026-12-08T12:55:56.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
