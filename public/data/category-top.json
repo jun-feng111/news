@@ -1,67 +1,41 @@
 {
-  "AI": [
+  "科技": [
     {
-      "id": "eb3ce7f47150",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "summary": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "id": "c41d0d659e8f",
+      "title": "Rivian&#8217;s answer to Tesla FSD unlocks an investment from Uber",
+      "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+      "summary": "Rivian&#8217;s answer to Tesla FSD unlocks an investment from Uber",
       "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-08T20:32:13.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "99361050d024",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "summary": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-08T18:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "45e3257a40c9",
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "summary": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-08T18:04:02.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+      "category": "科技",
+      "published": "2026-12-09T14:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-point-automated.jpg?resize=1200,799",
       "score": 75,
       "tags": []
     },
     {
-      "id": "7b2ca1b474ab",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "summary": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "id": "3f36ea2e2bf6",
+      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+      "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "summary": "Spotify lays off 400 people as part of broad restructuring exercise",
       "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-08T23:06:51.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
-      "score": 70,
+      "category": "科技",
+      "published": "2026-12-09T12:15:01.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/spotify-logo-phone-GettyImages-2236404299.jpg?w=1024",
+      "score": 75,
       "tags": []
     },
     {
-      "id": "da0e67928241",
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "summary": "Robotics startup Mecka raises $126M at $1。4B valuation just 2 months after last round",
+      "id": "a224b4b43f34",
+      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+      "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "summary": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
       "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-08T22:54:27.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
-      "score": 65,
+      "category": "科技",
+      "published": "2026-12-09T10:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/wham-thermal.jpg?resize=1200,802",
+      "score": 75,
       "tags": []
-    }
-  ],
-  "科技": [
+    },
     {
       "id": "689db8998ac3",
       "title": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up",
@@ -71,7 +45,7 @@
       "category": "科技",
       "published": "2026-12-08T23:54:44.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -83,41 +57,46 @@
       "category": "科技",
       "published": "2026-12-08T21:26:35.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2252885319.jpg?resize=1200,800",
+      "score": 70,
+      "tags": []
+    }
+  ],
+  "AI": [
+    {
+      "id": "2c22e0b74ec6",
+      "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "summary": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-09T12:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
       "score": 75,
       "tags": []
     },
     {
-      "id": "b5c1cde9b9c3",
-      "title": "Making sense of Silicon Valley&#8217;s fears of broken web encryption",
-      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-      "summary": "Making sense of Silicon Valley&#8217;s fears of broken web encryption",
+      "id": "7b2ca1b474ab",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-08T21:20:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2020/01/GettyImages-934310080.2020-01-14-16_05_45.gif?resize=1200,674",
-      "score": 75,
+      "category": "AI",
+      "published": "2026-12-08T23:06:51.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
+      "score": 65,
       "tags": []
     },
     {
-      "id": "31b94ffa9ed0",
-      "title": "Interesting fact: Nvidia took Enron&#8217;s place on the S&#038;P 500",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "summary": "Interesting fact: Nvidia took Enron&#8217;s place on the S&#038;P 500",
+      "id": "da0e67928241",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "summary": "Robotics startup Mecka raises $126M at $1。4B valuation just 2 months after last round",
       "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-08T20:08:46.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-      "score": 75,
+      "category": "AI",
+      "published": "2026-12-08T22:54:27.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
+      "score": 60,
       "tags": []
-    },
-    {
-      "id": "433119fe0c14",
-      "title": "Uber backs Brazil&#8217;s newest unicorn Mottu in $125M deal",
-      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-08T18:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mottu-motorcycle.jpg?resize=1200,800"
     }
   ],
   "就业": [
@@ -170,14 +149,14 @@
       "tags": []
     },
     {
-      "id": "6b2db6ac5ab1",
-      "title": "嵌入式AI融合时代：从功能实现到系统可信的技能跃迁",
-      "url": "https://www.csdn.net/detail/webblog_53396732/63894",
-      "summary": "我带过37个嵌入式团队，从ARM7单片机时代写汇编驱动，到今天用RISC-V+AI加速器做端侧大模型推理，亲眼见过太多人把“技能地图”当成考试大纲——背八股、刷面试题、赶热点工具链，结果三年后发现学的",
-      "source": "嵌入式开发·就业分析",
+      "id": "bae180077cb0",
+      "title": "【罗曼股份】看好端侧推理发展，公司全栈模式有望抢占先机",
+      "url": "https://news.qq.com/rain/a/20261008A00I7200",
+      "summary": "近期，阿里旗下半导体公司平头哥在2026云栖大会主论坛上发布新一代训推一体AI芯片真武V900。此外，9月22日，海光信息在深圳发布1000系列CPU，这是海光首款嵌入式工控芯片，面向工业控制等物理世",
+      "source": "全栈工程师·就业分析",
       "category": "就业",
-      "published": "2026-11-11T22:35:00.000Z",
-      "image": "",
+      "published": "2026-10-08T01:49:00.000Z",
+      "image": "https://inews.gtimg.com/om_ls/OHmQKg_KqZogWInsEdwyjiQxnuE7UHqJBmxK54ztnwpmYAA_330330/0",
       "score": 60,
       "tags": []
     }
@@ -196,43 +175,67 @@
       "tags": []
     },
     {
-      "id": "93aabefd8e03",
-      "title": "谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折",
-      "url": "https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM?utm_source=rss&amp;utm_medium=article",
+      "id": "77cdeee7f2e8",
+      "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+      "url": "https://www.infoq.cn/video/JJBsjGzOD2UJawUwCYer?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-09T08:45:54.000Z",
-      "image": "https://static001.infoq.cn/resource/image/9e/8f/9edb2bc056d5534e416f27f39844928f.jpg"
+      "published": "2026-12-09T16:49:58.000Z",
+      "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
     },
     {
-      "id": "98639dc19695",
-      "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
-      "url": "https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&amp;utm_medium=article",
+      "id": "6d78638c72d7",
+      "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-09T08:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/ca/55/cae46ab8a1ba861e26195147fb49be55.png"
+      "published": "2026-12-09T15:37:16.000Z",
+      "image": "https://static001.infoq.cn/resource/image/7f/94/7f355823fc2db1bca6ca106f97d1c394.jpg"
     },
     {
-      "id": "57f7e89b989c",
-      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
-      "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&amp;utm_medium=article",
+      "id": "665ba7fe0549",
+      "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "url": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-08T18:45:27.000Z",
-      "image": "https://static001.infoq.cn/resource/image/a9/46/a921e7d4b73fc8cdeb574ab4705ee946.png"
+      "published": "2026-12-09T15:25:31.000Z",
+      "image": "https://static001.infoq.cn/resource/image/5f/80/5f7b0cbda60b0bce31043f7cb8ae6480.jpg"
     },
     {
-      "id": "c0af238bbb77",
-      "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
-      "url": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&amp;utm_medium=article",
+      "id": "c89ee5df5ae7",
+      "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-08T18:33:56.000Z",
-      "image": "https://static001.infoq.cn/resource/image/d1/32/d14df103f7dfca1e1dfe8d9f45e34732.jpg"
+      "published": "2026-12-09T15:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/73/7d/73899yyd88e7159bff978e4cc4a7377d.jpg"
     }
   ],
   "社会": [
+    {
+      "id": "e01542f0af09",
+      "title": "中国教育科学论坛（2026）闭幕 发布多项成果",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744157.shtml",
+      "summary": "中新网桂林12月7日电 (周利朔 欧惠兰)12月4日至6日，中国教育科学论坛(2026)在广西桂林举办",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-07T06:10:12.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "d4255b44027d",
+      "title": "多项重磅成果发布 2026高等教育国际论坛年会在沪闭幕",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744085.shtml",
+      "summary": "中新网上海12月7日电(记者 许婧)由中国高等教育学会和同济大学联合主办、上海市高等教育学会协办，联合国教科文组织东亚办事处支持，为期两天的2026高等教育国际论坛年会6日在同济大学落下帷幕，《面向未",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-07T03:16:47.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
     {
       "id": "9a3c2b228720",
       "title": "2026国际产学研用合作会议\"智能交互与人机融合\"分论坛在沪开幕  多项成果发布",
@@ -246,55 +249,43 @@
       "tags": []
     },
     {
-      "id": "1c00d68e6a0e",
-      "title": "打造高教“超级入口” 教学智能体应用广场数字人在沪亮相",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743503.shtml",
-      "summary": "中新网上海12月5日电 (记者 许婧)在5日开幕的2026高等教育国际论坛年会上，教学智能体应用广场数字人T-Agent亮相，与同济大学师生共同进行了教学智能体展示，以济骐(GeeKey)智能体为例，",
+      "id": "c49d0d0c2e47",
+      "title": "世赛选拔水处理技术项目沪上竞技 探索“贯通式”人才培养新路径",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744546.shtml",
+      "summary": "中新网上海12月7日电 (吕客 郑玉玲)第四届全国技能大赛上海市选拔赛(世界技能大赛选拔项目)“水处理技术”项目6日在上海应用技术大学奉贤校区收官。本次选拔赛共吸引全市31支队伍参赛，参赛规模较去年增",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-05T12:51:31.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "11342279e38a",
-      "title": "第四届黑龙江省中华职业教育创新创业大赛决赛落幕",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743909.shtml",
-      "summary": "中新网哈尔滨12月6日电 (韩雪)6日，第四届黑龙江省中华职业教育创新创业大赛现场决赛在黑龙江农垦职业学院举办。黑龙江省人大常委会副主任、民建省委主委、省职教社主任方传龙出席颁奖仪式并讲话",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-06T13:24:31.000Z",
+      "published": "2026-12-07T13:58:25.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     },
     {
-      "id": "1738a6511081",
-      "title": "粤港澳三地师生在穗“造”机器人“守护地球”",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743858.shtml",
-      "summary": "中新网广州12月6日电 (记者 王坚)为期两天的第十五届广东省创意机器人大赛6日在广州落幕。来自广东及香港、澳门等地的309支队伍1800多名师生围绕“地球守护者”主题同台竞技、交流互鉴，集中呈现青少",
+      "id": "13f12ccf3e91",
+      "title": "AI进课堂：省时间，不能省思考",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744289.shtml",
+      "summary": "中新网北京12月7日电(马晓敏)“以前整理备课素材、打磨课堂设计、批改学生作业，得花几个小时，现在借助人工智能(AI)工具，十几分钟就能完成",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-06T12:05:55.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "f922b20abe05",
-      "title": "“丝路环游记”海外版开播 覆盖10国13校",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743806.shtml",
-      "summary": "中新网西安12月6日电 (记者 阿琳娜)由陕西省文物局指导，陕西省博物馆教育联盟主办、陕西历史博物馆承办，西安一鸣实景教育科技有限公司支持的“丝路环游记”海外版“博物馆奇妙之旅”系列线上课程5日正式开",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-06T10:58:31.000Z",
+      "published": "2026-12-07T07:53:38.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     }
   ],
   "政策": [
+    {
+      "id": "8282f9aced91",
+      "title": "就业有门 创业有路 成才有道——克拉玛依市2026年就业创业服务能力 ...",
+      "url": "https://www.sohu.com/a/1111115348_121123817",
+      "summary": "举办244场招聘会，发布就业岗位4。3万个，推动全市实现城镇新增就业3954人，三项指标分别达年度目标的271",
+      "source": "Bing·人社部就业创业政策",
+      "category": "政策",
+      "published": "2026-12-06T10:33:00.000Z",
+      "image": "https://q1.itc.cn/q_70/images03/20261206/00abe685dbe645b498ef293550997a9e.jpeg",
+      "score": 55,
+      "tags": []
+    },
     {
       "id": "305387d163cc",
       "title": "最高可贷50万元，湖南优化政策为大学生创业送上金融“活水”",
@@ -332,74 +323,62 @@
       "tags": []
     },
     {
-      "id": "6a18b2c25368",
-      "title": "2026年岳阳市大学生创业就业法律政策宣讲暨宪法宣传周活动走进岳阳 ...",
-      "url": "https://www.sohu.com/a/1109529452_121106908",
-      "summary": "12月1日下午，由共青团岳阳市委员会、岳阳市中级人民法院、岳阳市人力资源和社会保障局主办，共青团岳阳学院委员会、湖南理工大学法学院承办，岳阳市青年创业就业公共法律服务中心协办的2026年岳阳市大学生创",
+      "id": "88f6da5e720a",
+      "title": "走进高校冬季招聘会，做实残疾人大学生就业帮扶",
+      "url": "https://www.sohu.com/a/1111568360_121106869",
+      "summary": "近日，2026年“职引未来”全区高校毕业生就业服务专项行动暨宁夏职业技术大学2027届毕业生冬季招聘会在该校阳光广场举行。宁夏残疾人劳动就业服务中心组织人员深入现场，开展政策宣讲、信息摸排、求职指导和",
       "source": "Bing·大学生就业政策",
       "category": "政策",
-      "published": "2026-12-02T07:17:00.000Z",
-      "image": "https://q5.itc.cn/q_70/images03/20261202/0cdfc08ef6444873a5eff260c5a77894.jpeg",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "15a729d2852d",
-      "title": "浙江桐庐：落实就业优先政策 拓宽高校毕业生就业路径",
-      "url": "https://www.news.cn/photo/20261202/6ef90fbc794341148ed21737606b5490/c.html",
-      "summary": "12月2日，在位于杭州桐庐的杭州富利登科技有限公司产品硅胶车间，来自云南的高校毕业生郭万磊用新模具试制餐盒产品。   近年来，浙江杭州桐庐县持续落实高校毕业生就业优先政策，通过政策和资金扶持，引导民营",
-      "source": "Bing·大学生就业政策",
-      "category": "政策",
-      "published": "2026-12-02T08:04:00.000Z",
-      "image": "https://www.news.cn/detail2020/images/ewm.png",
+      "published": "2026-12-07T12:30:00.000Z",
+      "image": "https://q9.itc.cn/q_70/images03/20261207/97de3b8bff4f4ac68d32c511267c8019.png",
       "score": 50,
       "tags": []
     }
   ],
   "财经": [
     {
-      "id": "9670de0dbfb8",
-      "title": "A股开盘：超4000只个股飘绿，三大指数集体低开",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745296.shtml",
+      "id": "c7ed4ebb2716",
+      "title": "渝昆高铁云南段配套供电工程全部建成投产",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745839.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-09T01:37:36.000Z",
+      "published": "2026-12-09T14:12:33.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "f38d2889446f",
-      "title": "斗鱼Q3毛利率同比改善，沉淀业务底盘重视财务韧性",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745288.shtml",
+      "id": "87bd5c88990e",
+      "title": "事关每家电费！电能表计量智慧管理工作指南发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745723.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-09T01:34:20.000Z",
+      "published": "2026-12-09T13:53:50.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "a3d728bc7a8f",
-      "title": "2026年11月份居民消费价格同比上涨0.6%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745289.shtml",
+      "id": "63fa15fc84b0",
+      "title": "谷建芬女儿称母亲作品被侵权，已起诉维权",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745813.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-09T01:32:50.000Z",
+      "published": "2026-12-09T13:37:03.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "02472deb07a9",
-      "title": "12月9日央行开展2425亿元隔夜逆回购操作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745284.shtml",
+      "id": "8ae041452626",
+      "title": "香港联交所宣布：恒大汽车将退市",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745812.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-09T01:31:48.000Z",
+      "published": "2026-12-09T13:34:45.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "d239ff8c672f",
-      "title": "12月9日人民币对美元中间价报6.7081 下调19个基点",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745278.shtml",
+      "id": "8f637e4f80eb",
+      "title": "中国经验为何赢得信任",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745811.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-09T01:29:46.000Z",
+      "published": "2026-12-09T13:33:11.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]

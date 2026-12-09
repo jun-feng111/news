@@ -1,0 +1,7 @@
+{
+  "id": "7d2ba3bfd127",
+  "title": "32. 自动去重！ArkTS的HashSet实战详解 - 老陈说编程",
+  "url": "https://www.cnblogs.com/halfcode/p/23922732",
+  "contentZh": "",
+  "contentFull": "\n收集一批值，重复的只要留一份。HashSet 碰到已经有的值，不会再放进去。\n动画视频在《自动去重！ArkTS的HashSet实战详解》。\n导入与创建\n从 @kit.ArkTS 导入 HashSet。用 new 建一个实例，尖括号里写 string，balls 里就只能放字符串。\n\nimport { HashSet } from '@kit.ArkTS';\nlet balls: HashSet<string> = new HashSet();\n\n这行没有打印。balls 刚建好，里面是空的。后面的添加和删除都改这一个集合。\n增加元素\nadd(value) 放进一个值。这个值已经在集合里，就不会再加一份。\n\nballs.add('篮球');\nballs.add('足球');\nballs.add('排球');\n\n三次 add 的值都不相同，所以放进去三个：篮球、足球、排球。这几行没有打印。\n\n 再把已经有的篮球加一次。\n\nballs.add('篮球');\n\n篮球已经在里面，这次 add 不会多出一份。集合还是篮球、足球、排球。\n\n 访问元素\nvalues() 返回全部值的迭代器。用 for...of 把它们逐个打出来。\n\nfor (let value of balls.values()) {\n  console.log(value);\n}\n\n三行是篮球、足球、排球。\n先开启预览器，再打开日志面板，按 Ctrl + S 保存，才能看到输出。后面的 console.log 也一样。\nentries() 把每个值做成一项 [value, value]，键和值是同一个字符串。取 entry[0] 就是这个值本身。\n\nfor (let entry of balls.entries()) {\n  console.log(entry[0]);\n}\n\n三行还是篮球、足球、排球。\nforEach 遍历整个集合。回调拿到的就是每个值，每拿到一个打印一次。\n\nballs.forEach((value: string) => {\n  console.log(value);\n});\n\n输出同样是篮球、足球、排球。\n集合本身也能直接用 for...of，把每个值交给 item。\n\nfor (let item of balls) {\n  console.log(item);\n}\n\n每个值一行，还是篮球、足球、排球。这几次遍历都只是读，集合里的三个值都还在。\n删除元素\nremove(value) 删掉指定的值。这里删足球。\n\nballs.remove('足球');\n\n这行没有打印。等于足球的那一项被删掉。集合从篮球、足球、排球变成篮球、排球。\n\n clear() 清空整个集合。isEmpty() 用来看它是不是空的。\n\nballs.clear();\nconsole.log('', balls.isEmpty());\n\n清空之后，篮球和排球也没有了。isEmpty() 打出 true。\n\n"
+}
