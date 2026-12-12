@@ -1,0 +1,7 @@
+{
+  "id": "a5ee5d2a6188",
+  "title": "用 C# 直接跑起 DLSS、FSR 和 MetalFX：跨平台图形库 Zenith.NET 1.2 - o王先生o",
+  "url": "https://www.cnblogs.com/xymfblogs/p/23947378",
+  "contentZh": "",
+  "contentFull": "\nZenith.NET 是一个基于 DirectX 12、Metal 4 和 Vulkan 1.4 的跨平台纯 C# 图形库，既可以从头搭建 3D 渲染与计算管线，也提供了可直接嵌入 Avalonia、MAUI、Uno Platform、WinForms、WinUI 3 和 WPF 的渲染控件。\n刚发布的 1.2 版本新增了统一超分扩展，把 NVIDIA DLSS、AMD FSR 和 Apple MetalFX 的超分辨率、光线重建与帧生成整合到了同一套 C# 接口之下。\n\n超分辨率与帧生成\n高分辨率渲染对显卡压力很大。开启超分辨率后，程序可以先按较低分辨率（如 1080p）绘制场景，再由硬件超分重建到 4K。局部放大 4 倍对比可以看到，中间超分后的几何边缘与细节已经很接近右侧的原生 4K：\n\n配合新增的帧生成支持，还可以在相邻两帧之间由硬件自动插帧提升流畅度，同时保持上层叠加的 UI 界面与文字清晰不变形。\n光线重建\n实时光线追踪受限于每像素发射的光线数量，直接算出的软阴影和镜面反光往往布满噪点（下图左）。1.2 的光线重建功能直接调用厂商原生的降噪与超分管线，在放大画面的同时一步将噪点清理干净（下图右）：\n\n跨平台与上手\n接入时不需要针对不同显卡厂商编写分支代码：只需面向同一套 C# 接口编写渲染逻辑，运行时会根据当前平台与硬件环境，在 DLSS、FSR 和 MetalFX 之间自动完成匹配与回退。\n目前 1.2 版本已基于 .NET 11 发布至 NuGet，同时上线了全新的中文文档站与 12 个可直接运行的入门示例：\n\nGitHub 仓库：https://github.com/qian-o/Zenith.NET\n在线文档：https://qian-o.github.io/Zenith.NET/?lang=zh-CN\n\n\n"
+}

@@ -1,5 +1,85 @@
 {
+  "科技": [
+    {
+      "id": "d319b8d2970b",
+      "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "summary": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-12T00:11:21.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "fc96de1f4fe5",
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "summary": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-11T17:45:13.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/threads-finger-GettyImages-2232887912.jpg?w=1024",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "83c744f8439f",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "summary": "Jensen Huang had another bad day in Congress",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-11T15:59:27.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "c4003be110e6",
+      "title": "It shouldn&#8217;t be this easy to launch an online smear campaign",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-10T23:08:36.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/12/Matthew-Prince-CloudflareDSC00252.jpg?resize=1200,800"
+    },
+    {
+      "id": "500ed092ae32",
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-10T22:56:36.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
+    }
+  ],
   "AI": [
+    {
+      "id": "bb58d938e81a",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "summary": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-11T18:35:40.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "aa77599443c7",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-11T16:05:06.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "e3da2b1cc78f",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -9,7 +89,19 @@
       "category": "AI",
       "published": "2026-12-11T07:41:20.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
-      "score": 80,
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "741d6d55d773",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-11T16:10:27.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+      "score": 70,
       "tags": []
     },
     {
@@ -21,43 +113,7 @@
       "category": "AI",
       "published": "2026-12-11T06:13:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Prime-Minute.png?w=1184",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "c4003be110e6",
-      "title": "It shouldn&#8217;t be this easy to launch an online smear campaign",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "summary": "It shouldn&#8217;t be this easy to launch an online smear campaign",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-10T23:08:36.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/12/Matthew-Prince-CloudflareDSC00252.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "45455fdaf1b0",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "summary": "Google engineer resigns over ‘reckless pace of AI development’",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-10T21:14:59.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "5d29879f07a6",
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-      "summary": "AI fintech Rogo hits $3。75B valuation 8 months after its last mega-raise",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-10T21:09:57.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829",
-      "score": 75,
+      "score": 70,
       "tags": []
     }
   ],
@@ -71,103 +127,59 @@
       "category": "财经",
       "published": "2026-12-11T00:55:42.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
-      "score": 70,
+      "score": 65,
       "tags": []
     },
     {
-      "id": "80c37bec3140",
-      "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
+      "id": "f8fd28731605",
+      "title": "海口让数据“活”起来 数字产业“链”起来",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747363.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-11T11:14:22.000Z",
+      "published": "2026-12-12T04:56:42.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "5e1e827aed93",
-      "title": "海外华人科技社团境内代表处集聚区（天津）交流活动举行 9组中外机构签约",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747089.shtml",
+      "id": "a84edb1958bc",
+      "title": "广西培育入境消费新增长点 离境退税网点突破千家",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747338.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-11T11:09:14.000Z",
+      "published": "2026-12-12T03:57:13.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "4f32a89a1c59",
-      "title": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
+      "id": "d8dff53ce58c",
+      "title": "两岸交流门户厦门翔安国际机场将于2027年1月投用",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747337.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-11T11:04:48.000Z",
+      "published": "2026-12-12T03:45:24.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "732c234d8770",
-      "title": "天津天开园融资观察：金融“接力”为硬科技打通转化关",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747075.shtml",
+      "id": "9ad1999840b1",
+      "title": "2026年豫非经贸合作洽谈会在北京举办",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747325.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-11T10:58:15.000Z",
+      "published": "2026-12-12T02:30:22.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    }
-  ],
-  "科技": [
-    {
-      "id": "638705bf05af",
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-      "summary": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-10T22:26:15.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "136128ebb1ee",
-      "title": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "summary": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-10T21:20:03.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "a185debdf5ac",
-      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-      "summary": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-10T22:56:36.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/svc-mv-logo.jpg?resize=1200,675",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "f4c869962c37",
-      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-10T21:09:39.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/patel-2294916405.jpg?resize=1200,894"
-    },
-    {
-      "id": "0c725a5be1d4",
-      "title": "Allstate&#8217;s website is down again, while agents complain of continued outages",
-      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-10T19:18:10.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628"
     }
   ],
   "就业": [
+    {
+      "id": "bc1fea04f6cc",
+      "title": "当AI成为测试工程师，谁来验证AI的测试能力？",
+      "url": "https://www.sohu.com/a/1112497551_100077366",
+      "summary": "一套AI测试系统在短时间内生成了上百条测试用例，并顺利完成自动化执行。从效率指标来看，这似乎是一次成功的智能化实践",
+      "source": "测试开发·就业分析",
+      "category": "就业",
+      "published": "2026-12-09T09:37:00.000Z",
+      "image": "//q2.itc.cn/images01/20261209/61b7459f2b1b40ffb705f4e2e7b0963e.png",
+      "score": 65,
+      "tags": []
+    },
     {
       "id": "8a207779d6a1",
       "title": "今年秋招接近尾声：有人身价暴涨41万，有人找实习却被要求有3年经验",
@@ -201,18 +213,6 @@
       "category": "就业",
       "published": "2026-11-27T16:00:00.000Z",
       "image": "//n.sinaimg.cn/front20261128ac/298/w700h398/20261128/8458-8ba9cd644c54d7358bbdebb7d02a96b7.png",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "72f5bc7f5fe6",
-      "title": "尚贤达猎头公司：AI人才经验重定价，算法岗退潮之后，谁在被高价争抢",
-      "url": "https://www.sohu.com/a/1110174447_429665",
-      "summary": "2026年的AI人才市场，同时流传着两组互相矛盾的数字。一组说缺人：国内AI人才缺口常见口径为500万，人工智能工程师春招需供比达3",
-      "source": "就业报告",
-      "category": "就业",
-      "published": "2026-12-04T02:00:00.000Z",
-      "image": "",
       "score": 60,
       "tags": []
     },
@@ -255,37 +255,37 @@
       "tags": []
     },
     {
-      "id": "dcea036c1b0e",
-      "title": "宁夏探索校地共建新模式 “戏剧思政+山海寻访”打造行走的思政课",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745693.shtml",
-      "summary": "中新网银川12月9日电 (记者 李佩珊)为推动高校理论资源与基层实践需求深度对接，打通理论宣讲落地基层通道，12月9日，宁夏银川市永宁县联合宁夏大学马克思主义学院开展“戏剧思政课·山海寻访记”校地共建",
+      "id": "130c83939ca9",
+      "title": "从课堂到海上工地 小学生在厦金大桥（厦门段）上了一堂科普思政课",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746046.shtml",
+      "summary": "中新网厦门12月10日电 (彭仕洲)“同学们，你们知道一座跨海大桥是怎么‘站’在大海上的吗。”在厦门市何厝小学的讲堂里，中交集团工程师娓娓讲解建桥知识，学生们争相举手，在一问一答间点燃求知热情",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-09T10:47:26.000Z",
+      "published": "2026-12-10T04:05:49.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     },
     {
-      "id": "6e096019e703",
-      "title": "重庆市首届校园美食节启幕 川渝两地共促烹饪产教融合",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745689.shtml",
-      "summary": "中新网重庆12月9日电(陈媛)以“校园美食·匠心共融”为主题的重庆市首届校园美食节9日在当地启幕。活动联动川渝两地院校与行业企业，共展烹饪技艺风采，共促饮食文化传承，共搭产教融合平台",
+      "id": "9ba59eb2675a",
+      "title": "青春挺膺担使命 天津举办青少年宣讲展示活动",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745780.shtml",
+      "summary": "中新网天津12月9日电 (记者 江莹)8日，“强国复兴有我 青春挺膺担当”2026年天津青少年宣讲展示活动在天津师范大学举办。青年讲师团、学联宣讲团、红领巾巡讲团、少先队红领巾讲解员代表等300余人到",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-09T10:45:56.000Z",
+      "published": "2026-12-09T13:12:30.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
     },
     {
-      "id": "a479bade483f",
-      "title": "宁夏首座高校法治文化园：让学生移步学法、触景悟法",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745580.shtml",
-      "summary": "中新网固原12月9日电 (记者 李佩珊)12月8日晚，宁夏师范大学法治文化园里，一堂没有讲台的宪法课正在进行。驻校民警与围拢过来的学生站在理论铸魂区，从宪法原则聊到法治实践，从制度优势说到青年担当",
+      "id": "419ca01a9cef",
+      "title": "同济大学“熊猫叨叨”培训班开讲 赋能来华留学生讲好中国故事",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745739.shtml",
+      "summary": "中新网上海12月9日电(时玥)同济大学国际文化交流学院“熊猫叨叨”国际传播能力提升培训班系列讲座9日正式开讲。培训班面向“熊猫叨叨”校史讲解团成员开课，引导来华留学生立足亲身见闻，成为中外文明交流互鉴",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-09T08:28:16.000Z",
+      "published": "2026-12-09T12:28:47.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
@@ -317,18 +317,6 @@
       "tags": []
     },
     {
-      "id": "fad238bd8b8e",
-      "title": "济南落实“支持创业9条政策措施” “真金白银”支持大学生等重点 ...",
-      "url": "https://sd.ifeng.com/c/8yORWLZWIyX",
-      "summary": "11月27日，济南市政府新闻办召开济南市“开局起步‘十五五’”主题系列新闻发布会，介绍济南市民营经济发展“十五五”规划有关情况。凤凰网山东在会上获悉，济南落实“支持创业9条政策措施”，统筹用好创业担保",
-      "source": "就业创业政策",
-      "category": "政策",
-      "published": "2026-11-27T07:24:00.000Z",
-      "image": "https://x0.ifengimg.com/ucms/2026_48/27F0BA5D5947332FEE82CBAFF6F3C67197433574_size196_w1000_h640.jpg",
-      "score": 55,
-      "tags": []
-    },
-    {
       "id": "94d1ff1a324c",
       "title": "集中整治・政策清单｜2026年浠水县就业创业帮扶政策",
       "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavyue9035207.shtml",
@@ -341,19 +329,67 @@
       "tags": []
     },
     {
-      "id": "f3b93b76b942",
-      "title": "2027届全区普通高校毕业生就业创业工作视频会议召开",
-      "url": "https://www.sohu.com/a/1110487787_121118940",
-      "summary": "12月3日，2027届全区普通高校毕业生就业创业工作视频会议在南宁召开。会议深入学习贯彻党的二十大和二十届历次全会以及自治区党委第十三次代表大会精神，认真落实2027届全国普通高校毕业生就业创业工作会",
+      "id": "bc8cba51127c",
+      "title": "大学生就业难的真相：不是大学生太多，而是没用的大学生太多了？",
+      "url": "https://www.sohu.com/a/1112615417_122543305",
+      "summary": "这是国家统计局今年11月18日公布的10月分年龄组失业率，分别对应不含在校生的16-24岁、25-29岁、30-59岁劳动力。 三个数字排成一列，像一道下坡",
+      "source": "Bing·大学生就业政策",
+      "category": "政策",
+      "published": "2026-12-09T16:07:00.000Z",
+      "image": "//q3.itc.cn/images01/20261210/7401eff830ff42f0929336cb242807fb.jpeg",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "4d3138042651",
+      "title": "宁夏吴忠市利通区多措并举促进高校毕业生就业创业",
+      "url": "https://www.msn.cn/zh-cn/news/other/宁夏吴忠市利通区多措并举促进高校毕业生就业创业/ar-AA2japE9",
+      "summary": "“参加就业见习后，我对实际工作流程有了更深入的了解，也积累了不少经验，对今后找工作更有信心了 ",
       "source": "Bing·高校毕业生就业创业政策",
       "category": "政策",
-      "published": "2026-12-04T12:25:00.000Z",
-      "image": "https://q9.itc.cn/q_70/images03/20261204/2b44cff538e347eabb70f085fcca784a.jpeg",
+      "published": "2026-12-08T18:14:50.000Z",
+      "image": "",
       "score": 50,
       "tags": []
     }
   ],
   "开发": [
+    {
+      "id": "8c539fa5f23b",
+      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-12T12:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/9d/d0/9db12b1124d920767559ccbe5b1fced0.jpg"
+    },
+    {
+      "id": "2240e1775ad1",
+      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-12T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/36/08/36933d1abf70b63534f43e6163d4f308.jpg"
+    },
+    {
+      "id": "48d24c96461b",
+      "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-12T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/31/c4/31c571ccea0c2eb804abe89ecaf906c4.jpg"
+    },
+    {
+      "id": "d43c82a1f155",
+      "title": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+      "url": "https://www.infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-12T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/c5/f5/c548d275d5c7a446a6c0781f42d5dbf5.jpg"
+    },
     {
       "id": "601591b0556d",
       "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
@@ -362,42 +398,6 @@
       "category": "开发",
       "published": "2026-12-11T15:48:39.000Z",
       "image": "https://static001.infoq.cn/resource/image/7a/57/7a7e031f57f1bf25a08fba7c82e49557.jpg"
-    },
-    {
-      "id": "76dc54adfa6d",
-      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-      "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-11T15:37:16.000Z",
-      "image": "https://static001.infoq.cn/resource/image/b5/b4/b58636fb41f21a9a8d5b286b5d6918b4.jpg"
-    },
-    {
-      "id": "7830297b012d",
-      "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-11T15:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/4d/26/4d8b9e42332bb4202201db43a5196c26.jpg"
-    },
-    {
-      "id": "e5c5834282f4",
-      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-11T14:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f4/93/f4205c05c65f75f02dyy0b9203860493.jpg"
-    },
-    {
-      "id": "8bf52e68ad3a",
-      "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
-      "url": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-11T13:36:15.000Z",
-      "image": "https://static001.infoq.cn/resource/image/02/e1/02204cde6f6521f1524b2442f58921e1.jpeg"
     }
   ]
 }
