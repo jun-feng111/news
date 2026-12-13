@@ -9,7 +9,7 @@
       "category": "AI",
       "published": "2026-12-12T17:27:55.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -21,19 +21,7 @@
       "category": "AI",
       "published": "2026-12-12T18:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "bb58d938e81a",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "summary": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-11T18:35:40.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
-      "score": 70,
+      "score": 65,
       "tags": []
     },
     {
@@ -51,6 +39,18 @@
   ],
   "科技": [
     {
+      "id": "b6467917473f",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "summary": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-12T22:10:44.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2020/09/palantir-glitch1.jpg?resize=1200,674",
+      "score": 70,
+      "tags": []
+    },
+    {
       "id": "a0075ef57477",
       "title": "Google may have paused its work with data labeling startup Mercor",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -59,7 +59,7 @@
       "category": "科技",
       "published": "2026-12-12T20:50:56.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -71,7 +71,7 @@
       "category": "科技",
       "published": "2026-12-12T20:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -83,7 +83,7 @@
       "category": "科技",
       "published": "2026-12-12T18:06:17.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-headlight.jpg?resize=1200,799",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -95,47 +95,73 @@
       "category": "科技",
       "published": "2026-12-12T16:35:55.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2023/11/GettyImages-2244201844.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "d319b8d2970b",
-      "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "summary": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-12T00:11:21.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
       "score": 70,
       "tags": []
     }
   ],
-  "就业": [
+  "社会": [
     {
-      "id": "bc1fea04f6cc",
-      "title": "当AI成为测试工程师，谁来验证AI的测试能力？",
-      "url": "https://www.sohu.com/a/1112497551_100077366",
-      "summary": "一套AI测试系统在短时间内生成了上百条测试用例，并顺利完成自动化执行。从效率指标来看，这似乎是一次成功的智能化实践",
-      "source": "测试开发·就业分析",
-      "category": "就业",
-      "published": "2026-12-09T09:37:00.000Z",
-      "image": "//q2.itc.cn/images01/20261209/61b7459f2b1b40ffb705f4e2e7b0963e.png",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "8a207779d6a1",
-      "title": "今年秋招接近尾声：有人身价暴涨41万，有人找实习却被要求有3年经验",
-      "url": "https://www.cyzone.cn/article/856321.html",
-      "summary": "基于对今年5-9月的调查，世界经济论坛（WEF）在12月3日发布的《2027年未来就业报告》中指出，全球各类宏观趋势将创造2。17亿个就业岗位，同时有1",
-      "source": "Bing·秋招",
-      "category": "就业",
-      "published": "2026-12-06T03:30:00.000Z",
-      "image": "https://oss.cyzone.cn/2020/0506/e345e8e4df0c6ae82331b74e6834a572.jpg?x-oss-process=image/resize,w_200,h_0,limit_0/format,jpg/quality,q_95",
+      "id": "330af31213b2",
+      "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746730.shtml",
+      "summary": "一段原本读起来很顺的论文，删掉承上启下的关联词，拆开完整的句子，再换上几处口语化表达，人工智能生成内容(AIGC)率就从75%降到了15%。这是福建某高校本科生林晓(化名)向中青报·中青网记者介绍自己",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-11T02:52:43.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 60,
       "tags": []
     },
+    {
+      "id": "f805cf0f283d",
+      "title": "“澄迈杯”人工智能+创新创业大赛总决赛落幕",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746497.shtml",
+      "summary": "中新网海南澄迈12月10日电 “澄迈杯”人工智能+创新创业大赛总决赛及颁奖活动日前在海南澄迈举行。大赛由中国青年创业就业基金会、海南省澄迈县人民政府共同主办，以“逐梦青春 AI向前”为主题",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-10T13:53:42.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "4a0a1ad0d427",
+      "title": "学者、业界精英在沪聚焦三省一市协同发展新路径",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746836.shtml",
+      "summary": "中新网上海12月11日电 (记者 陈静)2026长三角高校智库峰会10日在复旦大学举行",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-11T06:18:36.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "855eee431156",
+      "title": "山西大学举办“山海同心·晋享风华”国际学生文艺晚会",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746569.shtml",
+      "summary": "中新网太原12月10日电 (杨杰英 冯乃辰)12月10日晚，山西大学国际学生2026年“山海同心·晋享风华”文艺晚会在坞城校区音乐厅上演。来自34个国家的国际学生参演12个节目，累计参演近200人次，",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-10T15:33:56.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "9aee8caaac46",
+      "title": "AI赋能教育创新应用大赛决赛在桂林举行",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746535.shtml",
+      "summary": "中新网桂林12月10日电(邓竣缤  李波)12月10日下午，人工智能赋能千行百业超级联赛(A超联赛)——2026年人工智能赋能教育创新应用大赛决赛(路演)在桂林电子科技大学举行。17支参赛队伍同台路演",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-10T14:33:41.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    }
+  ],
+  "就业": [
     {
       "id": "53b34ed5cc09",
       "title": "[招聘｜base 上海] Agent 全栈工程师   AI 产品经理",
@@ -171,142 +197,33 @@
       "image": "https://inews.gtimg.com/om_ls/OVoPT6hGMuwGUfF39dE0BX80xSKFh2VntZz4ale4ynzA4AA_330330/0",
       "score": 60,
       "tags": []
-    }
-  ],
-  "社会": [
+    },
     {
-      "id": "f805cf0f283d",
-      "title": "“澄迈杯”人工智能+创新创业大赛总决赛落幕",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746497.shtml",
-      "summary": "中新网海南澄迈12月10日电 “澄迈杯”人工智能+创新创业大赛总决赛及颁奖活动日前在海南澄迈举行。大赛由中国青年创业就业基金会、海南省澄迈县人民政府共同主办，以“逐梦青春 AI向前”为主题",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-10T13:53:42.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "id": "53250bd99a1a",
+      "title": "65%的AI岗要求Java能力，薪资比纯后端高63%——Java没有被AI埋掉，是 ...",
+      "url": "https://www.sohu.com/a/1103952269_122839655",
+      "summary": "过去两年，写Java的人听到最多的一句话大概是“Java要完了”。但招聘数据给出的是另一个故事：65%的AI相关岗位要求候选人具备Java能力，同一批岗位薪资相对纯后端岗有约63%的溢价；AI应用开发",
+      "source": "就业报告",
+      "category": "就业",
+      "published": "2026-11-20T01:43:00.000Z",
+      "image": "",
       "score": 60,
       "tags": []
     },
     {
-      "id": "855eee431156",
-      "title": "山西大学举办“山海同心·晋享风华”国际学生文艺晚会",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746569.shtml",
-      "summary": "中新网太原12月10日电 (杨杰英 冯乃辰)12月10日晚，山西大学国际学生2026年“山海同心·晋享风华”文艺晚会在坞城校区音乐厅上演。来自34个国家的国际学生参演12个节目，累计参演近200人次，",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-10T15:33:56.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "9aee8caaac46",
-      "title": "AI赋能教育创新应用大赛决赛在桂林举行",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746535.shtml",
-      "summary": "中新网桂林12月10日电(邓竣缤  李波)12月10日下午，人工智能赋能千行百业超级联赛(A超联赛)——2026年人工智能赋能教育创新应用大赛决赛(路演)在桂林电子科技大学举行。17支参赛队伍同台路演",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-10T14:33:41.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "b2e7e0071fc4",
-      "title": "2026年“青春华章·青知讲说人”网络大思政课在京举行",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746504.shtml",
-      "summary": "中新网北京12月10日电(记者 邵萌)12月10日，由北京市委网信办、市委教育工委、团市委、北京航空航天大学联合主办，中国青年网承办的2026年“青春华章·青知讲说人”网络大思政课在北京航空航天大学举",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-10T14:07:55.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "61f016819f9c",
-      "title": "江苏扬州市高校思政教育成果展示活动举行 集中展示“运河思政”育人成效",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746282.shtml",
-      "summary": "中新网扬州12月10日电 (徐珊珊 盛松柏)10日，由中共扬州市委宣传部、扬州市教育局主办的高校思政教育成果展示活动在扬州职业技术大学举行。活动以“薪火相传”“砺志笃行”“逐梦启航”三个篇章展开，通过",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-10T08:52:44.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    }
-  ],
-  "开发": [
-    {
-      "id": "665a249da449",
-      "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
-      "url": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/OYSE3NNVrWl5ePedvHW5",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-10T21:39:39.000Z",
-      "image": "https://static001.infoq.cn/resource/image/e6/b5/e667787cc643dc542a86da16d04598b5.png",
+      "id": "f84acb37c8b9",
+      "title": "毕业月薪3万起，算法工程师九成硕博学历，腾讯成AI人才收割机",
+      "url": "https://36kr.com/p/1877925954506121",
+      "summary": "报告显示，人工智能行业，算法工程师应届生毕业起薪3。2万，近九成算法工程师为硕博学历",
+      "source": "算法工程师·就业分析",
+      "category": "就业",
+      "published": "2026-12-11T06:14:00.000Z",
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA1CAMAAAAqLXiIAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAACKUExURUdwTADa/wBp/wDc/wBv/wBp/wBq/wDb/wBq/wBr/wBo/wDc/wBq/wDc/wBq/wDb/wDb/wDf/wDb/wDf/wBp/wBq/wBq/wDc/wBr/wCR/wDf/wB1/wBs/wCw/wDb/wDc/wCP/wDc/wBq/wC//wCf/wB5/wCG/wDM/wCU/wCy/wBy/wDV/wCq/wBx/038P5AAAAAhdFJOUwDvIN8Q799Av0Bwv5+QYJ9wEIAggJAwYM/nMK9Qz1CvYCd7SXUAAAGxSURBVEjHpdXbkoIwDIBhUFFAPC/q6p4SRXR13//1FtqKtCkQay9D/plvEMTzOk869NxPgJFzGyG+OccJort7iOjsLtTu7qSMhy+oEXvuald3IuPwBbWbW6nd3Ok9ZrvXEVEjDpjxNrhvrqsWY17bezyO6SNmumPEhKi57i1iQNRMdw+r1yiuxyFTjZh63kIYnnSH5WLgbWDU01qOWxXRGJaxHjPcU7m5B+iHehwMeGrEMwCc9BinTDUeiviIT7qV+q9o4YA292zOUQNkFvcK/C71RcSmu3xq5wAjhtruHgNMzGo3qavfZUzcUaEG6v4WmIGmtrk35dhwLyRGqfEKDe5STdwbidnX73V5fo36R0wN90xgTDV1q5uhu32B+TDU1K1+hmW9/ZIY9Xk4ATS6D2LaN9UFJjDV1H2kbl9MPtVCXou73SM5OVM1wz3T9i5afLa7V1Xc14S5Fne529RwtbvHhjqzqTvdbWrqzuR4zlB3uXX1zYzJn6hyLxhqgEuLW1dnpKXu/OGedKhb3VKdqwu+Jb4Z8aly77S3x6Iu3Njk1tVHW0zct7tbV+fWuMn9D1aO1PSeGdU4AAAAAElFTkSuQmCC",
       "score": 60,
       "tags": []
-    },
-    {
-      "id": "6d758ac305cf",
-      "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
-      "url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/PZOkZFrteRTrU2H4XtDH",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-10T18:41:51.000Z",
-      "image": "https://static001.infoq.cn/resource/image/14/b2/149b3407946ee0bbb78d72552ec772b2.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "875bf0042ee6",
-      "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/Z5w2Ny3cGuYqV0XBjkPv",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-10T15:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/98/06/9842bf34361ff907ac155b198262c806.jpg",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "f286d15d5fd0",
-      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-      "url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/ISMkoZNtxhHdZz5YcRG0",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-10T14:57:25.000Z",
-      "image": "https://static001.infoq.cn/resource/image/66/0e/669c6f54108f5e0043532c102a56e50e.jpeg",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "51266bbcc290",
-      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-12T15:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/77/c8/77e5042919cff36b00eae75fd088a9c8.jpg"
     }
   ],
   "政策": [
-    {
-      "id": "3b098e721fd4",
-      "title": "比大学生去送外卖还恐怖的是：越来越多博士生都开始尝试摆摊了？",
-      "url": "https://news.qq.com/rain/a/20261208A0A8V700",
-      "summary": "11月19日，中央教育工作领导小组秘书组、教育部、人社部、工信部、国资委五部门在京联合召开2027届全国普通高校毕业生就业创业工作会议，会议明确：2027届全国普通高校毕业生规模预计1299万人，再创",
-      "source": "Bing·大学生就业政策",
-      "category": "政策",
-      "published": "2026-12-08T07:03:00.000Z",
-      "image": "https://inews.gtimg.com/om_ls/OHLJ6no9KErK9ZWCi46uuj6JRPoiRfmZ8F6twNKR4vZbEAA_330330/0",
-      "score": 55,
-      "tags": []
-    },
     {
       "id": "8282f9aced91",
       "title": "就业有门 创业有路 成才有道——克拉玛依市2026年就业创业服务能力 ...",
@@ -316,18 +233,6 @@
       "category": "政策",
       "published": "2026-12-06T10:33:00.000Z",
       "image": "https://q1.itc.cn/q_70/images03/20261206/00abe685dbe645b498ef293550997a9e.jpeg",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "5afa31bb49f2",
-      "title": "就业优先首列突出位置，中央稳就业工具箱如何发力",
-      "url": "https://news.qq.com/rain/a/20261210A0EJIH00",
-      "summary": "刚刚闭幕的中央经济工作会议将就业优先与扩内需并列摆在突出位置，稳就业再次置于“四稳”之首，并首次就人工智能对就业的影响作出监测评估与应对部署。 12月9日至10日，中央经济工作会议在北京举行",
-      "source": "Bing·人社部就业创业政策",
-      "category": "政策",
-      "published": "2026-12-10T13:03:00.000Z",
-      "image": "https://inews.gtimg.com/om_ls/OuL8CgjZpO-v8Slim4sTFaIe-WH2ru34yJilrqHb_hW1UAA_330330/0",
       "score": 55,
       "tags": []
     },
@@ -354,52 +259,126 @@
       "image": "//n.sinaimg.cn/front20261203ac/225/w1280h545/20261203/b480-5bdee85a00b6ea1bedc450c6192a85c0.jpg",
       "score": 55,
       "tags": []
+    },
+    {
+      "id": "bc8cba51127c",
+      "title": "大学生就业难的真相：不是大学生太多，而是没用的大学生太多了？",
+      "url": "https://www.sohu.com/a/1112615417_122543305",
+      "summary": "这是国家统计局今年11月18日公布的10月分年龄组失业率，分别对应不含在校生的16-24岁、25-29岁、30-59岁劳动力。 三个数字排成一列，像一道下坡",
+      "source": "Bing·大学生就业政策",
+      "category": "政策",
+      "published": "2026-12-09T16:07:00.000Z",
+      "image": "//q3.itc.cn/images01/20261210/7401eff830ff42f0929336cb242807fb.jpeg",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "fa7890501261",
+      "title": "辽宁部署2027届普通高校毕业生就业创业工作",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcqqwv3836032.shtml",
+      "summary": "本报讯（沈阳日报全媒体记者赵莞雯）记者从省教育厅获悉，12月8日，辽宁省2027届普通高校毕业生就业创业工作会议在沈阳召开。会议总结2026届高校毕业生就业创业工作，研判当前就业形势，安排部署2027",
+      "source": "Bing·高校毕业生就业创业政策",
+      "category": "政策",
+      "published": "2026-12-09T16:00:00.000Z",
+      "image": "",
+      "score": 50,
+      "tags": []
+    }
+  ],
+  "开发": [
+    {
+      "id": "630462272af3",
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布",
+      "source": "阮一峰",
+      "category": "开发",
+      "published": "2026-12-10T23:55:00.000Z",
+      "image": "",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "f25d4f61927e",
+      "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
+      "url": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-13T15:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/b8/10/b8466a9cd9942ede1910b9925f127610.jpg"
+    },
+    {
+      "id": "33084c5d986b",
+      "title": "openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA",
+      "url": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-13T13:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/89/ed/89dc5815737b9b62f9686740312733ed.jpg"
+    },
+    {
+      "id": "33c8773f505e",
+      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+      "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-13T12:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/73/7d/73899yyd88e7159bff978e4cc4a7377d.jpg"
+    },
+    {
+      "id": "63d7d30572a2",
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-13T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/51/c9/51b9c30c59fa22ff3171a16a9f58ccc9.jpg"
     }
   ],
   "财经": [
     {
-      "id": "2856c5f9c7b9",
-      "title": "入世25年，读懂开放的价值",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747644.shtml",
+      "id": "5dc437c08a66",
+      "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-12T15:42:21.000Z",
+      "published": "2026-12-13T08:31:38.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "1950e16978bf",
-      "title": "面积、单产、总产再次“三增”！一图解读大国粮仓成绩单",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747641.shtml",
+      "id": "e2c4c26de188",
+      "title": "土山货不“土” 重庆苗乡在深山刨“薯”光",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747841.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-12T15:33:35.000Z",
+      "published": "2026-12-13T08:01:43.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "8a5252d8bfaf",
-      "title": "中央经济工作会议两次提到\"六张网\"，释放了哪些信号？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747640.shtml",
+      "id": "330a39d45b9a",
+      "title": "第十八届中国MBA年会暨2026商学院年度盛典在长沙举行",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747835.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-12T15:30:56.000Z",
+      "published": "2026-12-13T07:58:28.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "79b4bb47b36e",
-      "title": "千万辆出口背后 看动力电池如何把整条产业链带向全球",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747631.shtml",
+      "id": "c30da571fd70",
+      "title": "三国人物“闯”浦东：AIGC招商微短剧海外“破圈”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747831.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-12T15:07:31.000Z",
+      "published": "2026-12-13T07:50:46.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b537278dba37",
-      "title": "点“经”之笔丨关键时期，我国经济如何争取主动权？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747628.shtml",
+      "id": "aaedb6bbfe8b",
+      "title": "封关近一年，境外旅客热“游”海南这片海",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747823.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-12T15:01:59.000Z",
+      "published": "2026-12-13T07:46:42.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
