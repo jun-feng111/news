@@ -1,67 +1,17 @@
 {
-  "科技": [
+  "AI": [
     {
-      "id": "4c30be39fa34",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "id": "9ca58a011f7b",
+      "title": "A fresh wave of AI-led hacks hit dozens of U.S. government websites",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "summary": "A fresh wave of AI-led hacks hit dozens of U。 government websites",
       "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-13T21:51:05.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+      "category": "AI",
+      "published": "2026-12-14T16:38:52.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
       "score": 80,
       "tags": []
     },
-    {
-      "id": "c5be1bd98f9b",
-      "title": "The best apps to make new friends right now",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "summary": "The best apps to make new friends right now",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-13T20:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-596631439.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "d79bae701774",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "summary": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-13T17:05:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-korosec-2.jpg?resize=1200,900",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "b6467917473f",
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-      "summary": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-12T22:10:44.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2020/09/palantir-glitch1.jpg?resize=1200,674",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "a0075ef57477",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary": "Google may have paused its work with data labeling startup Mercor",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-12T20:50:56.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
-      "score": 65,
-      "tags": []
-    }
-  ],
-  "AI": [
     {
       "id": "aed9de7eb9d1",
       "title": "Claude users’ biggest request is AI safety",
@@ -83,7 +33,7 @@
       "category": "AI",
       "published": "2026-12-13T16:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -95,23 +45,135 @@
       "category": "AI",
       "published": "2026-12-13T15:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
+      "score": 70,
+      "tags": []
+    }
+  ],
+  "科技": [
+    {
+      "id": "0c6e4b94e0b9",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "summary": "Vay is bringing its remotely driven cars to robotaxi country",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-14T16:42:43.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Vay-x-Austin_1.jpg?resize=1200,800",
       "score": 75,
+      "tags": []
+    },
+    {
+      "id": "0cfd176c8f63",
+      "title": "This iPhone app recreates the iPod — and turns the Duo into an iTunes library",
+      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "summary": "This iPhone app recreates the iPod — and turns the Duo into an iTunes library",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-14T16:21:38.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods-3840x2160-1.png?resize=1200,675",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "4c30be39fa34",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-13T21:51:05.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "c5be1bd98f9b",
+      "title": "The best apps to make new friends right now",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "summary": "The best apps to make new friends right now",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-13T20:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-596631439.jpg?resize=1200,800",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "d79bae701774",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "summary": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-13T17:05:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-korosec-2.jpg?resize=1200,900",
+      "score": 65,
+      "tags": []
+    }
+  ],
+  "社会": [
+    {
+      "id": "330af31213b2",
+      "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746730.shtml",
+      "summary": "一段原本读起来很顺的论文，删掉承上启下的关联词，拆开完整的句子，再换上几处口语化表达，人工智能生成内容(AIGC)率就从75%降到了15%。这是福建某高校本科生林晓(化名)向中青报·中青网记者介绍自己",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-11T02:52:43.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "f805cf0f283d",
+      "title": "“澄迈杯”人工智能+创新创业大赛总决赛落幕",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746497.shtml",
+      "summary": "中新网海南澄迈12月10日电 “澄迈杯”人工智能+创新创业大赛总决赛及颁奖活动日前在海南澄迈举行。大赛由中国青年创业就业基金会、海南省澄迈县人民政府共同主办，以“逐梦青春 AI向前”为主题",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-10T13:53:42.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "6adc35d8a65a",
+      "title": "育衡高等教育论坛在沪举办 共话教育强国与数智新财经高质量发展",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747612.shtml",
+      "summary": "中新网上海12月12日电 (记者 郑莹莹)“育衡高等教育论坛”——教育强国建设与数智新财经高质量发展研讨会12日在上海财经大学国家大学科技园举办。会议聚焦人工智能时代高等教育变革，围绕数智新财经人才培",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-12T14:06:52.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "d08be1566758",
+      "title": "“算启万象·科创未来”人工智能赋能高质量发展论坛在京举行",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747387.shtml",
+      "summary": "中新网北京12月12日电  在中国传媒大学经济与管理学院(创新创业学院)成立四十周年之际，“算启万象·科创未来”人工智能赋能高质量发展论坛日前在京举行",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-12T05:41:09.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "ad1f0b320694",
+      "title": "2026年京津冀职业院校教师AI+教学能力大赛在天津启动",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10747242.shtml",
+      "summary": "中新网天津12月11日电 (薛淳月)2026年京津冀职业院校教师AI+教学能力大赛11日在天津启动。大赛共吸引京津冀20余所院校的50余名教师参赛，参赛人数较去年显著增加",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-11T15:24:10.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
       "tags": []
     }
   ],
   "就业": [
-    {
-      "id": "bc1fea04f6cc",
-      "title": "当AI成为测试工程师，谁来验证AI的测试能力？",
-      "url": "https://www.sohu.com/a/1112497551_100077366",
-      "summary": "一套AI测试系统在短时间内生成了上百条测试用例，并顺利完成自动化执行。从效率指标来看，这似乎是一次成功的智能化实践",
-      "source": "测试开发·就业分析",
-      "category": "就业",
-      "published": "2026-12-09T09:37:00.000Z",
-      "image": "//q2.itc.cn/images01/20261209/61b7459f2b1b40ffb705f4e2e7b0963e.png",
-      "score": 65,
-      "tags": []
-    },
     {
       "id": "6a7026a06f75",
       "title": "[招聘｜base 上海] Agent 全栈工程师   AI 产品经理",
@@ -159,145 +221,71 @@
       "image": "",
       "score": 60,
       "tags": []
-    }
-  ],
-  "社会": [
+    },
     {
-      "id": "330af31213b2",
-      "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746730.shtml",
-      "summary": "一段原本读起来很顺的论文，删掉承上启下的关联词，拆开完整的句子，再换上几处口语化表达，人工智能生成内容(AIGC)率就从75%降到了15%。这是福建某高校本科生林晓(化名)向中青报·中青网记者介绍自己",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-11T02:52:43.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "id": "f84acb37c8b9",
+      "title": "毕业月薪3万起，算法工程师九成硕博学历，腾讯成AI人才收割机",
+      "url": "https://36kr.com/p/1877925954506121",
+      "summary": "报告显示，人工智能行业，算法工程师应届生毕业起薪3。2万，近九成算法工程师为硕博学历",
+      "source": "算法工程师·就业分析",
+      "category": "就业",
+      "published": "2026-12-11T06:14:00.000Z",
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA1CAMAAAAqLXiIAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAACKUExURUdwTADa/wBp/wDc/wBv/wBp/wBq/wDb/wBq/wBr/wBo/wDc/wBq/wDc/wBq/wDb/wDb/wDf/wDb/wDf/wBp/wBq/wBq/wDc/wBr/wCR/wDf/wB1/wBs/wCw/wDb/wDc/wCP/wDc/wBq/wC//wCf/wB5/wCG/wDM/wCU/wCy/wBy/wDV/wCq/wBx/038P5AAAAAhdFJOUwDvIN8Q799Av0Bwv5+QYJ9wEIAggJAwYM/nMK9Qz1CvYCd7SXUAAAGxSURBVEjHpdXbkoIwDIBhUFFAPC/q6p4SRXR13//1FtqKtCkQay9D/plvEMTzOk869NxPgJFzGyG+OccJort7iOjsLtTu7qSMhy+oEXvuald3IuPwBbWbW6nd3Ok9ZrvXEVEjDpjxNrhvrqsWY17bezyO6SNmumPEhKi57i1iQNRMdw+r1yiuxyFTjZh63kIYnnSH5WLgbWDU01qOWxXRGJaxHjPcU7m5B+iHehwMeGrEMwCc9BinTDUeiviIT7qV+q9o4YA292zOUQNkFvcK/C71RcSmu3xq5wAjhtruHgNMzGo3qavfZUzcUaEG6v4WmIGmtrk35dhwLyRGqfEKDe5STdwbidnX73V5fo36R0wN90xgTDV1q5uhu32B+TDU1K1+hmW9/ZIY9Xk4ATS6D2LaN9UFJjDV1H2kbl9MPtVCXou73SM5OVM1wz3T9i5afLa7V1Xc14S5Fne529RwtbvHhjqzqTvdbWrqzuR4zlB3uXX1zYzJn6hyLxhqgEuLW1dnpKXu/OGedKhb3VKdqwu+Jb4Z8aly77S3x6Iu3Njk1tVHW0zct7tbV+fWuMn9D1aO1PSeGdU4AAAAAElFTkSuQmCC",
       "score": 60,
-      "tags": []
-    },
-    {
-      "id": "f805cf0f283d",
-      "title": "“澄迈杯”人工智能+创新创业大赛总决赛落幕",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746497.shtml",
-      "summary": "中新网海南澄迈12月10日电 “澄迈杯”人工智能+创新创业大赛总决赛及颁奖活动日前在海南澄迈举行。大赛由中国青年创业就业基金会、海南省澄迈县人民政府共同主办，以“逐梦青春 AI向前”为主题",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-10T13:53:42.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "ad1f0b320694",
-      "title": "2026年京津冀职业院校教师AI+教学能力大赛在天津启动",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10747242.shtml",
-      "summary": "中新网天津12月11日电 (薛淳月)2026年京津冀职业院校教师AI+教学能力大赛11日在天津启动。大赛共吸引京津冀20余所院校的50余名教师参赛，参赛人数较去年显著增加",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-11T15:24:10.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "4a0a1ad0d427",
-      "title": "学者、业界精英在沪聚焦三省一市协同发展新路径",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746836.shtml",
-      "summary": "中新网上海12月11日电 (记者 陈静)2026长三角高校智库峰会10日在复旦大学举行",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-11T06:18:36.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "855eee431156",
-      "title": "山西大学举办“山海同心·晋享风华”国际学生文艺晚会",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746569.shtml",
-      "summary": "中新网太原12月10日电 (杨杰英 冯乃辰)12月10日晚，山西大学国际学生2026年“山海同心·晋享风华”文艺晚会在坞城校区音乐厅上演。来自34个国家的国际学生参演12个节目，累计参演近200人次，",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-10T15:33:56.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
       "tags": []
     }
   ],
   "开发": [
     {
-      "id": "7830297b012d",
-      "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/LVSBYo4UEY6mai0XfOOf",
-      "source": "InfoQ中文",
+      "id": "630462272af3",
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布",
+      "source": "阮一峰",
       "category": "开发",
-      "published": "2026-12-11T15:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/4d/26/4d8b9e42332bb4202201db43a5196c26.jpg",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "3d537e461479",
-      "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
-      "url": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/zDUe7WeAdyrHDvUH3O98",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-11T12:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/20/d4/201190168c2162995bb3cb84ba73e9d4.jpg",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "601591b0556d",
-      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-      "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/FQXLC0c3MgVK2xqKQfvf",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-11T15:48:39.000Z",
-      "image": "https://static001.infoq.cn/resource/image/7a/57/7a7e031f57f1bf25a08fba7c82e49557.jpg",
+      "published": "2026-12-10T23:55:00.000Z",
+      "image": "",
       "score": 55,
       "tags": []
     },
     {
-      "id": "76dc54adfa6d",
-      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-      "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/xPe4iaMpK3USmh5iTu0b",
+      "id": "46584274b531",
+      "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+      "url": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-11T15:37:16.000Z",
-      "image": "https://static001.infoq.cn/resource/image/b5/b4/b58636fb41f21a9a8d5b286b5d6918b4.jpg",
-      "score": 55,
-      "tags": []
+      "published": "2026-12-14T18:38:25.000Z",
+      "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
     },
     {
-      "id": "e5c5834282f4",
-      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/kgAOT6gg1xsOzKKoGUsp",
+      "id": "fa45a7dcad24",
+      "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+      "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-11T14:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f4/93/f4205c05c65f75f02dyy0b9203860493.jpg",
-      "score": 55,
-      "tags": []
+      "published": "2026-12-14T16:31:53.000Z",
+      "image": "https://static001.infoq.cn/resource/image/69/cb/693573693d03304f46a16c25c06403cb.png"
+    },
+    {
+      "id": "3c4ef19b76d8",
+      "title": "谷歌开源 ABFS，助力大型 Git 仓库加速开发",
+      "url": "https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-14T16:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/d9/04/d9dcc18e12f8b4802fc0e7de9a6a3a04.png"
+    },
+    {
+      "id": "2361aa897a50",
+      "title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+      "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-14T15:58:21.000Z",
+      "image": "https://static001.infoq.cn/resource/image/64/44/64fdd9bb3a18b2bfd5e9135d2ea95f44.png"
     }
   ],
   "政策": [
-    {
-      "id": "53a23fa77c22",
-      "title": "新闻1+1丨服务业促就业：岗位在哪？保障在哪？",
-      "url": "https://news.ifeng.com/c/8yjjMvYlgt3",
-      "summary": "12月8日，人力资源社会保障部等十六个部门对外发布了一个促就业的新方案，其中目标非常明确，就是聚焦在服务业发展来促就业。其中的逻辑很简单，就是要靠服务业的就业扩大，来促进居民的收入增加，从而带动服务消",
-      "source": "Bing·大学生就业政策",
-      "category": "政策",
-      "published": "2026-12-10T02:07:00.000Z",
-      "image": "https://x2.ifengimg.com/fe/content/articlePc/empty.62072a28.png",
-      "score": 55,
-      "tags": []
-    },
     {
       "id": "305387d163cc",
       "title": "最高可贷50万元，湖南优化政策为大学生创业送上金融“活水”",
@@ -345,52 +333,64 @@
       "image": "https://q0.itc.cn/q_70/images03/20261210/aaaab07b2d5b463abbfb1f1828c4168e.jpeg",
       "score": 50,
       "tags": []
+    },
+    {
+      "id": "842bfc0d1579",
+      "title": "市人社局赴驻包高校调研2027届毕业生就业创业工作",
+      "url": "https://www.sohu.com/a/1113014433_121106854",
+      "summary": "为提前研判2027届高校毕业生就业形势，摸清高校毕业生就业创业情况，打通政校协同服务堵点难点，推动驻包高校毕业生更加充分更高质量就业，近日，市人社局党组成员、就业服务中心主任慕羚带队，利用两周时间，赴",
+      "source": "Bing·高校毕业生就业创业政策",
+      "category": "政策",
+      "published": "2026-12-10T08:54:00.000Z",
+      "image": "https://q8.itc.cn/q_70/images03/20261210/4b3613e2951a412898cb83fb5b11830a.png",
+      "score": 50,
+      "tags": []
     }
   ],
   "财经": [
     {
-      "id": "39516468d37a",
-      "title": "IDC：前三季度追觅扫地机欧洲出货量、销售额双第一",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748098.shtml",
+      "id": "f14a52ef113d",
+      "title": "从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-14T01:32:26.000Z",
+      "published": "2026-12-14T14:53:46.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b04053c3eb09",
-      "title": "A股周一开盘：3900只个股飘红，三大指数集体高开",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748099.shtml",
+      "id": "5a98fb3b2430",
+      "title": "杭州工业智能创新生态基地成立",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748652.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-14T01:30:46.000Z",
+      "published": "2026-12-14T13:51:30.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "84357a164e8c",
-      "title": "12月14日央行开展3190亿元隔夜逆回购操作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748094.shtml",
+      "id": "c408ee72bb04",
+      "title": "“老幼共托”盘活社区存量，推动“一老一小”服务提质扩容",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748643.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-14T01:30:40.000Z",
+      "published": "2026-12-14T13:36:33.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "0c140fb35d85",
-      "title": "12月14日人民币对美元中间价报6.7057 上调31个基点",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748092.shtml",
+      "id": "ff9b59b400cc",
+      "title": "中国证监会：进一步健全用好稳市机制",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748640.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-14T01:29:28.000Z",
+      "published": "2026-12-14T13:31:37.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "88508bacfdca",
-      "title": "“千里传信”毫秒级，靠什么？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748096.shtml",
+      "id": "e41e48507702",
+      "title": "中国商务部回应美对量子、半导体领域相关物项实施出口管制",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748641.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-14T01:26:50.000Z",
+      "published": "2026-12-14T13:29:57.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
