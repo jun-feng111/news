@@ -1,0 +1,7 @@
+{
+  "id": "74b3f8492d98",
+  "title": "PgBouncer、HAProxy、Envoy 各管一段，Datadog 决定自己造一个 PostgreSQL 代理",
+  "url": "https://www.infoq.cn/article/02XW3tgmkgrTXFYEdIsL?utm_source=rss&amp;utm_medium=article",
+  "contentZh": "",
+  "contentFull": "Datadog 开源了 PG Proxy，这是一款用 Go 编写的 PostgreSQL 代理和事务级连接池工具。它让平台团队可以通过一套统一方案管理连接池、路由和后端目标，而不必依赖多个独立工具。PG Proxy 运行在数千台 PostgreSQL 主机和数百个逻辑集群前端。在该项目出现之前，Datadog 应用通过多种方式访问 PostgreSQL：有些直接连接，有些则组合使用 PgBouncer 进行连接池管理、HAProxy 进行负载均衡和流量切换，以及 Envoy 进行服务发现和健康检查。这种拆分意味着配置、指标和扩缩容参数各自独立；迁移也更加困难，因为 DNS、代理设置和应用端点都需要一起调整。PG Proxy 将连接池和路由整合到统一的访问层，使后端目标可以变化，而客户端仍使用相同的代理端点和数据库名称。PG Proxy 使用事务池化，让长期存在的客户端会话共享规模更小的后端连接池。在这些连接重新分配的过程中，具名预处理语句仍然可用。Datadog 表示，连接池工具会跟踪每个客户端的语句，并在分配给相应事务的后端连接上准备这些语句。PG Proxy 项目启动时，PgBouncer 尚不支持在事务池化模式下使用协议级具名预处理语句。不过，对于较新的 libpq 客户端，协议层面的细节仍然重要。在 X 上，一位用户询问，这款可嵌入的 Go 语言 PgBouncer 替代品，是否开箱即用地支持 libpq 17 使用带 postgresql ALPN 的直接 TLS 连接，以及事务模式下的预处理语句。Datadog 开发者回复：我们目前不支持这项特定功能。不过，如果你希望看到它，可以在 GitHub 仓库中提交一个 Issue，我们会看一看。与 PgBouncer 的单线程进程模型不同，每个 PG Proxy 实例都可以使用多个 CPU 核心。Datadog 报告称，每个核心每秒可处理超过 1000 条消息；每天完成超过 2 亿次身份验证；保持超过 60 万个客户端连接处于打开状态；每月代理约 4 万亿条消息。Datadog 内部使用的负载削减机制和 Database Monitoring 接入点，目前不包含在开源版本中。启用动态路由后，只读事务可以发往副本，写事务则留在主服务器上。客户端可以通过启动选项，为每个连接单独选择启用该功能。对于加锁读取和大多数函数调用，系统会优先选择主服务器。迁移期间，运维人员可以集中更新后端目标，包括在切换写入之前，先将部分读取流量迁往新集群。在开源版本中，身份验证和追踪都提供了扩展点。在 Datadog 内部，服务使用放在 PostgreSQL 密码字段中的 JWT 进行身份验证，但这套 JWT 系统仍仅供内部使用。公开的库为其他身份检查方式提供了接入点。追踪跨度覆盖协议处理和查询代理；当客户端提供受支持的上下文时，这些跨度可以通过 Datadog 原生遥测或 OpenTelemetry 与应用追踪关联。原文链接：https://www.infoq.com/news/2026/12/datadog-pg-proxy/"
+}
