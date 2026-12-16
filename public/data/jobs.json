@@ -1,14 +1,75 @@
 {
-  "updated": "2026-12-16T06:56:07.629Z",
-  "count": 120,
+  "updated": "2026-12-16T17:50:20.571Z",
+  "count": 121,
   "sources": {
     "V2EX": 9,
     "RemoteOK": 100,
-    "Remotive": 11,
+    "Remotive": 12,
     "Arbeitnow": 0,
     "Adzuna": 0
   },
   "jobs": [
+    {
+      "id": "v2ex-1265254",
+      "title": "AI 公司求运维 SRE",
+      "company": "RobinDog",
+      "location": "北京五道口",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "python",
+        "go",
+        "docker",
+        "kubernetes",
+        "aws",
+        "阿里云",
+        "linux"
+      ],
+      "category": "算法/AI",
+      "postedDate": "2026-12-16",
+      "url": "https://www.v2ex.com/t/1265254",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1265204",
+      "title": "青岛市区保险销售招人",
+      "company": "gohub",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [],
+      "category": "销售",
+      "postedDate": "2026-12-16",
+      "url": "https://www.v2ex.com/t/1265204",
+      "source": "V2EX",
+      "region": "domestic"
+    },
+    {
+      "id": "v2ex-1265202",
+      "title": "武汉招聘｜我们团队 100% AI Coding，寻找真正懂产品、能独立交付的工程师",
+      "company": "hillary666",
+      "location": "国内",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "CNY",
+      "skills": [
+        "linux"
+      ],
+      "category": "算法/AI",
+      "postedDate": "2026-12-16",
+      "url": "https://www.v2ex.com/t/1265202",
+      "source": "V2EX",
+      "region": "domestic"
+    },
     {
       "id": "v2ex-1264981",
       "title": "问一下，现在上 V2EX 还有应届生吗？",
@@ -146,66 +207,274 @@
       "region": "domestic"
     },
     {
-      "id": "v2ex-1264835",
-      "title": "弹性计算虚拟化招聘了，直推自己的小组，全程服务，对岗位有什么疑问，可以直接微信我咨询。",
-      "company": "zhangyifei216",
-      "location": "国内",
+      "id": "remoteok-1139015",
+      "title": "Staff Engineer AI Native Commerce",
+      "company": "Reign",
+      "location": "U.S.",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "阿里云"
+        "marketing",
+        "ops",
+        "engineer",
+        "ecommerce",
+        "shopify"
       ],
-      "category": "人力/HR",
+      "category": "marketing",
       "postedDate": "2026-12-15",
-      "url": "https://www.v2ex.com/t/1264835",
-      "source": "V2EX",
-      "region": "domestic"
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
-      "id": "v2ex-1264811",
-      "title": "阿里云智能-解决方案架构师（AI Infra 方向）-华东大区（杭州/南京/上海）40-70k",
-      "company": "sanwanzzz",
-      "location": "内推",
+      "id": "remoteok-1139013",
+      "title": "Panel Content Manager",
+      "company": "M3USA",
+      "location": "UK Only",
       "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "python",
-        "c++",
-        "阿里云",
-        "linux"
+        "marketing"
       ],
-      "category": "算法/AI",
+      "category": "marketing",
       "postedDate": "2026-12-15",
-      "url": "https://www.v2ex.com/t/1264811",
-      "source": "V2EX",
-      "region": "domestic"
+      "url": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
-      "id": "v2ex-1264666",
-      "title": "招一个 PHP 的兼职，base 上海，但日常远程",
-      "company": "FaceBug",
-      "location": "国内",
-      "remote": true,
+      "id": "remoteok-1139010",
+      "title": "Lead Customer Value Consultant - Germany",
+      "company": "Tricentis",
+      "location": "Europe",
+      "remote": false,
       "salaryText": "",
       "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "CNY",
+      "salaryCurrency": "",
       "skills": [
-        "java",
-        "redis",
-        "php"
+        "customer support"
       ],
-      "category": "其他",
-      "postedDate": "2026-12-14",
-      "url": "https://www.v2ex.com/t/1264666",
-      "source": "V2EX",
-      "region": "domestic"
+      "category": "customer support",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139009",
+      "title": "Talent Development Internship (Master's or PHD)",
+      "company": "J.S. Held LLC",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "exec"
+      ],
+      "category": "exec",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139005",
+      "title": "Sales & Solutions Specialist",
+      "company": "Adobe",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-solutions-specialist-adobe-1139005",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139004",
+      "title": "System Technologist",
+      "company": "Motorola Solutions",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-technologist-motorola-solutions-1139004",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139003",
+      "title": "Financial Translator (English-Spanish)",
+      "company": "TransPerfect",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "finance"
+      ],
+      "category": "finance",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-financial-translator-english-spanish-transperfect-1139003",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139002",
+      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138994",
+      "title": "Talent Acquisition Consultant",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138992",
+      "title": "Senior Applied Research Scientist â Computational Geometry and Meshing",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138991",
+      "title": "Senior Reliability Engineer, DGX Cloud",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138990",
+      "title": "Senior Forward Deployed Engineer, Post-Training",
+      "company": "NVIDIA",
+      "location": "UK Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138989",
+      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138987",
+      "title": "Enterprise Account Executive - Major Accounts, Minnesota",
+      "company": "Darktrace",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-15",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-major-accounts-minnesota-darktrace-1138987",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1138985",
@@ -577,25 +846,6 @@
       "category": "sales",
       "postedDate": "2026-12-14",
       "url": "https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138958",
-      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-      "company": "ElevenLabs",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-14",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1070,6 +1320,36 @@
       "postedDate": "2026-12-14",
       "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
       "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remotive-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "location": "USA, Canada, USA timezones",
+      "remote": true,
+      "salaryText": "$170k - $200k",
+      "salaryMin": 170000,
+      "salaryMax": 200000,
+      "salaryCurrency": "USD",
+      "skills": [
+        "api",
+        "CSS",
+        "docker",
+        "elasticsearch",
+        "fullstack",
+        "html",
+        "javascript",
+        "kubernetes",
+        "postgresql",
+        "react",
+        "ror",
+        "ruby/rails"
+      ],
+      "category": "Software Development",
+      "postedDate": "2026-12-14",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "source": "Remotive",
       "region": "foreign"
     },
     {
@@ -1984,281 +2264,6 @@
       "category": "programming",
       "postedDate": "2026-12-10",
       "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138838",
-      "title": "Enterprise Sales Engineer",
-      "company": "Rubrik Job Board",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-10",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138834",
-      "title": "Enterprise Architect - Cloud Solutions",
-      "company": "Coalfire",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "devops"
-      ],
-      "category": "devops",
-      "postedDate": "2026-12-10",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138830",
-      "title": "Virtual Care Advocate, Tier 1 (February Cohort)",
-      "company": "Included Health",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-10",
-      "url": "https://remoteOK.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138829",
-      "title": "Technical Support Engineer Contract",
-      "company": "CertifyOS",
-      "location": "Bengaluru",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "customer support",
-        "jira",
-        "saas",
-        "sys admin",
-        "python",
-        "technical",
-        "dev",
-        "testing",
-        "api",
-        "exec",
-        "ops",
-        "medical"
-      ],
-      "category": "customer support",
-      "postedDate": "2026-12-10",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138827",
-      "title": "Marketing Lead - US",
-      "company": "Airalo",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-10",
-      "url": "https://remoteOK.com/remote-jobs/remote-marketing-lead-us-airalo-1138827",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138828",
-      "title": "Amazon Marketplace Manager",
-      "company": "Hadley Designs",
-      "location": "Remote",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "amazon",
-        "exec",
-        "marketing",
-        "virtual assistant",
-        "sales",
-        "ecommerce",
-        "full time"
-      ],
-      "category": "amazon",
-      "postedDate": "2026-12-10",
-      "url": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138826",
-      "title": "Forward Deployed Product Manager New Verticals",
-      "company": "Midstream Health",
-      "location": "Remote",
-      "remote": true,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "product manager",
-        "exec",
-        "sys admin",
-        "dev",
-        "travel",
-        "finance",
-        "c",
-        "senior",
-        "ops",
-        "medical",
-        "engineer",
-        "digital nomad"
-      ],
-      "category": "product manager",
-      "postedDate": "2026-12-10",
-      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138825",
-      "title": "Product Solutions Engineer",
-      "company": "Oscilar",
-      "location": "Latin America",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-09",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138824",
-      "title": "Business Development Representative (Remote, United States EST/CST)",
-      "company": "M-Files",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-09",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138822",
-      "title": "Senior Platform Engineer, Postgres Branching",
-      "company": "ClickHouse",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-09",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138820",
-      "title": "Senior Detection Engineer",
-      "company": "Graylog",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-09",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138819",
-      "title": "Senior Product Engineer",
-      "company": "Shortcut",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-09",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138818",
-      "title": "SEO Content Manager (Contract)",
-      "company": "Healthy Gamer",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-09",
-      "url": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
       "source": "RemoteOK",
       "region": "foreign"
     },
