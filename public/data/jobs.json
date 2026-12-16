@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:50:20.571Z",
+  "updated": "2026-12-16T23:49:20.000Z",
   "count": 121,
   "sources": {
     "V2EX": 9,
@@ -644,25 +644,6 @@
       "category": "other",
       "postedDate": "2026-12-15",
       "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138974",
-      "title": "Engineering - Internal AI Transformation",
-      "company": "ElevenLabs",
-      "location": "UK Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-15",
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -2211,25 +2192,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138844",
-      "title": "Senior Security AI Solutions Engineer",
-      "company": "The Nielsen Company",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "devops"
-      ],
-      "category": "devops",
-      "postedDate": "2026-12-10",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138843",
       "title": "Sr. Financial Analyst",
       "company": "EVERSANA",
@@ -2264,6 +2226,44 @@
       "category": "programming",
       "postedDate": "2026-12-10",
       "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138838",
+      "title": "Enterprise Sales Engineer",
+      "company": "Rubrik Job Board",
+      "location": "UK Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-10",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1138834",
+      "title": "Enterprise Architect - Cloud Solutions",
+      "company": "Coalfire",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "devops"
+      ],
+      "category": "devops",
+      "postedDate": "2026-12-10",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
       "source": "RemoteOK",
       "region": "foreign"
     },
