@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:29:57.863Z",
+  "updated": "2026-12-17T17:43:39.248Z",
   "count": 121,
   "sources": {
     "V2EX": 9,
@@ -212,6 +212,101 @@
       "url": "https://www.v2ex.com/t/1264880",
       "source": "V2EX",
       "region": "domestic"
+    },
+    {
+      "id": "remoteok-1139062",
+      "title": "Principal Technical Support Engineer",
+      "company": "Red Hat",
+      "location": "Asia",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "customer support"
+      ],
+      "category": "customer support",
+      "postedDate": "2026-12-16",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139061",
+      "title": "Senior Business Development Manager - DSX",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-16",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139058",
+      "title": "Lead Sales Operations Specialist",
+      "company": "CDW",
+      "location": "US Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "programming"
+      ],
+      "category": "programming",
+      "postedDate": "2026-12-16",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-sales-operations-specialist-cdw-1139058",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139056",
+      "title": "Sales Executive",
+      "company": "Thomson Reuters",
+      "location": "Canada Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-16",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-executive-thomson-reuters-1139056",
+      "source": "RemoteOK",
+      "region": "foreign"
+    },
+    {
+      "id": "remoteok-1139053",
+      "title": "Manager, Solutions Architecture - FSI Solution Architect Manager",
+      "company": "NVIDIA",
+      "location": "UK Only",
+      "remote": false,
+      "salaryText": "",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "",
+      "skills": [
+        "sales"
+      ],
+      "category": "sales",
+      "postedDate": "2026-12-16",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053",
+      "source": "RemoteOK",
+      "region": "foreign"
     },
     {
       "id": "remoteok-1139051",
@@ -807,25 +902,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138985",
-      "title": "Product Marketing Operations Director",
-      "company": "Workiva",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "marketing"
-      ],
-      "category": "marketing",
-      "postedDate": "2026-12-15",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138984",
       "title": "Leadership Development & Culture Lead",
       "company": "NielsenIQ",
@@ -1138,25 +1214,6 @@
       "category": "customer support",
       "postedDate": "2026-12-14",
       "url": "https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138959",
-      "title": "Inside Sales Representative 2 - Own Quota",
-      "company": "Adobe",
-      "location": "Asia",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "sales"
-      ],
-      "category": "sales",
-      "postedDate": "2026-12-14",
-      "url": "https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959",
       "source": "RemoteOK",
       "region": "foreign"
     },
@@ -1873,25 +1930,6 @@
       "region": "foreign"
     },
     {
-      "id": "remoteok-1138884",
-      "title": "PV Project Director",
-      "company": "Ergomed",
-      "location": "Canada Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "exec"
-      ],
-      "category": "exec",
-      "postedDate": "2026-12-11",
-      "url": "https://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
       "id": "remoteok-1138882",
       "title": "Advertising Content Intern",
       "company": "Benzinga",
@@ -2154,44 +2192,6 @@
       "category": "sales",
       "postedDate": "2026-12-11",
       "url": "https://remoteOK.com/remote-jobs/remote-account-executive-insurance-sentilink-1138865",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138863",
-      "title": "Senior Internal Wholesaler- Protection & Retirement (Remote)",
-      "company": "Protective Life",
-      "location": "US Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "other"
-      ],
-      "category": "other",
-      "postedDate": "2026-12-11",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863",
-      "source": "RemoteOK",
-      "region": "foreign"
-    },
-    {
-      "id": "remoteok-1138861",
-      "title": "Director, Production Engineering",
-      "company": "Tailscale",
-      "location": "Canada Only",
-      "remote": false,
-      "salaryText": "",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "",
-      "skills": [
-        "programming"
-      ],
-      "category": "programming",
-      "postedDate": "2026-12-11",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
       "source": "RemoteOK",
       "region": "foreign"
     },
