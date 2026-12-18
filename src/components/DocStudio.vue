@@ -277,6 +277,9 @@
         <p class="text-xs" style="color: var(--text-secondary)">
           {{ aiOutline ? 'AI 已按售前汇报逻辑生成逐页大纲，并自动合并点位地图与图片素材' : '系统已按「需求理解 → 总体方案 → 实施与保障」重组页序与版式' }}，共 {{ deck.pages.length }} 页（16:9）
         </p>
+        <p v-if="pptStyle.loaded" class="text-xs mt-1" style="color: var(--accent-blue)">
+          已套用上传模板风格：{{ pptStyle.fileName }}（{{ styleAppliedText }}）
+        </p>
       </div>
 
       <div class="card-base p-6">
@@ -295,6 +298,7 @@
           <span v-else class="text-xs" style="color: var(--text-muted)">
             AI 未连接时仍可用本地模板大纲导出；启动本地服务并配置 Key 后即可启用 AI 大纲
           </span>
+          <span v-if="!pptStyle.loaded" class="text-xs" style="color: var(--text-muted)">🎨 想套用自己的 PPT 模板？在页面底部「PPT 模板风格」上传 .pptx</span>
         </div>
 
         <div class="outline-list">
@@ -322,6 +326,9 @@
         </p>
       </div>
     </template>
+
+    <!-- ============ PPT 模板风格（可选） ============ -->
+    <PptStyleBar />
   </div>
 </template>
 
@@ -334,6 +341,8 @@ import { buildDeck } from '../pptx/deckbuilder.js'
 import { LAYOUT_LABELS, pageSummary } from '../pptx/template.js'
 import { checkAiStatus, fetchAiModels, getAiConfig, saveAiConfig, DEFAULT_AI_MODELS } from '../pptx/ai.js'
 import { aiAnalyzeDocument, aiGenerateOutline, buildAiDeck, outlineStats } from '../pptx/aideck.js'
+import PptStyleBar from './PptStyleBar.vue'
+import { pptStyle, pptStyleOptions, pptStyleTemplateOutline } from '../pptx/template-style.js'
 
 const TAG_OPTIONS = [...Object.keys(SOLUTION_BY_TAG).filter((t) => t !== '综合要求'), '综合要求']
 
@@ -414,6 +423,12 @@ let aiRunToken = 0
 const aiModelName = computed(() => aiModels.value.find((m) => m.id === aiModel.value)?.name || aiModel.value)
 const aiOutlineInfo = computed(() => outlineStats(aiOutline.value))
 const outlineStale = computed(() => !!aiOutline.value && outlineBasis.value !== '' && outlineBasis.value !== JSON.stringify(plan.value))
+const styleAppliedText = computed(() => {
+  const parts = []
+  if (pptStyle.useTheme) parts.push('配色与字体')
+  if (pptStyle.useCover && (pptStyle.coverBg || pptStyle.coverColor)) parts.push('封面底图')
+  return parts.length ? parts.join(' + ') : '未套用（已取消勾选）'
+})
 
 const docInput = ref(null)
 const imgInput = ref(null)
@@ -593,6 +608,7 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
       model: aiModel.value,
       images: buildImageInfoForAi(),
       proxyBase: aiProxyBase.value,
+      templateOutline: pptStyleTemplateOutline(),
     })
     if (token !== aiRunToken) return
     aiOutline.value = outline
@@ -796,6 +812,7 @@ function removeAsset(uid) {
 }
 
 const deckOptions = computed(() => ({
+  ...pptStyleOptions(),
   images: assets.value
     .filter((a) => a.tag !== '点位地图')
     .map((a) => ({
@@ -855,7 +872,7 @@ async function onExport() {
     }
     if (!tpl) tpl = buildDeck(plan.value, deckOptions.value)
     const res = await exportPptx(tpl, tpl.values)
-    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}），请查看浏览器下载。`
+    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}${pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : ''}），请查看浏览器下载。`
   } catch (e) {
     console.error('[doc-studio] export failed', e)
     statusError.value = true

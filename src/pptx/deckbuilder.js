@@ -112,6 +112,8 @@ export function buildDeck(analysis = {}, options = {}) {
     subtitle: [clientName, model ? `以 ${model} 为核心` : '需求理解与方案建议'].filter(Boolean).join(' · '),
     highlights: highlights.slice(0, 4),
     meta: [company, author, date],
+    bgImage: options.coverBg || '',
+    bgColor: options.coverBgColor || '',
   })
 
   // 章节结构（先组装正文页，最后插入目录）
@@ -331,6 +333,8 @@ export function buildDeck(analysis = {}, options = {}) {
     title: '感谢聆听',
     subtitle: `${projectName} · 欢迎交流指正`,
     company,
+    bgImage: options.coverBg || '',
+    bgColor: options.coverBgColor || '',
   })
 
   return {
@@ -340,7 +344,7 @@ export function buildDeck(analysis = {}, options = {}) {
     badge: '文档生成',
     sourceLabel: `来源：${meta.fileName || '粘贴文本'}`,
     generated: true,
-    theme: {},
+    theme: options.templateTheme || {},
     fields: [],
     pages,
     values,

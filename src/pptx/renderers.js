@@ -2,6 +2,7 @@
 // 所有尺寸单位为英寸，页面为 16:9（10 x 5.625）。
 
 const FONT = '微软雅黑'
+let ACTIVE_FONT = FONT
 const W = 10
 const H = 5.625
 const MX = 0.62
@@ -19,12 +20,13 @@ export const DEFAULT_THEME = {
   softAlt: 'F5F9FD',
   line: 'D8E5F2',
   white: 'FFFFFF',
+  font: FONT,
 }
 
 function text(slide, value, opts = {}) {
   if (value === undefined || value === null || value === '') return
   slide.addText(String(value), {
-    fontFace: FONT,
+    fontFace: ACTIVE_FONT,
     margin: 0,
     valign: 'top',
     ...opts,
@@ -65,17 +67,37 @@ function drawBase(pptx, slide, page, ctx) {
 
 function renderCover(pptx, slide, page, ctx) {
   const t = ctx.theme
-  slide.background = { color: t.navy }
-  // 装饰几何
-  slide.addShape(pptx.ShapeType.ellipse, { x: 7.1, y: -1.7, w: 4.6, h: 4.6, fill: { color: t.sky, transparency: 84 }, line: { color: t.sky, transparency: 100 } })
-  slide.addShape(pptx.ShapeType.ellipse, { x: 8.3, y: 2.6, w: 3.2, h: 3.2, fill: { color: t.cyan, transparency: 88 }, line: { color: t.cyan, transparency: 100 } })
+  const bgColor = page.bgColor || t.navy
+  slide.background = { color: bgColor }
+  let hasBgImg = false
+  if (page.bgImage) {
+    try {
+      slide.addImage({ data: page.bgImage, x: 0, y: 0, w: W, h: H, sizing: { type: 'cover', w: W, h: H } })
+      slide.addShape(pptx.ShapeType.rect, {
+        x: 0,
+        y: 0,
+        w: W,
+        h: H,
+        fill: { color: bgColor, transparency: page.bgDim === undefined ? 42 : page.bgDim },
+        line: { color: bgColor, transparency: 100 },
+      })
+      hasBgImg = true
+    } catch {
+      hasBgImg = false
+    }
+  }
+  if (!hasBgImg) {
+    // 装饰几何（无底图时）
+    slide.addShape(pptx.ShapeType.ellipse, { x: 7.1, y: -1.7, w: 4.6, h: 4.6, fill: { color: t.sky, transparency: 84 }, line: { color: t.sky, transparency: 100 } })
+    slide.addShape(pptx.ShapeType.ellipse, { x: 8.3, y: 2.6, w: 3.2, h: 3.2, fill: { color: t.cyan, transparency: 88 }, line: { color: t.cyan, transparency: 100 } })
+  }
   box(pptx, slide, 0.86, 1.12, 0.06, 0.72, t.sky)
 
   if (page.tag) text(slide, page.tag, { x: 1.06, y: 1.02, w: 7.6, h: 0.32, fontSize: 12.5, bold: true, color: t.sky, valign: 'middle', fit: 'shrink' })
   const titleLen = String(page.title || '').length
   const titleFs = titleLen > 26 ? 21 : titleLen > 20 ? 24 : titleLen > 14 ? 28 : 32
   text(slide, page.title, { x: 1.06, y: 1.38, w: 7.95, h: 1.32, fontSize: titleFs, bold: true, color: t.white, valign: 'middle', lineSpacingMultiple: 1.08, fit: 'shrink' })
-  if (page.subtitle) text(slide, page.subtitle, { x: 1.06, y: 2.78, w: 7.9, h: 0.42, fontSize: 15, color: 'BFD4E6', valign: 'middle', fit: 'shrink' })
+  if (page.subtitle) text(slide, page.subtitle, { x: 1.06, y: 2.78, w: 7.9, h: 0.42, fontSize: 15, color: t.onDarkSub || 'BFD4E6', valign: 'middle', fit: 'shrink' })
 
   const hs = (page.highlights || []).slice(0, 4)
   if (hs.length) {
@@ -84,13 +106,13 @@ function renderCover(pptx, slide, page, ctx) {
     hs.forEach((h, i) => {
       const x = MX + i * (w + gap)
       text(slide, h.value, { x, y: 3.55, w, h: 0.48, fontSize: 22, bold: true, color: t.sky, valign: 'middle', fit: 'shrink' })
-      text(slide, h.label, { x, y: 4.05, w, h: 0.26, fontSize: 9.5, color: '9FB3C8', valign: 'middle', fit: 'shrink' })
+      text(slide, h.label, { x, y: 4.05, w, h: 0.26, fontSize: 9.5, color: t.onDarkDim || '9FB3C8', valign: 'middle', fit: 'shrink' })
     })
   }
 
   box(pptx, slide, 1.06, 4.62, 3.0, 0.014, t.sky)
   const meta = (page.meta || []).filter(Boolean).join('   |   ')
-  if (meta) text(slide, meta, { x: 1.06, y: 4.78, w: 8.0, h: 0.3, fontSize: 10.5, color: 'A9BCD0', valign: 'middle', fit: 'shrink' })
+  if (meta) text(slide, meta, { x: 1.06, y: 4.78, w: 8.0, h: 0.3, fontSize: 10.5, color: t.onDarkMeta || 'A9BCD0', valign: 'middle', fit: 'shrink' })
 }
 
 function renderToc(pptx, slide, page, ctx) {
@@ -122,8 +144,8 @@ function renderSection(pptx, slide, page, ctx) {
   text(slide, page.no || '', { x: 0.78, y: 1.62, w: 2.0, h: 1.35, fontSize: 80, bold: true, color: t.sky, valign: 'middle' })
   box(pptx, slide, 2.78, 1.78, 0.03, 1.05, t.sky)
   text(slide, page.title, { x: 3.08, y: 1.66, w: 6.2, h: 0.72, fontSize: 30, bold: true, color: t.white, valign: 'middle', fit: 'shrink' })
-  if (page.subtitle) text(slide, page.subtitle, { x: 3.1, y: 2.44, w: 6.0, h: 0.56, fontSize: 12.5, color: 'A9C2D8', valign: 'top', fit: 'shrink' })
-  text(slide, page.pageNo || '', { x: 8.58, y: 5.27, w: 0.8, h: 0.22, fontSize: 8.5, color: '5E7A94', align: 'right', valign: 'middle' })
+  if (page.subtitle) text(slide, page.subtitle, { x: 3.1, y: 2.44, w: 6.0, h: 0.56, fontSize: 12.5, color: t.onDarkSub || 'A9C2D8', valign: 'top', fit: 'shrink' })
+  text(slide, page.pageNo || '', { x: 8.58, y: 5.27, w: 0.8, h: 0.22, fontSize: 8.5, color: t.onDarkDim || '5E7A94', align: 'right', valign: 'middle' })
 }
 
 function renderBullets(pptx, slide, page, ctx) {
@@ -199,7 +221,7 @@ function renderCompare(pptx, slide, page, ctx) {
   const pw = 4.12
   const panels = [
     { data: page.left || {}, x: MX, head: t.primary, bg: t.soft },
-    { data: page.right || {}, x: MX + CW - pw, head: '7C8DA3', bg: t.softAlt },
+    { data: page.right || {}, x: MX + CW - pw, head: t.compareRight || '7C8DA3', bg: t.softAlt },
   ]
   panels.forEach((p) => {
     box(pptx, slide, p.x, top, pw, h, p.bg, { round: true, radius: 0.07, lineColor: t.line })
@@ -272,7 +294,7 @@ function renderTable(pptx, slide, page, ctx) {
     colW,
     rowH: page.rowH || 0.36,
     fontSize: fs,
-    fontFace: FONT,
+    fontFace: t.font || FONT,
     color: t.ink,
     border: { type: 'solid', pt: 0.5, color: t.line },
     margin: 0.06,
@@ -448,13 +470,33 @@ function renderMap(pptx, slide, page, ctx) {
 
 function renderClosing(pptx, slide, page, ctx) {
   const t = ctx.theme
-  slide.background = { color: t.navy }
-  slide.addShape(pptx.ShapeType.ellipse, { x: 6.8, y: -1.9, w: 5.0, h: 5.0, fill: { color: t.sky, transparency: 86 }, line: { color: t.sky, transparency: 100 } })
-  slide.addShape(pptx.ShapeType.ellipse, { x: -1.5, y: 3.2, w: 3.6, h: 3.6, fill: { color: t.cyan, transparency: 90 }, line: { color: t.cyan, transparency: 100 } })
+  const bgColor = page.bgColor || t.navy
+  slide.background = { color: bgColor }
+  let hasBgImg = false
+  if (page.bgImage) {
+    try {
+      slide.addImage({ data: page.bgImage, x: 0, y: 0, w: W, h: H, sizing: { type: 'cover', w: W, h: H } })
+      slide.addShape(pptx.ShapeType.rect, {
+        x: 0,
+        y: 0,
+        w: W,
+        h: H,
+        fill: { color: bgColor, transparency: page.bgDim === undefined ? 52 : page.bgDim },
+        line: { color: bgColor, transparency: 100 },
+      })
+      hasBgImg = true
+    } catch {
+      hasBgImg = false
+    }
+  }
+  if (!hasBgImg) {
+    slide.addShape(pptx.ShapeType.ellipse, { x: 6.8, y: -1.9, w: 5.0, h: 5.0, fill: { color: t.sky, transparency: 86 }, line: { color: t.sky, transparency: 100 } })
+    slide.addShape(pptx.ShapeType.ellipse, { x: -1.5, y: 3.2, w: 3.6, h: 3.6, fill: { color: t.cyan, transparency: 90 }, line: { color: t.cyan, transparency: 100 } })
+  }
   text(slide, page.title || '感谢聆听', { x: 1.0, y: 1.85, w: 8.0, h: 0.9, fontSize: 40, bold: true, color: t.white, align: 'center', valign: 'middle', fit: 'shrink' })
   if (page.subtitle) text(slide, page.subtitle, { x: 1.0, y: 2.92, w: 8.0, h: 0.44, fontSize: 16, color: t.sky, align: 'center', valign: 'middle', fit: 'shrink' })
   box(pptx, slide, 4.4, 3.62, 1.2, 0.03, t.sky)
-  if (page.company) text(slide, page.company, { x: 1.0, y: 4.66, w: 8.0, h: 0.3, fontSize: 10.5, color: '8FA6BC', align: 'center', valign: 'middle', fit: 'shrink' })
+  if (page.company) text(slide, page.company, { x: 1.0, y: 4.66, w: 8.0, h: 0.3, fontSize: 10.5, color: t.onDarkMeta || '8FA6BC', align: 'center', valign: 'middle', fit: 'shrink' })
 }
 
 const RENDERERS = {
@@ -477,6 +519,7 @@ const RENDERERS = {
 
 export function renderSlide(pptx, slide, page, ctx) {
   const fn = RENDERERS[page.layout] || renderBullets
+  ACTIVE_FONT = ctx.theme?.font || FONT
   fn(pptx, slide, page, ctx)
 }
 
