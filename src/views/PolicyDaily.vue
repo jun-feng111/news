@@ -34,7 +34,13 @@
           @click="activeRegion = r"
         >{{ r }} <span class="opacity-70">{{ regionCount[r] || 0 }}</span></button>
       </div>
-      <input v-model.trim="keyword" class="search-input md:ml-auto" placeholder="搜索标题、来源、主题…" />
+      <button
+        v-if="macroCount > 0"
+        class="region-btn"
+        :class="{ active: showMacro }"
+        @click="showMacro = !showMacro"
+      >{{ showMacro ? '隐藏宏观政策' : `显示宏观政策 ${macroCount}` }}</button>
+      <input v-model.trim="keyword" class="search-input md:ml-auto" placeholder="搜索标题、来源、主题、关键词…" />
     </div>
 
     <!-- 领域统计 -->
@@ -72,7 +78,8 @@
         <a :href="item.url" target="_blank" rel="noreferrer" class="text-base font-semibold leading-snug block mb-2" style="color: var(--text-primary)">
           {{ item.title }} ↗
         </a>
-        <p class="text-xs leading-relaxed mb-3" style="color: var(--text-secondary)">{{ item.note }}</p>
+        <p class="text-xs leading-relaxed mb-2" style="color: var(--text-secondary)">{{ item.note }}</p>
+        <p v-if="item.summary" class="text-xs leading-relaxed mb-3" style="color: var(--text-muted)">摘要：{{ item.summary }}</p>
         <div v-if="item.topics?.length" class="flex flex-wrap gap-1.5 mb-3">
           <span v-for="tp in item.topics" :key="tp" class="topic-chip">命中：{{ tp }}</span>
         </div>
@@ -135,6 +142,7 @@ const loading = ref(true)
 const activeGroup = ref('全部')
 const activeRegion = ref('全部')
 const keyword = ref('')
+const showMacro = ref(false)
 
 const groupNames = ['医疗与医院', '机器人与人工智能', '环卫与低速无人车', '广东地方', '国家级']
 const regionOptions = ['全部', '国内', '国际']
@@ -186,13 +194,18 @@ const tagCount = computed(() => {
   return Object.fromEntries(groupNames.map((g) => [g, items.filter((i) => (i.tags || []).includes(g)).length]))
 })
 
+const macroCount = computed(() => baseItems.value.filter((i) => i.relevance === '宏观政策').length)
+
 const visibleItems = computed(() => {
   let items = baseItems.value
+  if (!showMacro.value) items = items.filter((i) => i.relevance !== '宏观政策')
   if (activeGroup.value !== '全部') items = items.filter((i) => (i.tags || []).includes(activeGroup.value))
   const kw = keyword.value.toLowerCase()
   if (kw) {
     items = items.filter((i) =>
-      `${i.title || ''} ${i.source || ''} ${(i.topics || []).join(' ')} ${(i.tags || []).join(' ')}`.toLowerCase().includes(kw),
+      `${i.title || ''} ${i.source || ''} ${(i.topics || []).join(' ')} ${(i.tags || []).join(' ')} ${(i.keywords || []).join(' ')} ${i.summary || ''}`
+        .toLowerCase()
+        .includes(kw),
     )
   }
   return items

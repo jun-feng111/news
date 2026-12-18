@@ -29,13 +29,8 @@ jobs:
       - name: Collect RSS
         run: node scripts/collect-rss.js
 
-      - name: Collect MOE Policy (HTML)
-        run: node scripts/collect-moe-policy.js
-
-      - name: Collect Employment Policy (Multi-source)
-        run: node scripts/collect-policy.js
-
-      # 求职/岗位相关采集已暂时下线；脚本保留在仓库中，需要恢复时重新加入步骤即可。
+      # 教育部政策、大学生就业创业政策、岗位/求职采集均已暂时下线；脚本保留在仓库中，需要恢复时重新加入步骤即可。
+      # 售前相关国家/行业/国际政策统一由 Daily Policy Brief（policy-daily.yml）采集。
 
       - name: Fetch Full Content
         run: node scripts/fetch-content.js

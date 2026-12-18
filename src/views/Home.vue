@@ -38,10 +38,26 @@
     <div v-if="loading" class="flex justify-center py-20">
       <el-icon class="is-loading" :size="40" style="color: var(--text-muted)"><Loading /></el-icon>
     </div>
-    <div v-else-if="topArticles.length === 0" class="text-center py-20" style="color: var(--text-muted)">
+    <div v-else-if="filteredTopArticles.length === 0 && focusArticles.length === 0 && policyHighlights.length === 0" class="text-center py-20" style="color: var(--text-muted)">
       {{ t('common.no_data') }}
     </div>
     <div v-else>
+      <!-- 今日重点政策（直接来自政策日报） -->
+      <div v-if="policyHighlights.length" class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+        <a
+          v-for="p in policyHighlights"
+          :key="p.id"
+          :href="p.url"
+          target="_blank"
+          rel="noreferrer"
+          class="card-base p-4 policy-highlight"
+        >
+          <div class="text-xs mb-2" style="color: var(--accent-orange)">重点政策 · {{ p.published || '日期未知' }}</div>
+          <div class="text-sm font-semibold leading-snug mb-2" style="color: var(--text-primary)">{{ p.title }}</div>
+          <div class="text-xs" style="color: var(--text-muted)">{{ p.source }} · {{ (p.tags || []).join(' / ') }}</div>
+        </a>
+      </div>
+
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-8">
         <div class="lg:col-span-2">
           <HeroCard v-if="heroArticle" :article="heroArticle" />
@@ -68,7 +84,7 @@
           </div>
         </div>
         <div>
-          <TopList :items="topArticles" />
+          <TopList :items="filteredTopArticles" />
           <router-link to="/policy-daily" class="card-base mt-4 p-4 flex items-center gap-3">
             <span class="text-2xl">📜</span>
             <div>
@@ -95,14 +111,20 @@ import { profile } from '../data/site-profile'
 const { t, locale } = useI18n()
 const { articles, topArticles, loading, loadData } = useArticles()
 const policyCount = ref(0)
+const policyHighlights = ref([])
+
+// 售前个人站只展示与行业/政策相关的资讯，过滤掉就业、社会、开发等无关板块
+const FOCUS_CATEGORIES = ['政策', 'AI', '科技', '财经']
+const focusArticles = computed(() => articles.value.filter(a => FOCUS_CATEGORIES.includes(a.category)))
+const filteredTopArticles = computed(() => topArticles.value.filter(a => FOCUS_CATEGORIES.includes(a.category)))
 
 const dateStr = computed(() => new Date().toLocaleDateString(locale.value === 'zh' ? 'zh-CN' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' }))
 
-const heroArticle = computed(() => topArticles.value[0] || null)
-const sideArticles = computed(() => topArticles.value.slice(1, 4))
+const heroArticle = computed(() => filteredTopArticles.value[0] || focusArticles.value[0] || null)
+const sideArticles = computed(() => filteredTopArticles.value.slice(1, 4))
 const latestArticles = computed(() => {
-  const topIds = new Set(topArticles.value.map(a => a.id))
-  return articles.value
+  const topIds = new Set(filteredTopArticles.value.map(a => a.id))
+  return focusArticles.value
     .filter(a => !topIds.has(a.id))
     .sort((a, b) => new Date(b.published || 0) - new Date(a.published || 0))
     .slice(0, 8)
@@ -110,10 +132,13 @@ const latestArticles = computed(() => {
 
 const loadPolicyCount = async () => {
   try {
-    const res = await fetch('./public/data/policy-daily.json')
+    const res = await fetch('./public/data/policy-daily.json', { cache: 'no-store' })
     if (!res.ok) return
     const data = await res.json()
     policyCount.value = (data.items || []).length
+    policyHighlights.value = (data.items || [])
+      .filter(i => i.relevance === '重点相关')
+      .slice(0, 3)
   } catch {
     policyCount.value = 0
   }
@@ -155,4 +180,6 @@ onMounted(() => {
 }
 .cta:hover { transform: translateY(-1px); }
 .quick-card { display: block; }
+.policy-highlight { display: block; transition: border-color 0.2s ease, transform 0.2s ease; }
+.policy-highlight:hover { border-color: var(--accent-blue); transform: translateY(-2px); }
 </style>
