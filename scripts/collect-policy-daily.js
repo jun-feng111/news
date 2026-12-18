@@ -1,48 +1,167 @@
 /**
- * 每日政策日报采集器
+ * 每日政策日报采集器（国内 + 国际）
  *
- * 输出：public/data/policy-daily.json
- * 数据源：
- *   1) 中国政府网「最新政策」JSON（官方、稳定，已验证可访问）
- *   2) 既有 AI 流程产出的 articles-lite.json 中的「政策」类文章（Bing/部委目录发现层）
+ * 输出：
+ *   public/data/policy-daily.json            当日快照（前端运行时读取）
+ *   public/data/policy-daily-history.json    最近 14 天历史快照（页面可切换日期）
  *
- * 说明：本脚本不改写主资讯流，只生成独立的政策日报数据。
+ * 国内源：
+ *   1) 中国政府网「最新政策」JSON
+ *   2) 中国政府网「政策解读」JSON
+ *   3) 广东省人民政府「省政府文件」页（HTML 解析）
+ *   4) 既有 AI 流程产出的 articles-lite.json 中的「政策」类文章
+ *
+ * 国际源：
+ *   1) 欧盟委员会 · 数字战略 RSS
+ *   2) 欧盟委员会 · 新闻发布 RSS
+ *   3) 英国政府 · 新闻公告 Atom（robotics / artificial intelligence 关键词）
+ *   4) 世界卫生组织 · 新闻 RSS
+ *   5) 美国 FDA · 新闻发布 RSS
+ *   6) 美国联邦公报 Federal Register API（robotics / AI / autonomous vehicles / medical devices）
+ *
+ * 字段说明：
+ *   region      国内 / 国际
+ *   area        全国 / 广东 / 欧盟 / 英国 / 美国 / 国际组织
+ *   tags        多标签：医疗与医院 / 机器人与人工智能 / 环卫与低速无人车 / 广东地方 / 国家级
+ *   relevance   重点相关（命中核心场景）/ 行业相关（命中领域但非核心场景）/ 宏观政策
+ *   topics      命中的售前主题（用于解释“为什么相关”）
+ *   keywords    命中的领域关键词
+ *   note        按命中主题动态生成的售前提示
  */
 import fs from 'node:fs'
 import path from 'node:path'
 
 const DATA_DIR = path.join(process.cwd(), 'public', 'data')
 const OUTPUT_PATH = path.join(DATA_DIR, 'policy-daily.json')
+const HISTORY_PATH = path.join(DATA_DIR, 'policy-daily-history.json')
 const LITE_PATH = path.join(DATA_DIR, 'articles-lite.json')
+
 const GOV_LATEST_JSON = 'https://www.gov.cn/zhengce/zuixin/ZUIXINZHENGCE.json'
 const GOV_INTERPRET_JSON = 'https://www.gov.cn/zhengce/jiedu/ZCJD_QZ.json'
+const GD_POLICY_PAGE = 'https://www.gd.gov.cn/zwgk/wjk/qbwj/index.html'
 
 const GROUPS = ['医疗与医院', '机器人与人工智能', '环卫与低速无人车', '广东地方', '国家级']
+const DOMAIN_TAGS = ['医疗与医院', '机器人与人工智能', '环卫与低速无人车']
 
-const GROUP_RULES = [
-  { name: '广东地方', re: /(广东|广州|深圳|粤港澳|珠三角|南沙|前海)/ },
-  { name: '医疗与医院', re: /(医疗|卫生|医院|药|疾控|护理|院感|健康|医保|医用)/ },
-  { name: '环卫与低速无人车', re: /(环卫|清扫|扫地|市容|低速|无人驾驶|自动驾驶|道路测试|车路云)/ },
-  { name: '机器人与人工智能', re: /(机器人|人工智能|智能装备|具身|算法|算力|大模型|数据要素|数字化)/ },
+// 领域标签：可多标签命中
+const TAG_RULES = [
+  {
+    name: '医疗与医院',
+    re: /(医疗|卫生|医院|药房|药品|医药|疾控|护理|院感|健康|医保|医用|器械|临床|诊所|health|hospital|medical|medic|clinic|pharma|patient|nurse|fda|who|disease|nhs|mhra)/i,
+  },
+  {
+    name: '机器人与人工智能',
+    re: /(机器人|人工智能|智能装备|具身|算法|算力|大模型|数字化|数智|数字广东|数字经济|数据要素|智能体|robot|robotic|artificial intelligence|\bai\b|automation|machine learning|autonomous|digital)/i,
+  },
+  {
+    name: '环卫与低速无人车',
+    re: /(环卫|清扫|扫地|市容|城管|垃圾|低速|无人驾驶|自动驾驶|道路测试|车路云|智能网联|sanitation|street clean|street sweep|cleaning|waste|self-driving|driverless|autonomous vehicle|autonomous driving|low-speed|municipal|drone)/i,
+  },
+  {
+    name: '广东地方',
+    re: /(广东|广州|深圳|粤港澳|珠三角|南沙|前海|横琴)/,
+  },
 ]
 
-const GROUP_NOTE = {
-  '医疗与医院': '关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。',
-  '环卫与低速无人车': '关注道路测试、场景开放、城市智能设施与环卫作业要求，可用于环卫线选型与合规说明。',
-  '机器人与人工智能': '关注应用场景清单、标准体系、安全治理与产业支持，适合放进客户高层汇报的趋势页。',
-  '广东地方': '关注属地补贴、试点示范、场景开放与采购导向，适合区域售前跟进。',
-  '国家级': '关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。',
-}
+// 售前主题：用于相关性分级与动态提示
+const TOPIC_RULES = [
+  {
+    label: '院内物流/配送',
+    core: true,
+    re: /(院内物流|医院物流|物流配送|药品配送|输液配送|标本|静配|耗材配送|物资流转|hospital logistics|medical logistics)/i,
+    note: '对应院内物资 / 药品 / 标本配送场景，可用于医疗线方案引用。',
+  },
+  {
+    label: '院感/消杀',
+    core: true,
+    re: /(院感|消杀|消毒|感染控制|感染防控|洁净|disinfect|steriliz)/i,
+    note: '涉及院感与消杀要求，适合回应消毒效果与交叉感染问题。',
+  },
+  {
+    label: '智慧医院/药房/手术室',
+    core: true,
+    re: /(智慧医院|智慧医疗|智慧服务|药房|手术室|静配中心|医院管理|smart hospital)/i,
+    note: '涉及医院智慧化 / 药房 / 手术室管理，直接对应智赛拉场景。',
+  },
+  {
+    label: '智能医疗装备/器械',
+    core: true,
+    re: /(医疗装备|医疗设备|医疗器械|首台.?套|创新医疗|medical device|medical equipment|medtech)/i,
+    note: '涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。',
+  },
+  {
+    label: '道路测试/自动驾驶',
+    core: true,
+    re: /(道路测试|自动驾驶|无人驾驶|智能网联|车路云|低速无人|无人车|autonomous vehicle|self-driving|road test|driverless)/i,
+    note: '涉及自动驾驶 / 道路测试与智能网联，适合环卫线合规与牌照说明。',
+  },
+  {
+    label: '环卫/城市管理',
+    core: true,
+    re: /(环卫|清扫|扫地|市容|城管|垃圾分类|城市管理|sanitation|street clean|waste management)/i,
+    note: '涉及环卫作业与城市管理，对应智赛洁清扫场景。',
+  },
+  {
+    label: '机器人产业',
+    core: true,
+    re: /(机器人|具身智能|人形机器人|robot|robotic)/i,
+    note: '机器人产业政策，可作为行业趋势与公司定位背书。',
+  },
+  {
+    label: '人工智能+',
+    core: false,
+    re: /(人工智能|大模型|生成式|\bai\b|artificial intelligence|machine learning)/i,
+    note: '人工智能应用政策，用于高层汇报的趋势页与技术路线说明。',
+  },
+  {
+    label: '数据安全/伦理合规',
+    core: false,
+    re: /(数据安全|个人信息|伦理|网络安全|算法备案|数据要素|隐私|privacy|data protection|data act|ethics|cybersecurity)/i,
+    note: '数据安全与伦理合规要求，技术交流中主动准备合规与责任边界说明。',
+  },
+  {
+    label: '标准/认证/法规',
+    core: false,
+    re: /(标准|认证|规范|iso|iec|standard|certification|regulation|directive|act\b)/i,
+    note: '标准 / 法规进展，可用于标书资质与合规材料引用。',
+  },
+  {
+    label: '政府采购/示范/补贴',
+    core: false,
+    re: /(政府采购|示范应用|试点|补贴|专项债|设备更新|首台套|以旧换新|procurement|subsid)/i,
+    note: '涉及采购 / 试点 / 补贴导向，适合区域售前跟进与商机判断。',
+  },
+  {
+    label: '数字健康/信息化',
+    core: false,
+    re: /(数字健康|健康信息化|医疗信息化|互联网医院|电子病历|digital health|ehealth|health data|health technology)/i,
+    note: '数字健康与医院信息化方向，关注接口集成与数据安全要求。',
+  },
+]
 
-function classify(text) {
-  for (const rule of GROUP_RULES) {
-    if (rule.re.test(text)) return rule.name
-  }
-  return '国家级'
-}
+// 国际条目必须先命中这些行业词，避免外交/人事/经济类噪声
+const INTL_RELEVANT_RE =
+  /(robot|robotic|artificial intelligence|\bai\b|autonomous|self-driving|driverless|medical device|digital health|health data|medtech|health technology|machine learning|assistive|smart hospital|automation|drone)/i
+
+const INTL_FEEDS = [
+  { name: '欧盟委员会 · 数字战略', area: '欧盟', url: 'https://digital-strategy.ec.europa.eu/en/rss.xml' },
+  { name: '欧盟委员会 · 新闻发布', area: '欧盟', url: 'https://ec.europa.eu/commission/presscorner/api/rss?language=en' },
+  { name: '英国政府 · 机器人/AI 公告', area: '英国', url: 'https://www.gov.uk/search/news-and-communications.atom?keywords=robotics' },
+  { name: '英国政府 · 人工智能公告', area: '英国', url: 'https://www.gov.uk/search/news-and-communications.atom?keywords=artificial+intelligence' },
+  { name: '世界卫生组织 · 新闻', area: '国际组织', url: 'https://www.who.int/rss-feeds/news-english.xml' },
+  { name: '美国 FDA · 新闻发布', area: '美国', url: 'https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml' },
+]
+
+const RELEVANCE_RANK = { 重点相关: 0, 行业相关: 1, 宏观政策: 2 }
+
+// ---------- 基础工具 ----------
 
 function cleanTitle(s = '') {
   return String(s).replace(/\s+/g, ' ').trim()
+}
+
+function cleanSummary(s = '') {
+  return String(s).replace(/\s+/g, ' ').trim().slice(0, 220)
 }
 
 function hashId(str) {
@@ -53,19 +172,26 @@ function hashId(str) {
   return `policy-${Math.abs(h).toString(36)}`
 }
 
-async function fetchJson(url, timeoutMs = 20000) {
-  const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), timeoutMs)
-  try {
-    const res = await fetch(url, {
-      signal: controller.signal,
-      headers: { 'User-Agent': 'Mozilla/5.0 NewsHub/1.0 (policy-daily)', Accept: 'application/json' },
-    })
-    if (!res.ok) throw new Error(`HTTP ${res.status}`)
-    return await res.json()
-  } finally {
-    clearTimeout(timer)
-  }
+function decodeXml(input = '') {
+  let s = String(input).replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+  s = s.replace(/<[^>]+>/g, ' ')
+  s = s
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&amp;/g, '&')
+  return s.replace(/\s+/g, ' ').trim()
+}
+
+function normalizeDate(str) {
+  if (!str) return ''
+  const s = String(str).trim()
+  const t = Date.parse(s)
+  if (!Number.isNaN(t)) return new Date(t).toISOString().slice(0, 10)
+  const m = s.match(/(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})/)
+  return m ? `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}` : ''
 }
 
 function beijingDate(d = new Date()) {
@@ -74,7 +200,9 @@ function beijingDate(d = new Date()) {
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
-  }).format(d).replaceAll('/', '-')
+  })
+    .format(d)
+    .replaceAll('/', '-')
 }
 
 function withinDays(dateStr, days) {
@@ -84,33 +212,176 @@ function withinDays(dateStr, days) {
   return Date.now() - t <= days * 86400000 && t <= Date.now() + 86400000
 }
 
-function parseGovJson(raw, sourceName) {
-  if (!Array.isArray(raw)) return []
-  return raw.map((item) => {
-    const title = cleanTitle(item.TITLE || item.title)
-    const url = item.URL || item.url
-    const published = item.DOCRELPUBTIME || item.published || ''
-    if (!title || !url) return null
-    const text = `${title} ${item.SUB_TITLE || ''}`
-    const group = classify(text)
-    return {
-      id: hashId(url),
-      title,
-      url,
-      source: sourceName,
-      published,
-      group,
-      note: GROUP_NOTE[group],
-      relevance: group === '国家级' ? '宏观政策' : '行业相关',
-    }
-  }).filter(Boolean)
+async function fetchWithTimeout(url, { timeoutMs = 20000, accept = '*/*' } = {}) {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  try {
+    const res = await fetch(url, {
+      signal: controller.signal,
+      redirect: 'follow',
+      headers: {
+        'User-Agent': 'Mozilla/5.0 NewsHub/1.0 (policy-daily)',
+        Accept: accept,
+      },
+    })
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    return await res.text()
+  } finally {
+    clearTimeout(timer)
+  }
 }
 
-// 解读文章数量大，只保留与行业/智能装备相关的政策解读，过滤纯经济、外交、人事类评论
+async function fetchJson(url, timeoutMs = 20000) {
+  const text = await fetchWithTimeout(url, { timeoutMs, accept: 'application/json' })
+  return JSON.parse(text)
+}
+
+// ---------- 分类 / 评分 ----------
+
+function matchTags(text, { guangdong = false } = {}) {
+  const tags = []
+  const keywords = []
+  for (const rule of TAG_RULES) {
+    const m = text.match(rule.re)
+    if (m) {
+      tags.push(rule.name)
+      const all = text.match(new RegExp(rule.re.source, `${rule.re.flags}g`)) || []
+      all.slice(0, 2).forEach((w) => keywords.push(w.trim()))
+    }
+  }
+  if (guangdong && !tags.includes('广东地方')) tags.push('广东地方')
+  if (tags.length === 0) tags.push('国家级')
+  return { tags: [...new Set(tags)], keywords: [...new Set(keywords)].filter(Boolean).slice(0, 6) }
+}
+
+function matchTopics(text) {
+  return TOPIC_RULES.filter((t) => t.re.test(text))
+}
+
+function fallbackNote(tags) {
+  const parts = []
+  if (tags.includes('医疗与医院')) parts.push('卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。')
+  if (tags.includes('环卫与低速无人车')) parts.push('城市管理与环卫相关，关注作业标准、场景开放与采购安排。')
+  if (tags.includes('机器人与人工智能')) parts.push('数字 / 智能技术政策，关注与机器人、AI 应用落地相关的条款。')
+  if (tags.includes('广东地方')) parts.push('属地政策，适合广东区域售前跟进与商机判断。')
+  return parts.length ? parts.join(' ') : '宏观政策，可作为方案政策背景储备。'
+}
+
+function makeItem({
+  title,
+  url,
+  source,
+  region,
+  area,
+  sourceType,
+  published,
+  summary = '',
+  guangdong = false,
+}) {
+  const clean = cleanTitle(title)
+  const text = `${clean} ${summary}`
+  const { tags, keywords } = matchTags(text, { guangdong })
+  const topics = matchTopics(text)
+  const coreHits = topics.filter((t) => t.core).length
+  const otherHits = topics.length - coreHits
+
+  let relevance = '宏观政策'
+  const hasDomainTag = tags.some((t) => DOMAIN_TAGS.includes(t))
+  if (coreHits > 0) relevance = '重点相关'
+  else if (hasDomainTag) relevance = '行业相关'
+
+  const notes = topics.slice(0, 2).map((t) => t.note)
+  const note = relevance === '宏观政策' ? '宏观政策，可作为方案政策背景储备。' : notes.length ? notes.join(' ') : fallbackNote(tags)
+
+  return {
+    id: hashId(url || clean),
+    title: clean,
+    url,
+    source,
+    region,
+    area,
+    sourceType,
+    published: normalizeDate(published),
+    tags,
+    relevance,
+    topics: topics.map((t) => t.label),
+    keywords,
+    note,
+    summary: cleanSummary(summary),
+  }
+}
+
+function dedupe(items) {
+  const seenUrl = new Map()
+  const seenTitle = new Map()
+  const out = []
+  for (const item of items) {
+    const urlKey = (item.url || '').split('?')[0].replace(/\/+$/, '').toLowerCase()
+    const titleKey = cleanTitle(item.title)
+      .toLowerCase()
+      .replace(/[\s，。、“”"'《》〈〉()（）:：\-—]/g, '')
+    if (!urlKey && !titleKey) continue
+    if (seenUrl.has(urlKey) || seenTitle.has(titleKey)) continue
+    seenUrl.set(urlKey, true)
+    seenTitle.set(titleKey, true)
+    out.push(item)
+  }
+  return out
+}
+
+function sortItems(a, b) {
+  const rankA = RELEVANCE_RANK[a.relevance] ?? 3
+  const rankB = RELEVANCE_RANK[b.relevance] ?? 3
+  if (rankA !== rankB) return rankA - rankB
+  return String(b.published || '').localeCompare(String(a.published || ''))
+}
+
+// ---------- 国内源 ----------
+
+function parseGovJson(raw, { source, sourceType }) {
+  if (!Array.isArray(raw)) return []
+  return raw
+    .map((item) => {
+      const title = cleanTitle(item.TITLE || item.title)
+      const url = item.URL || item.url
+      const published = item.DOCRELPUBTIME || item.published || ''
+      if (!title || !url) return null
+      return makeItem({
+        title,
+        url,
+        source,
+        region: '国内',
+        area: '全国',
+        sourceType,
+        published,
+        summary: ` ${item.SUB_TITLE || ''}`,
+      })
+    })
+    .filter(Boolean)
+}
+
 function isRelevantInterpretation(item) {
-  if (!(/(解读|规划|意见|方案|办法|条例|通知|政策|行动)/.test(item.title))) return false
+  if (!/(解读|规划|意见|方案|办法|条例|通知|政策|行动)/.test(item.title)) return false
   if (/(公安|检察|法院|外交|军事|信访|反腐|经济数据|国民经济|就业创业)/.test(item.title)) return false
-  return item.group !== '国家级'
+  return item.tags.some((t) => DOMAIN_TAGS.includes(t)) || item.topics.length > 0
+}
+
+function parseGuangdongPage(html) {
+  const blocks = html.match(/<li[\s>][\s\S]*?<\/li>/g) || []
+  const rows = []
+  for (const block of blocks) {
+    const href = (block.match(/href="(https?:\/\/[^"]*gd\.gov\.cn[^"]*\/post_\d+\.html)"/) ||
+      block.match(/href="(\/zwgk\/[^"]*\/post_\d+\.html)"/) || [])[1]
+    const title = decodeXml((block.match(/<a[^>]*>([\s\S]*?)<\/a>/) || [])[1] || '')
+    const date = (block.match(/class="date">\s*([\d-]+)/) || [])[1] || ''
+    if (!href || !title || !date) continue
+    rows.push({
+      url: href.startsWith('http') ? href : `https://www.gd.gov.cn${href}`,
+      title,
+      published: date,
+    })
+  }
+  return rows
 }
 
 function parseLiteArticles() {
@@ -121,100 +392,286 @@ function parseLiteArticles() {
     return list
       .filter((a) => a.category === '政策' && withinDays(a.published, 10))
       .map((a) => {
-        const title = cleanTitle(a.title)
-        const group = classify(`${title} ${a.summary || ''} ${(a.tags || []).join(' ')}`)
-        return {
-          id: a.id || hashId(a.url || title),
-          title,
+        if (!a.url) return null
+        return makeItem({
+          title: a.title,
           url: a.url,
           source: a.source || '政策资讯',
-          published: a.published || '',
-          group,
-          note: GROUP_NOTE[group],
-          relevance: '媒体/部委动态',
-        }
+          region: '国内',
+          area: '全国',
+          sourceType: '媒体/聚合',
+          published: a.published,
+          summary: `${a.summary || ''} ${(a.tags || []).join(' ')}`,
+        })
       })
-      .filter((a) => a.url)
+      .filter((a) => a && a.relevance !== '宏观政策')
   } catch (e) {
-    console.warn(`读取 articles-lite.json 失败，跳过：${e.message}`)
+    console.warn(`  读取 articles-lite.json 失败，跳过：${e.message}`)
     return []
   }
 }
 
-function dedupe(items) {
-  const seenUrl = new Map()
-  const seenTitle = new Map()
-  const out = []
-  for (const item of items) {
-    const urlKey = (item.url || '').split('?')[0].replace(/\/$/, '')
-    const titleKey = cleanTitle(item.title).replace(/[\s，。、“”《》]/g, '')
-    if (seenUrl.has(urlKey) || seenTitle.has(titleKey)) continue
-    seenUrl.set(urlKey, true)
-    seenTitle.set(titleKey, true)
-    out.push(item)
-  }
-  return out
+// ---------- 国际源 ----------
+
+function parseFeedItems(xml) {
+  const blocks = xml.match(/<item[\s>][\s\S]*?<\/item>/g) || xml.match(/<entry[\s>][\s\S]*?<\/entry>/g) || []
+  return blocks
+    .map((block) => {
+      const title = decodeXml((block.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1] || '')
+      let link = ''
+      const linkTag = block.match(/<link[^>]*>([\s\S]*?)<\/link>/)
+      if (linkTag) {
+        const candidate = decodeXml(linkTag[1])
+        if (/^https?:\/\//i.test(candidate)) link = candidate
+      }
+      if (!link) {
+        const attr = block.match(/<link[^>]*href=["']([^"']+)["'][^>]*\/?>/)
+        if (attr) link = decodeXml(attr[1])
+      }
+      const dateRaw =
+        (block.match(/<pubDate>([\s\S]*?)<\/pubDate>/) ||
+          block.match(/<(?:published|updated|dc:date)[^>]*>([\s\S]*?)<\/(?:published|updated|dc:date)>/) ||
+          [])[1] || ''
+      const descRaw =
+        (block.match(/<description>([\s\S]*?)<\/description>/) ||
+          block.match(/<(?:summary|content)[^>]*>([\s\S]*?)<\/(?:summary|content)>/) ||
+          [])[1] || ''
+      return {
+        title,
+        link,
+        dateRaw: String(dateRaw).trim(),
+        summary: decodeXml(descRaw).slice(0, 400),
+      }
+    })
+    .filter((x) => x.title && x.link)
 }
 
-function sortItems(a, b) {
-  const rank = (x) => (x.relevance === '行业相关' ? 0 : x.group === '广东地方' ? 1 : 2)
-  if (rank(a) !== rank(b)) return rank(a) - rank(b)
-  return String(b.published || '').localeCompare(String(a.published || ''))
+async function collectIntlFeeds() {
+  const results = await Promise.allSettled(
+    INTL_FEEDS.map(async (feed) => {
+      const xml = await fetchWithTimeout(feed.url, {
+        timeoutMs: 15000,
+        accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*',
+      })
+      const rows = parseFeedItems(xml)
+      const items = []
+      for (const row of rows) {
+        const published = normalizeDate(row.dateRaw)
+        if (!published || !withinDays(published, 90)) continue
+        const text = `${row.title} ${row.summary}`
+        if (!INTL_RELEVANT_RE.test(text)) continue
+        const item = makeItem({
+          title: row.title,
+          url: row.link,
+          source: feed.name,
+          region: '国际',
+          area: feed.area,
+          sourceType: '国际官方',
+          published,
+          summary: row.summary,
+        })
+        if (!item.tags.some((t) => DOMAIN_TAGS.includes(t)) && item.topics.length === 0) continue
+        items.push(item)
+      }
+      return { feed, rows: rows.length, items }
+    }),
+  )
+
+  const items = []
+  const stats = []
+  for (const r of results) {
+    if (r.status === 'fulfilled') {
+      items.push(...r.value.items)
+      stats.push({ source: r.value.feed.name, area: r.value.feed.area, feedCount: r.value.rows, kept: r.value.items.length })
+    } else {
+      console.warn(`  国际源抓取失败，跳过：${r.reason?.message || r.reason}`)
+    }
+  }
+  return { items, stats }
 }
+
+async function collectFederalRegister() {
+  const gte = beijingDate(new Date(Date.now() - 90 * 86400000))
+  const terms = ['robotics', 'artificial intelligence', 'autonomous vehicles', 'medical devices']
+  const out = []
+  for (const term of terms) {
+    try {
+      const url =
+        `https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=${encodeURIComponent(term)}` +
+        `&conditions%5Bpublication_date%5D%5Bgte%5D=${gte}&per_page=10&order=newest` +
+        `&fields%5B%5D=title&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=abstract`
+      const data = await fetchJson(url, 20000)
+      for (const doc of data.results || []) {
+        const summary = decodeXml(doc.abstract || '').slice(0, 400)
+        // 标题必须直接命中行业词，过滤联邦公报里松散的语义匹配噪声
+        if (!INTL_RELEVANT_RE.test(doc.title || '')) continue
+        const item = makeItem({
+          title: doc.title || '',
+          url: doc.html_url,
+          source: '美国联邦公报 · Federal Register',
+          region: '国际',
+          area: '美国',
+          sourceType: '官方文件',
+          published: doc.publication_date,
+          summary,
+        })
+        if (!item.tags.some((t) => DOMAIN_TAGS.includes(t)) && item.topics.length === 0) continue
+        out.push(item)
+      }
+    } catch (e) {
+      console.warn(`  美国联邦公报（${term}）抓取失败，跳过：${e.message}`)
+    }
+  }
+  return dedupe(out)
+}
+
+// ---------- 历史快照 ----------
+
+function loadHistory() {
+  try {
+    if (!fs.existsSync(HISTORY_PATH)) return []
+    const raw = JSON.parse(fs.readFileSync(HISTORY_PATH, 'utf8'))
+    const list = Array.isArray(raw) ? raw : raw.days || []
+    return list.filter((d) => d && d.date && Array.isArray(d.items))
+  } catch {
+    return []
+  }
+}
+
+// ---------- 主流程 ----------
 
 async function main() {
-  console.log('开始生成每日政策日报 ...')
+  console.log('开始生成每日政策日报（国内 + 国际）...')
 
-  let govItems = []
+  const domestic = []
+  const activeSources = []
+
+  // 1. 中国政府网 · 最新政策
   try {
     const raw = await fetchJson(GOV_LATEST_JSON)
-    govItems = parseGovJson(raw, '中国政府网·最新政策')
+    const items = parseGovJson(raw, { source: '中国政府网 · 最新政策', sourceType: '官方文件' })
       .filter((a) => withinDays(a.published, 30))
-      // 国家政策全部保留；行业相关的优先展示，宏观政策作为兜底
-      .filter((a) => a.group === '国家级' || GROUP_RULES.some((r) => r.re.test(a.title)))
-    console.log(`  中国政府网·最新政策：${govItems.length} 条（近 30 天）`)
+      .filter((a) => {
+        if (a.relevance !== '宏观政策') return true
+        if (!withinDays(a.published, 10)) return false
+        if (/(表彰|任免|人事|创业|防洪|安全生产|事故|退役|文旅|农业|农村|体育|生态|自然保护)/.test(a.title)) return false
+        return /(国务院|规划|条例|意见|方案|办法|通知|决定|部署|政策)/.test(a.title)
+      })
+    domestic.push(...items)
+    activeSources.push({ name: '中国政府网 · 最新政策', url: GOV_LATEST_JSON, region: '国内' })
+    console.log(`  中国政府网 · 最新政策：${items.length} 条（近 30 天）`)
   } catch (e) {
     console.warn(`  中国政府网最新政策抓取失败，跳过：${e.message}`)
   }
 
+  // 2. 中国政府网 · 政策解读
   try {
     const raw = await fetchJson(GOV_INTERPRET_JSON, 30000)
-    const interpretations = parseGovJson(raw, '中国政府网·政策解读')
+    const items = parseGovJson(raw, { source: '中国政府网 · 政策解读', sourceType: '官方解读' })
       .filter((a) => withinDays(a.published, 30))
       .filter(isRelevantInterpretation)
-    govItems.push(...interpretations)
-    console.log(`  中国政府网·政策解读：${interpretations.length} 条（近 30 天，行业相关）`)
+    domestic.push(...items)
+    activeSources.push({ name: '中国政府网 · 政策解读', url: GOV_INTERPRET_JSON, region: '国内' })
+    console.log(`  中国政府网 · 政策解读：${items.length} 条（近 30 天，行业相关）`)
   } catch (e) {
     console.warn(`  中国政府网政策解读抓取失败，跳过：${e.message}`)
   }
 
+  // 3. 广东省人民政府 · 省政府文件
+  try {
+    const html = await fetchWithTimeout(GD_POLICY_PAGE, { timeoutMs: 20000, accept: 'text/html' })
+    const rows = parseGuangdongPage(html)
+    const items = rows
+      .filter((r) => withinDays(r.published, 30))
+      .map((r) =>
+        makeItem({
+          title: r.title,
+          url: r.url,
+          source: '广东省人民政府 · 省政府文件',
+          region: '国内',
+          area: '广东',
+          sourceType: '地方政府',
+          published: r.published,
+          guangdong: true,
+        }),
+      )
+      .filter((a) => a.tags.some((t) => DOMAIN_TAGS.includes(t)) || a.topics.length > 0)
+    domestic.push(...items)
+    activeSources.push({ name: '广东省人民政府 · 省政府文件', url: GD_POLICY_PAGE, region: '国内' })
+    console.log(`  广东省政府文件：${items.length} 条（近 30 天，行业相关）`)
+  } catch (e) {
+    console.warn(`  广东省政府文件抓取失败，跳过：${e.message}`)
+  }
+
+  // 4. 既有政策资讯（AI 流程）
   const liteItems = parseLiteArticles()
+  domestic.push(...liteItems)
   console.log(`  既有政策资讯：${liteItems.length} 条（近 10 天）`)
 
-  let items = dedupe([...govItems, ...liteItems])
-  // 优先近 10 天；若不足 6 条则放宽到近 30 天
-  const recent = items.filter((a) => withinDays(a.published, 10))
-  if (recent.length >= 6) items = recent
-  items = items.sort(sortItems).slice(0, 40)
+  // 5. 国际源
+  const { items: feedItems, stats: feedStats } = await collectIntlFeeds()
+  const fedItems = await collectFederalRegister()
+  const international = dedupe([...feedItems, ...fedItems])
+  console.log(`  国际 RSS/Atom 源：${feedItems.length} 条；美国联邦公报：${fedItems.length} 条`)
+  feedStats.forEach((s) => console.log(`    - ${s.source}：抓取 ${s.feedCount} 条，保留 ${s.kept} 条`))
+  INTL_FEEDS.forEach((f) => {
+    activeSources.push({ name: f.name, url: f.url, region: '国际' })
+  })
+  activeSources.push({
+    name: '美国联邦公报 · Federal Register',
+    url: 'https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=robotics',
+    region: '国际',
+  })
 
-  const groups = Object.fromEntries(GROUPS.map((g) => [g, items.filter((a) => a.group === g)]))
+  // 6. 合并、去重、截断
+  const domesticItems = dedupe(domestic).sort(sortItems).slice(0, 45)
+  const internationalItems = dedupe(international).sort(sortItems).slice(0, 25)
+  const items = [...domesticItems, ...internationalItems]
+
   const now = new Date()
+  const date = beijingDate(now)
+  const regionCounts = {
+    国内: items.filter((i) => i.region === '国内').length,
+    国际: items.filter((i) => i.region === '国际').length,
+  }
+  const tagCounts = Object.fromEntries(GROUPS.map((g) => [g, items.filter((i) => i.tags.includes(g)).length]))
+
   const payload = {
-    date: beijingDate(now),
+    date,
     generatedAt: now.toISOString(),
     total: items.length,
-    sources: [
-      { name: '中国政府网·最新政策', url: GOV_LATEST_JSON },
-      { name: '中国政府网·政策解读', url: GOV_INTERPRET_JSON },
-      { name: '既有政策资讯（AI 流程）', url: './public/data/articles-lite.json' },
-    ],
-    groups,
+    regionCounts,
+    groups: tagCounts,
+    tagCounts,
+    sources: activeSources,
     items,
   }
 
   fs.mkdirSync(DATA_DIR, { recursive: true })
   fs.writeFileSync(OUTPUT_PATH, JSON.stringify(payload, null, 2))
-  console.log(`✓ 已写入 ${OUTPUT_PATH}：${items.length} 条政策（${payload.date}）`)
+
+  // 7. 历史快照（保留最近 14 天）
+  const snapshot = {
+    date,
+    generatedAt: payload.generatedAt,
+    total: items.length,
+    regionCounts,
+    tagCounts,
+    items,
+  }
+  const history = loadHistory()
+    .filter((d) => d.date !== date)
+    .concat(snapshot)
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)))
+    .slice(0, 14)
+  fs.writeFileSync(HISTORY_PATH, JSON.stringify(history, null, 2))
+
+  const gdCount = items.filter((i) => i.tags.includes('广东地方')).length
+  console.log(
+    `✓ 已写入：${items.length} 条（国内 ${regionCounts.国内} / 国际 ${regionCounts.国际}；广东 ${gdCount}；重点 ${items.filter((i) => i.relevance === '重点相关').length}）`,
+  )
+  console.log(`  标签计数：${GROUPS.map((g) => `${g}=${tagCounts[g]}`).join(' / ')}`)
+  console.log(`✓ 历史快照：${history.length} 天 → ${HISTORY_PATH}`)
 }
 
 main().catch((e) => {

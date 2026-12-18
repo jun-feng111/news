@@ -67,7 +67,7 @@
             target="_blank"
             rel="noreferrer"
             class="policy-chip"
-          >{{ p.date }} · {{ p.org }}</a>
+          >{{ p.scope || '国内' }} · {{ p.date }} · {{ p.org }}</a>
         </div>
         <div class="mt-5 text-xs leading-relaxed" style="color: var(--text-muted)">
           国家卫健委官网链接在部分网络环境可能触发访问验证，可在浏览器中直接打开；政策原文以发布机构网站为准。
@@ -82,7 +82,7 @@
           <div class="timeline-date">{{ p.date }}</div>
           <div class="timeline-body">
             <a :href="p.url" target="_blank" rel="noreferrer" class="timeline-title">{{ p.title }} ↗</a>
-            <div class="text-xs mb-2" style="color: var(--text-muted)">{{ p.org }}</div>
+            <div class="text-xs mb-2" style="color: var(--text-muted)">{{ p.scope || '国内' }} · {{ p.org }}</div>
             <div class="text-sm mb-1" style="color: var(--text-secondary)">{{ p.impact }}</div>
             <div class="text-xs" style="color: var(--accent-blue)">售前动作：{{ p.action }}</div>
           </div>

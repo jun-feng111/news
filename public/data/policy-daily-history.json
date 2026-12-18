@@ -1,0 +1,626 @@
+[
+  {
+    "date": "2026-12-18",
+    "generatedAt": "2026-12-18T03:30:09.862Z",
+    "total": 27,
+    "regionCounts": {
+      "国内": 8,
+      "国际": 19
+    },
+    "tagCounts": {
+      "医疗与医院": 14,
+      "机器人与人工智能": 14,
+      "环卫与低速无人车": 0,
+      "广东地方": 1,
+      "国家级": 3
+    },
+    "items": [
+      {
+        "id": "policy-jj8ap9",
+        "title": "《基层卫生健康发展“十五五”规划》解读",
+        "url": "https://www.gov.cn/zhengce/202612/content_7089177.htm",
+        "source": "中国政府网 · 政策解读",
+        "region": "国内",
+        "area": "全国",
+        "sourceType": "官方解读",
+        "published": "2026-12-16",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "行业相关",
+        "topics": [],
+        "keywords": [
+          "卫生",
+          "健康"
+        ],
+        "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。",
+        "summary": ""
+      },
+      {
+        "id": "policy-nh2ob3",
+        "title": "广东省人民政府关于印发《广东省卫生健康事业发展“十五五”规划》的通知",
+        "url": "https://www.gd.gov.cn/zwgk/wjk/qbwj/yf/content/post_4988300.html",
+        "source": "广东省人民政府 · 省政府文件",
+        "region": "国内",
+        "area": "广东",
+        "sourceType": "地方政府",
+        "published": "2026-12-02",
+        "tags": [
+          "医疗与医院",
+          "广东地方"
+        ],
+        "relevance": "行业相关",
+        "topics": [],
+        "keywords": [
+          "卫生",
+          "健康",
+          "广东"
+        ],
+        "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。 属地政策，适合广东区域售前跟进与商机判断。",
+        "summary": ""
+      },
+      {
+        "id": "policy-k76t6e",
+        "title": "《全国心理健康和精神卫生“十五五”规划》解读",
+        "url": "https://www.gov.cn/zhengce/202611/content_7087388.htm",
+        "source": "中国政府网 · 政策解读",
+        "region": "国内",
+        "area": "全国",
+        "sourceType": "官方解读",
+        "published": "2026-11-26",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "行业相关",
+        "topics": [],
+        "keywords": [
+          "健康",
+          "卫生"
+        ],
+        "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。",
+        "summary": ""
+      },
+      {
+        "id": "policy-3lig6v",
+        "title": "疾控“十五五”规划这样共绘健康蓝图",
+        "url": "https://www.gov.cn/zhengce/202611/content_7087246.htm",
+        "source": "中国政府网 · 政策解读",
+        "region": "国内",
+        "area": "全国",
+        "sourceType": "官方解读",
+        "published": "2026-11-24",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "行业相关",
+        "topics": [],
+        "keywords": [
+          "疾控",
+          "健康"
+        ],
+        "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。",
+        "summary": ""
+      },
+      {
+        "id": "policy-ouagnj",
+        "title": "《关于印发第六批鼓励研发申报儿童药品清单的通知》政策解读",
+        "url": "https://www.gov.cn/zhengce/202611/content_7087064.htm",
+        "source": "中国政府网 · 政策解读",
+        "region": "国内",
+        "area": "全国",
+        "sourceType": "官方解读",
+        "published": "2026-11-23",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "行业相关",
+        "topics": [],
+        "keywords": [
+          "药品"
+        ],
+        "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。",
+        "summary": ""
+      },
+      {
+        "id": "policy-3xd9nz",
+        "title": "国务院常务会议解读 | 国务院常务会议部署要素市场化配置综合改革试点工作",
+        "url": "https://www.gov.cn/zhengce/202612/content_7088482.htm",
+        "source": "中国政府网 · 政策解读",
+        "region": "国内",
+        "area": "全国",
+        "sourceType": "官方解读",
+        "published": "2026-12-11",
+        "tags": [
+          "国家级"
+        ],
+        "relevance": "宏观政策",
+        "topics": [
+          "政府采购/示范/补贴"
+        ],
+        "keywords": [],
+        "note": "宏观政策，可作为方案政策背景储备。",
+        "summary": ""
+      },
+      {
+        "id": "policy-812xk0",
+        "title": "《铁路标准化发展“十五五”规划》解读",
+        "url": "https://www.gov.cn/zhengce/202612/content_7087716.htm",
+        "source": "中国政府网 · 政策解读",
+        "region": "国内",
+        "area": "全国",
+        "sourceType": "官方解读",
+        "published": "2026-12-01",
+        "tags": [
+          "国家级"
+        ],
+        "relevance": "宏观政策",
+        "topics": [
+          "标准/认证/法规"
+        ],
+        "keywords": [],
+        "note": "宏观政策，可作为方案政策背景储备。",
+        "summary": ""
+      },
+      {
+        "id": "policy-ydfvti",
+        "title": "国务院常务会议解读 | 以标准立框架 国常会部署标准体系建设",
+        "url": "https://www.gov.cn/zhengce/202611/content_7087476.htm",
+        "source": "中国政府网 · 政策解读",
+        "region": "国内",
+        "area": "全国",
+        "sourceType": "官方解读",
+        "published": "2026-11-27",
+        "tags": [
+          "国家级"
+        ],
+        "relevance": "宏观政策",
+        "topics": [
+          "标准/认证/法规"
+        ],
+        "keywords": [],
+        "note": "宏观政策，可作为方案政策背景储备。",
+        "summary": ""
+      },
+      {
+        "id": "policy-eu6ekd",
+        "title": "Medical Devices; Exemptions From Premarket Notification: Class I Devices",
+        "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices",
+        "source": "美国联邦公报 · Federal Register",
+        "region": "国际",
+        "area": "美国",
+        "sourceType": "官方文件",
+        "published": "2026-12-17",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "重点相关",
+        "topics": [
+          "智能医疗装备/器械",
+          "标准/认证/法规"
+        ],
+        "keywords": [
+          "Medical",
+          "FDA"
+        ],
+        "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。 标准 / 法规进展，可用于标书资质与合规材料引用。",
+        "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its determination that certain class I devices no longer require premarket notification, subject to certain limitations. FDA is publishing this "
+      },
+      {
+        "id": "policy-am54bj",
+        "title": "Medical Devices; Exemptions From Premarket Notification: Class II Devices",
+        "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices",
+        "source": "美国联邦公报 · Federal Register",
+        "region": "国际",
+        "area": "美国",
+        "sourceType": "官方文件",
+        "published": "2026-12-17",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "重点相关",
+        "topics": [
+          "智能医疗装备/器械"
+        ],
+        "keywords": [
+          "Medical",
+          "FDA"
+        ],
+        "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
+        "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its final determination to exempt a list of class II devices published in a February 6, 2026, Federal Register notice from premarket notificatio"
+      },
+      {
+        "id": "policy-d75ib6",
+        "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+        "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+        "source": "美国联邦公报 · Federal Register",
+        "region": "国际",
+        "area": "美国",
+        "sourceType": "官方文件",
+        "published": "2026-12-17",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "重点相关",
+        "topics": [
+          "智能医疗装备/器械"
+        ],
+        "keywords": [
+          "Medical",
+          "Clinic"
+        ],
+        "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
+        "summary": "The Food and Drug Administration (FDA) is classifying the integrated continuous glucose monitoring system with sensor containing dexamethasone (or one of its ester forms) into class II (special controls). The special con"
+      },
+      {
+        "id": "policy-bc65rm",
+        "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
+        "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+        "source": "美国联邦公报 · Federal Register",
+        "region": "国际",
+        "area": "美国",
+        "sourceType": "官方文件",
+        "published": "2026-12-17",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "重点相关",
+        "topics": [
+          "智能医疗装备/器械"
+        ],
+        "keywords": [
+          "Medical",
+          "FDA"
+        ],
+        "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
+        "summary": "The Food and Drug Administration (FDA) is classifying the dental image analyzer into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the co"
+      },
+      {
+        "id": "policy-dy2pp",
+        "title": "MHRA seeks views on software and AI medical devices improvements",
+        "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+        "source": "英国政府 · 人工智能公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-12-11",
+        "tags": [
+          "医疗与医院",
+          "机器人与人工智能"
+        ],
+        "relevance": "重点相关",
+        "topics": [
+          "智能医疗装备/器械",
+          "人工智能+"
+        ],
+        "keywords": [
+          "MHRA",
+          "medical",
+          "AI"
+        ],
+        "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。 人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission&#39;s recommendations."
+      },
+      {
+        "id": "policy-lur50y",
+        "title": "National Institute for Occupational Safety and Health (NIOSH) Center for Occupational Robotics Research (CORR); Request for Information",
+        "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23799/national-institute-for-occupational-safety-and-health-niosh-center-for-occupational-robotics",
+        "source": "美国联邦公报 · Federal Register",
+        "region": "国际",
+        "area": "美国",
+        "sourceType": "官方文件",
+        "published": "2026-11-23",
+        "tags": [
+          "医疗与医院",
+          "机器人与人工智能"
+        ],
+        "relevance": "重点相关",
+        "topics": [
+          "机器人产业"
+        ],
+        "keywords": [
+          "Health",
+          "Disease",
+          "Robot",
+          "robot"
+        ],
+        "note": "机器人产业政策，可作为行业趋势与公司定位背书。",
+        "summary": "The Centers for Disease Control and Prevention's (CDC) National Institute for Occupational Safety and Health (NIOSH), in the Department of Health and Human Services, requests public input on research priorities and preve"
+      },
+      {
+        "id": "policy-bugy84",
+        "title": "TRA investigates imported robot lawn mowers",
+        "url": "https://www.gov.uk/government/news/tra-investigates-imported-robot-lawn-mowers",
+        "source": "英国政府 · 机器人/AI 公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-11-18",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "重点相关",
+        "topics": [
+          "机器人产业"
+        ],
+        "keywords": [
+          "robot"
+        ],
+        "note": "机器人产业政策，可作为行业趋势与公司定位背书。",
+        "summary": "The Trade Remedies Authority has initiated a dumping investigation of <mark>robot</mark> lawn mower imports from China."
+      },
+      {
+        "id": "policy-d0w0q0",
+        "title": "Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States",
+        "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united",
+        "source": "美国联邦公报 · Federal Register",
+        "region": "国际",
+        "area": "美国",
+        "sourceType": "官方文件",
+        "published": "2026-11-02",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "重点相关",
+        "topics": [
+          "机器人产业"
+        ],
+        "keywords": [
+          "Robot"
+        ],
+        "note": "机器人产业政策，可作为行业趋势与公司定位背书。",
+        "summary": ""
+      },
+      {
+        "id": "policy-3pzzxr",
+        "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
+        "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+        "source": "英国政府 · 人工智能公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-12-17",
+        "tags": [
+          "医疗与医院",
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "medic",
+          "patient",
+          "AI"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "New package brings together the UK&#39;s world-class strengths in life sciences and AI to help speed up drug discovery"
+      },
+      {
+        "id": "policy-7wkcd8",
+        "title": "Prime Minister: Plan for Britain will treat AI as foundational to the economy",
+        "url": "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy",
+        "source": "英国政府 · 机器人/AI 公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-12-15",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "AI"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "Britain will pioneer AI people can trust, and build an AI cluster in every nation of the UK."
+      },
+      {
+        "id": "policy-qpsipy",
+        "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+        "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+        "source": "美国联邦公报 · Federal Register",
+        "region": "国际",
+        "area": "美国",
+        "sourceType": "官方文件",
+        "published": "2026-12-07",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+",
+          "标准/认证/法规"
+        ],
+        "keywords": [
+          "Artificial Intelligence"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。 标准 / 法规进展，可用于标书资质与合规材料引用。",
+        "summary": ""
+      },
+      {
+        "id": "policy-2vcbhz",
+        "title": "EU ban on AI ‘nudification' apps starts to apply",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+        "source": "欧盟委员会 · 数字战略",
+        "region": "国际",
+        "area": "欧盟",
+        "sourceType": "国际官方",
+        "published": "2026-12-02",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "AI"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "<span>EU ban on AI ‘nudification' apps starts to apply</span> <span><span>Anonymous (not verified)</span></span> <span><time datetime=\"2026-12-02T09:58:00+01:00\" title=\"Wednesday, December 2, 2026 - 09:58\">Wed, 12/02/202"
+      },
+      {
+        "id": "policy-gr6427",
+        "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+        "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+        "source": "欧盟委员会 · 数字战略",
+        "region": "国际",
+        "area": "欧盟",
+        "sourceType": "国际官方",
+        "published": "2026-12-02",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "AI"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "<span>Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material</span> <span><span>Anonymous (not verified)</span></span> <spa"
+      },
+      {
+        "id": "policy-2nwvjr",
+        "title": "Sovereign AI and National Security Strategic Investment Fund backing British autonomous defence systems firm",
+        "url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+        "source": "英国政府 · 机器人/AI 公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-11-23",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "AI",
+          "autonomous"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "UK Government’s Sovereign AI Fund and the National Security Strategic Investment Fund (NSSIF) invest in AI defence firm Agon"
+      },
+      {
+        "id": "policy-yf6pmc",
+        "title": "United Kingdom-Norway Joint Statement of intent on Artificial Intelligence",
+        "url": "https://www.gov.uk/government/news/united-kingdom-norway-joint-statement-of-intent-on-artificial-intelligence",
+        "source": "英国政府 · 机器人/AI 公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-11-12",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "Artificial Intelligence",
+          "AI"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "A joint statement by the UK and Norway to deepen cooperation on AI, including compute, defence, AI security, and international governance."
+      },
+      {
+        "id": "policy-7mhqv2",
+        "title": "Sovereign AI and British Business Bank invest in British firm developing the next generation of AI hardware",
+        "url": "https://www.gov.uk/government/news/sovereign-ai-and-british-business-bank-invest-in-british-firm-developing-the-next-generation-of-ai-hardware",
+        "source": "英国政府 · 机器人/AI 公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-11-11",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "AI"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "UK Government’s Sovereign AI and the British Business Bank back Fractile - a Bristol and London based frontier AI hardware firm developing advanced chips"
+      },
+      {
+        "id": "policy-8e8v51",
+        "title": "Sovereign AI puts cash and compute behind UK startup using AI to redefine chemistry",
+        "url": "https://www.gov.uk/government/news/sovereign-ai-puts-cash-and-compute-behind-uk-startup-using-ai-to-redefine-chemistry",
+        "source": "英国政府 · 机器人/AI 公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-11-05",
+        "tags": [
+          "医疗与医院",
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "medic",
+          "AI"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "Potential Sciences, a British startup aiming to unlock the next big advance in how we use AI to design new medicines, has secured backing from Sovereign AI"
+      },
+      {
+        "id": "policy-x05r9p",
+        "title": "Chancellor unveils Britain’s ambitious plan for AI",
+        "url": "https://www.gov.uk/government/news/chancellor-unveils-britains-ambitious-plan-for-ai",
+        "source": "英国政府 · 机器人/AI 公告",
+        "region": "国际",
+        "area": "英国",
+        "sourceType": "国际官方",
+        "published": "2026-10-24",
+        "tags": [
+          "机器人与人工智能"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "人工智能+"
+        ],
+        "keywords": [
+          "AI"
+        ],
+        "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+        "summary": "Major package to unlock the opportunities of AI in every postcode, scale up home grown AI firms, and keep UK safe from threats announced by the Chancellor."
+      },
+      {
+        "id": "policy-iqm26h",
+        "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+        "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+        "source": "世界卫生组织 · 新闻",
+        "region": "国际",
+        "area": "国际组织",
+        "sourceType": "国际官方",
+        "published": "2026-10-10",
+        "tags": [
+          "医疗与医院"
+        ],
+        "relevance": "行业相关",
+        "topics": [
+          "数字健康/信息化"
+        ],
+        "keywords": [
+          "WHO",
+          "health"
+        ],
+        "note": "数字健康与医院信息化方向，关注接口集成与数据安全要求。",
+        "summary": "<h3><em></em></h3><p>Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving acc"
+      }
+    ]
+  }
+]

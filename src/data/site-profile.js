@@ -52,10 +52,12 @@ export const customerQuestions = [
   { role: '环卫/城管/园区', care: '开放道路是否合规？复杂场景能不能跑？', answer: '按场景选型，说明测试牌照、安全机制与已落地同类点位。' },
 ]
 
-// 政策脉络：与售前方案最相关的政策基线，供行业分析页展示。
+// 政策脉络：与售前方案最相关的政策基线，供行业分析页与政策日报展示。
+// scope：国内 / 国际
 export const policyBaseline = [
   {
     date: '2023-01',
+    scope: '国内',
     org: '工信部等十七部门',
     title: '《“机器人+”应用行动实施方案》',
     url: 'https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202212/f607e97accc2440b8700e695491e733e.pdf',
@@ -64,6 +66,7 @@ export const policyBaseline = [
   },
   {
     date: '2025-08',
+    scope: '国内',
     org: '国务院',
     title: '《关于深入实施“人工智能+”行动的意见》（国发〔2025〕11号）',
     url: 'https://www.gov.cn/zhengce/content/202508/content_7037861.htm',
@@ -72,6 +75,7 @@ export const policyBaseline = [
   },
   {
     date: '2025-11',
+    scope: '国内',
     org: '国家卫生健康委等五部门',
     title: '《关于促进和规范“人工智能+医疗卫生”应用发展的实施意见》',
     url: 'https://www.nhc.gov.cn/guihuaxxs/c100133/202511/d1a42ae835c743b9b3e83ac0253c3e9f.shtml',
@@ -80,6 +84,7 @@ export const policyBaseline = [
   },
   {
     date: '2025-12',
+    scope: '国内',
     org: '工信部等八部门',
     title: '《“人工智能+制造”专项行动实施意见》',
     url: 'https://www.nda.gov.cn/sjj/zwgk/zcfb/0112/20260107214358696030895_pc.html',
@@ -88,10 +93,47 @@ export const policyBaseline = [
   },
   {
     date: '2026-03',
+    scope: '国内',
     org: '工信部等十部门',
     title: '《人工智能科技伦理审查与服务办法（试行）》',
     url: 'https://www.gov.cn/zhengce/zhengceku/202604/content_7064646.htm',
     impact: 'AI 项目需更重视伦理审查、数据安全与风险分级。',
     action: '技术交流中主动准备数据合规说明，避免客户把“智能”理解成不可控。',
+  },
+  {
+    date: '2024-08',
+    scope: '国际',
+    org: '欧盟（EU）',
+    title: '《欧盟人工智能法案》（Regulation (EU) 2024/1689）',
+    url: 'https://eur-lex.europa.eu/eli/reg/2024/1689/oj',
+    impact: '全球首部全面 AI 监管法规，按风险分级监管；医疗与公共场景 AI 归入高风险重点审查。',
+    action: '面向外资医院或出海项目时，主动说明风险分级、数据治理与人工监督机制；标书合规章节可引用。',
+  },
+  {
+    date: '2023-06',
+    scope: '国际',
+    org: '欧盟（EU）',
+    title: '《欧盟机械法规》（Regulation (EU) 2023/1230）',
+    url: 'https://eur-lex.europa.eu/eli/reg/2023/1230/oj',
+    impact: '2027 年起替代机械指令，覆盖带 AI 安全功能的机器与机器人，强化网络安全与自主设备要求。',
+    action: '出口欧盟 / 外资项目提前核对 CE 认证与安全功能文档；无人清扫车按机械 + 道路车辆双线准备。',
+  },
+  {
+    date: '2020-05',
+    scope: '国际',
+    org: '世界卫生组织（WHO）',
+    title: '《全球数字健康战略 2020–2025》',
+    url: 'https://www.who.int/publications/i/item/9789240020924',
+    impact: '推动成员国建设数字健康基础设施、数据治理与互操作标准。',
+    action: '医疗线高层交流引用“数字健康”国际语境，强调数据接口与安全治理。',
+  },
+  {
+    date: '持续更新',
+    scope: '国际',
+    org: '美国 FDA',
+    title: 'AI 医疗设备（AI-Enabled Medical Devices）监管指南',
+    url: 'https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices',
+    impact: '以 SaMD 框架管理 AI/ML 医疗器械，关注上市前审查与算法变更控制。',
+    action: '涉及出口或外资医院客户时，准备算法变更管理与临床验证说明。',
   },
 ]
