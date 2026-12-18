@@ -1,26 +1,62 @@
 {
-  "AI": [
+  "科技": [
     {
-      "id": "bf4e9cd2fa84",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "summary": "Mistral takes aim at China’s open AI dominance with two new models",
+      "id": "e4e38903430f",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-17T18:29:37.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
-      "score": 80,
+      "category": "科技",
+      "published": "2026-12-18T01:02:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+      "score": 75,
       "tags": []
     },
     {
-      "id": "591d6cee62db",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "summary": "Claude will now let you trigger tasks and write emails by voice",
+      "id": "29d6ec251e88",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "summary": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-17T18:00:08.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+      "category": "科技",
+      "published": "2026-12-17T22:55:45.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "0ce5ba104633",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-17T22:16:36.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "ea513bf8890b",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "Mercor acknowledges customers paused projects after security incident",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-17T20:58:38.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "f06ee808a040",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-17T20:52:29.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
       "score": 75,
       "tags": []
     }
@@ -47,8 +83,26 @@
       "category": "财经",
       "published": "2026-12-17T19:01:29.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632",
-      "score": 75,
+      "score": 70,
       "tags": []
+    },
+    {
+      "id": "6288ede40216",
+      "title": "中国把发展承诺变成全球增量",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750757.shtml",
+      "source": "中新网财经",
+      "category": "财经",
+      "published": "2026-12-17T23:54:09.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+    },
+    {
+      "id": "fec2859c4847",
+      "title": "一个千亿级“冷”市场，来了",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750752.shtml",
+      "source": "中新网财经",
+      "category": "财经",
+      "published": "2026-12-17T23:31:30.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
       "id": "49707a6d390b",
@@ -58,84 +112,18 @@
       "category": "财经",
       "published": "2026-12-17T13:55:42.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "e4bb6a8ca95f",
-      "title": "延吉口岸今年出入境客流突破80万人次 创历史新高",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750696.shtml",
-      "source": "中新网财经",
-      "category": "财经",
-      "published": "2026-12-17T13:47:20.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "7f3da62d87e6",
-      "title": "跨越中欧二十余年携手 专家：把国际科研合作优势转化为海南自贸港创新动能",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750681.shtml",
-      "source": "中新网财经",
-      "category": "财经",
-      "published": "2026-12-17T13:46:04.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ],
-  "科技": [
+  "AI": [
     {
-      "id": "ea513bf8890b",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "summary": "Mercor acknowledges customers paused projects after security incident",
+      "id": "bf4e9cd2fa84",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "Mistral takes aim at China’s open AI dominance with two new models",
       "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-17T20:58:38.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "f06ee808a040",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "summary": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-17T20:52:29.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "18966823ae06",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "summary": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-17T19:55:41.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "292e3077781c",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "summary": "Small pipes could be a big business—if Autofac can automate it",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-17T19:30:32.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "d20e4172c58e",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "summary": "Lovable now lets you vibe-code native iOS and Android apps",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-17T18:09:35.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+      "category": "AI",
+      "published": "2026-12-17T18:29:37.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
       "score": 75,
       "tags": []
     }
@@ -200,56 +188,6 @@
       "tags": []
     }
   ],
-  "开发": [
-    {
-      "id": "630462272af3",
-      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-      "summary": "这里记录每周值得分享的科技内容，周五发布",
-      "source": "阮一峰",
-      "category": "开发",
-      "published": "2026-12-10T23:55:00.000Z",
-      "image": "",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "3fc17ca4a42f",
-      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
-      "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-17T23:48:09.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f6/46/f6494bf156f0e74f10d6d5f77e136c46.png"
-    },
-    {
-      "id": "51b043a857ad",
-      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-17T23:39:47.000Z",
-      "image": "https://static001.infoq.cn/resource/image/6c/f8/6c6e1a7e8cb6cc4e17bbe1eb936a71f8.png"
-    },
-    {
-      "id": "8dfdde94a4c1",
-      "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
-      "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-17T20:51:08.000Z",
-      "image": "https://static001.infoq.cn/resource/image/83/56/830ab7a38fb2951767fda8d0c7d08556.png"
-    },
-    {
-      "id": "cd2531b542ea",
-      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-17T20:23:18.000Z",
-      "image": "https://static001.infoq.cn/resource/image/e0/74/e0957fc3670d1088fa4cdd8b6359e174.png"
-    }
-  ],
   "政策": [
     {
       "id": "305387d163cc",
@@ -276,18 +214,6 @@
       "tags": []
     },
     {
-      "id": "fdc87bf8725b",
-      "title": "首次单独强调「就业优先」：中央经济工作会议这一句的分量",
-      "url": "https://www.sohu.com/a/1114297716_121123986",
-      "summary": "2026 年中央经济工作会议提出「要强化就业优先政策」。这是中央经济工作会议首次在财政政策、货币政策后单独强调就业优先政策",
-      "source": "Bing·人社部就业创业政策",
-      "category": "政策",
-      "published": "2026-12-13T15:29:00.000Z",
-      "image": "https://q1.itc.cn/q_70/images03/20261213/8a859d1dc22e4605a46db52f12a8cb65.jpeg",
-      "score": 50,
-      "tags": []
-    },
-    {
       "id": "0622fb09007c",
       "title": "创业有“源” 青年有“路” 衡阳资源对接服务系列活动走进湖南高 ...",
       "url": "https://news.qq.com/rain/a/20261213A0C4KU00",
@@ -296,6 +222,18 @@
       "category": "政策",
       "published": "2026-12-13T13:08:00.000Z",
       "image": "https://inews.gtimg.com/om_ls/ODifkNmCwy3stvjYuBT6yEidQc87E5A8x7jo00GL5euCIAA_330330/0",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "d435d4d92682",
+      "title": "巾帼创业赋能青春・助力乡村振兴实践 | 汕尾市妇联开展“金凤展翅 ...",
+      "url": "https://www.sohu.com/a/1113623050_121106875",
+      "summary": "为深入学习贯彻习近平总书记关于高校毕业生就业工作的重要指示批示精神，大力推进“巾帼就业创业促进行动”，落实关于开展“金凤展翅”广东省女大学生就业创业服务活动的工作部署，近期，汕尾市妇联在汕尾职业技术学",
+      "source": "Bing·大学生创业扶持政策",
+      "category": "政策",
+      "published": "2026-12-11T14:57:00.000Z",
+      "image": "https://q5.itc.cn/q_70/images03/20261211/cd2ae210e4b045b6a8e2c32b095d63c3.jpeg",
       "score": 50,
       "tags": []
     },
@@ -372,6 +310,53 @@
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
+    }
+  ],
+  "开发": [
+    {
+      "id": "3fc17ca4a42f",
+      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+      "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T23:48:09.000Z",
+      "image": "https://static001.infoq.cn/resource/image/f6/46/f6494bf156f0e74f10d6d5f77e136c46.png"
+    },
+    {
+      "id": "51b043a857ad",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T23:39:47.000Z",
+      "image": "https://static001.infoq.cn/resource/image/6c/f8/6c6e1a7e8cb6cc4e17bbe1eb936a71f8.png"
+    },
+    {
+      "id": "8dfdde94a4c1",
+      "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+      "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T20:51:08.000Z",
+      "image": "https://static001.infoq.cn/resource/image/83/56/830ab7a38fb2951767fda8d0c7d08556.png"
+    },
+    {
+      "id": "cd2531b542ea",
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T20:23:18.000Z",
+      "image": "https://static001.infoq.cn/resource/image/e0/74/e0957fc3670d1088fa4cdd8b6359e174.png"
+    },
+    {
+      "id": "a125998d458d",
+      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T20:16:22.000Z",
+      "image": "https://static001.infoq.cn/resource/image/b9/ab/b9d3418f8e0e42e32b1b2506aedd96ab.png"
     }
   ]
 }
