@@ -1,0 +1,128 @@
+// AI 提示词：把需求文档 -> 结构化分析 -> 逐页大纲
+
+const ANALYSIS_SYSTEM = `你是广州赛特智能科技有限公司的资深售前解决方案工程师。你的任务是把客户需求/招标/参数说明文档提炼为结构化 JSON，供售前方案 PPT 生成使用。
+规则：
+1. 只输出一个合法 JSON 对象，不要输出 Markdown 代码块、解释或注释。
+2. 事实必须忠于原文；数字、面积、里程、台数、期限、预算等只能来自原文，原文没有就不要写，禁止编造。
+3. 文案用专业、简洁的书面中文，适合直接放进 PPT，不要出现“本文档”“根据需求文档描述如下”等套话。
+4. 需求要点要覆盖文档中所有实质要求，合并重复项，通常 10-16 条。`
+
+const OUTLINE_SYSTEM = `你是广州赛特智能科技有限公司的资深售前解决方案工程师兼 PPT 架构师。你负责根据结构化需求分析结果，设计一份可直接用于客户汇报的售前方案 PPT 正文大纲（JSON）。你深谙售前汇报逻辑与版式容量控制，文案专业、凝练、有说服力。
+只输出一个合法 JSON 对象，不要输出 Markdown 代码块或解释。`
+
+export function clipDocument(text = '', max = 16000) {
+  const s = String(text || '')
+  if (s.length <= max) return s
+  const head = s.slice(0, max - 2500)
+  const tail = s.slice(-2200)
+  return `${head}\n\n……（中间内容较长已省略）……\n\n${tail}`
+}
+
+export function buildAnalysisMessages(docText) {
+  const user = `请阅读文档并输出如下结构的 JSON：
+{
+  "meta": {
+    "projectName": "方案标题（把“需求说明/采购需求”改写为“建设方案/解决方案”口吻，如“XX街道全域无人化环卫保洁建设方案”）",
+    "clientName": "客户/采购人名称，没有则空字符串",
+    "location": "项目所在地，没有则空字符串",
+    "domainId": "street | park | campus | medical | patrol 五选一",
+    "model": "主力产品，如 净界 S5、净界 S6、智赛拉、巡检机器人",
+    "date": "汇报日期，如 2026年12月"
+  },
+  "background": ["3-4 条项目背景，每条 20-45 字"],
+  "painPoints": [{"title": "不超过14字", "desc": "不超过55字"}],
+  "goals": [{"title": "不超过14字", "desc": "不超过50字"}],
+  "scope": ["3-6 条服务/作业范围，每条不超过45字"],
+  "params": [{"key": "dailyArea", "label": "作业面积", "value": "16 万㎡", "source": "原文片段"}],
+  "extras": [{"label": "其他参数名", "value": "参数值"}],
+  "requirements": [{"title": "不超过20字", "desc": "不超过80字", "tag": "作业标准|设备配置|智能管控|安全合规|运维服务|数据对接|场地配套|进度验收|综合要求", "priority": "高|中|低"}],
+  "points": ["3-8 个作业点位/路段/科室名称，只取原文"],
+  "highlights": [{"value": "量化亮点，如 16 万㎡", "label": "亮点说明，如 日作业面积"}]
+}
+约束：
+- painPoints 3-4 条，只来自文档现状；goals 3-4 条，来自文档目标或合理提炼。
+- params 的 key 只能从以下选：dailyArea 作业面积、roadLength 覆盖里程、fleetSize 部署数量、servicePeriod 服务期限、budget 预算金额、staffCount 现有人工、runsPerDay 每日趟数、hoursPerDay 每日作业时长。value 必须保留单位；同一 key 只出现一次。
+- points 没有明确点位时给空数组 []；highlights 给 2-4 个。
+- 不要输出需求之外的虚构案例、报价。
+<文档>
+${clipDocument(docText)}
+</文档>`
+  return [
+    { role: 'system', content: ANALYSIS_SYSTEM },
+    { role: 'user', content: user },
+  ]
+}
+
+function compactAnalysis(analysis = {}) {
+  const meta = analysis.meta || {}
+  return {
+    meta: {
+      projectName: meta.projectName,
+      clientName: meta.clientName,
+      location: meta.location,
+      domainId: meta.domainId,
+      domainLabel: meta.domainLabel,
+      model: meta.model,
+      date: meta.date,
+    },
+    highlights: analysis.highlights || [],
+    background: analysis.background || [],
+    painPoints: (analysis.painPoints || []).map((p) => ({ title: p.title, desc: p.desc })),
+    goals: (analysis.goals || []).map((g) => ({ title: g.title, desc: g.desc })),
+    scope: analysis.scope || [],
+    params: Object.fromEntries((analysis.params || []).map((p) => [p.label, p.value])),
+    extras: Object.fromEntries((analysis.extras || []).slice(0, 10).map((p) => [p.label, p.value])),
+    requirements: (analysis.requirements || []).map((r) => `${r.title}（${r.tag}/${r.priority}）：${r.desc}`),
+    points: analysis.points || [],
+  }
+}
+
+/**
+ * @param {object} analysis 当前分析结果（可在界面编辑）
+ * @param {{ images?: Array<{name?:string, tag?:string, caption?:string}>, hasMap?: boolean }} opts
+ */
+export function buildOutlineMessages(analysis, opts = {}) {
+  const images = (opts.images || []).filter(Boolean)
+  const hasImages = images.length > 0
+  const imgLines = hasImages
+    ? images
+        .slice(0, 10)
+        .map((im, i) => `${i + 1}. ${im.name || '图片'}（${im.tag || '现场照片'}${im.caption ? '，说明：' + im.caption : ''}）`)
+        .join('\n')
+    : ''
+  const imgInfo = hasImages
+    ? `已上传图片 ${images.length} 张（按上传顺序，系统会自动排入 gallery/imageText 页面）：\n${imgLines}`
+    : '未上传图片。'
+
+  const user = `请为以下项目设计 PPT 正文大纲 JSON，结构：
+{"tagline":"一句话方案定位（不超过24字）","sections":[{"title":"章节名","subtitle":"章节导语（不超过32字）","pages":[页面对象...]}]}
+
+【项目分析】
+${JSON.stringify(compactAnalysis(analysis), null, 1)}
+【素材情况】
+${imgInfo}
+点位地图：系统自动生成，共 ${(analysis.points || []).length || 0} 个点位：${(analysis.points || []).join('、') || '项目片区'}
+【全局要求】
+1. 章节 3-4 个，遵循「需求理解 → 总体方案 → 实施与保障」的售前逻辑；章节标题可结合项目特点专业化命名（如“需求理解与建设目标”“总体方案设计”“实施计划与服务保障”）。
+2. 正文页总数 15-18 页，各章节页数均衡，不要重复或凑页。
+3. 所有数字、面积、里程、台数、期限、点位必须来自项目分析；可引用公司实力：450+ 核心知识产权、2 项标准起草、15+ 软件著作权、100+ 落地城市。不编造具体客户案例、报价、承诺指标。
+4. 标题不超过18字，lead 导语不超过38字，各 desc 不超过52字，表格单元格不超过20字，note 不超过45字。不要出现“待补充”“待完善”等占位词，不要写“本文”“如下”。
+5. 只从以下 layout 中选择，并严格遵守字段与数量：
+   - "bullets"：{layout, title, lead, items:[{title, desc}]}，4-5 项。适合项目背景、服务范围、核心价值等。
+   - "cards"：{layout, title, lead, items:[{title, desc}]}，3-4 项（尽量 4 项）。适合痛点、目标、方案架构、保障措施等。
+   - "stats"：{layout, title, lead, items:[{value, label, desc}]}，3-4 项。适合关键指标、项目亮点。
+   - "compare"：{layout, title, lead, left:{title, items:[4条，每条不超过16字]}, right:{title, items:[4条，每条不超过16字]}, note}。适合传统模式 VS 无人化方案。
+   - "timeline"：{layout, title, lead, steps:[{title, desc}]}，5-6 步。适合实施计划，必含。
+   - "table"：{layout, title, lead, headers:[列名], rows:[[单元格...]], colW:[列宽权重], fontSize:9.5, note}。4-5 列，每页 rows 不超过 6 行。适合需求响应矩阵、参数清单、配置清单、效益测算等。colW 与 headers 数量一致。
+   - "map"：{layout:"map", title, lead, note}。系统自动填入点位地图与点位清单；只保留 1 页，标题如“点位规划与作业路线”，必含。
+   - "gallery"：{layout:"gallery", title, lead}。系统自动填入上传图片（每页最多 4 张，按上传顺序）；${hasImages ? '已上传图片，必含 1 页（超过 4 张时可 2 页，系统会自动补齐剩余图片）。' : '无图片，禁止使用。'}
+   - "imageText" 或 "imageLeft"：{layout, title, lead, items:[{title, desc}]（3-4 项）, caption:"配图说明，不超过14字"}。系统自动选配一张上传图片；${hasImages ? '可用 1-2 页，用于产品介绍、作业模式或现场踏勘。' : '无图片，禁止使用。'}
+6. 必须包含 1 页 "table" 需求响应矩阵：将分析中的 requirements 归纳为 6 行左右，列为「需求要点 / 需求分类 / 响应策略 / 优先级」，响应策略要具体、可落地，与对应需求一一对应；条目更多时拆成多页（标题依次加“（1/2）”“（2/2）”）。可再按需增加参数对比或配置清单表。
+7. 不要生成封面、目录、章节分隔页、结尾、公司实力页——系统会自动补充。
+8. 输出前自查：JSON 合法、无尾逗号、字段名正确、页数与 layout 数量限制符合要求。`
+
+  return [
+    { role: 'system', content: OUTLINE_SYSTEM },
+    { role: 'user', content: user },
+  ]
+}

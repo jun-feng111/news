@@ -1,10 +1,47 @@
 <template>
   <div class="doc-studio">
+    <!-- ============ AI 助手状态与设置 ============ -->
+    <div class="ai-bar card-base px-5 py-4 mb-6">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+        <span class="ai-dot" :class="aiReady ? 'ok' : aiChecking ? 'checking' : 'off'"></span>
+        <span class="text-sm font-semibold" style="color: var(--text-primary)">AI 辅助（腾讯云 TokenHub）</span>
+        <span class="text-xs" :class="aiReady ? 'status-ok' : 'status-warn'">
+          {{ aiChecking ? '正在检测 AI 服务…' : aiReady ? `已连接 · ${aiModelName}` : '未连接，当前仅使用本地规则分析' }}
+        </span>
+        <span class="flex-1"></span>
+        <select v-if="aiReady" v-model="aiModel" class="mini-select" title="选择模型" @change="onModelChange">
+          <option v-for="m in aiModels" :key="m.id" :value="m.id">{{ m.name }}{{ m.hint ? ` · ${m.hint}` : '' }}</option>
+        </select>
+        <label v-if="aiReady" class="flex items-center gap-1.5 text-xs cursor-pointer" style="color: var(--text-secondary)">
+          <input v-model="aiAuto" type="checkbox" class="ai-check" @change="onAiAutoChange" />
+          导入后自动用 AI 梳理并生成大纲
+        </label>
+        <button class="ghost-btn small" @click="showAiSettings = !showAiSettings">{{ showAiSettings ? '收起设置' : 'AI 设置' }}</button>
+      </div>
+      <div v-if="showAiSettings" class="ai-settings mt-3">
+        <label class="field">
+          <span class="field-label">AI 代理地址（留空 = 使用本机 /api/ai；线上静态部署可填写自建代理地址）</span>
+          <input
+            v-model="aiProxyBase"
+            class="field-input"
+            placeholder="例如 https://your-worker.workers.dev"
+            @change="onProxyChange"
+          />
+        </label>
+        <p class="text-xs mt-2 leading-relaxed" style="color: var(--text-muted)">
+          API Key 只保存在本机代理服务端（<code class="ai-code">.workbuddy/tencent-key.txt</code> 或 <code class="ai-code">.env</code> 的 TOKENHUB_API_KEY），
+          不会写进网页或上传仓库。本地使用时请通过 <code class="ai-code">node serve.mjs</code>（npm run serve）启动站点。
+        </p>
+      </div>
+      <p v-if="aiInitError" class="text-xs mt-2 status-warn">{{ aiInitError }}</p>
+      <p v-if="aiError" class="text-xs mt-2 status-error">{{ aiError }}</p>
+    </div>
+
     <!-- ============ 1. 导入资料 ============ -->
     <div class="mb-3">
       <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">1. 导入客户资料</h2>
       <p class="text-xs" style="color: var(--text-secondary)">
-        上传 Word（.docx）/ 文本（.txt / .md），或直接粘贴需求文字；解析与分析全部在本机浏览器完成，资料不会上传
+        上传 Word（.docx）/ 文本（.txt / .md），或直接粘贴需求文字；本地规则解析在浏览器完成。开启 AI 辅助时，文档文字会发送至腾讯云 TokenHub 用于梳理与生成大纲，图片不上传
       </p>
     </div>
 
@@ -50,12 +87,15 @@
     <template v-else>
       <div class="card-base px-5 py-4 mb-6 flex flex-wrap items-center gap-3">
         <span class="tpl-badge">已解析</span>
+        <span v-if="aiAnalysisUsed" class="tpl-badge ai">AI 已梳理</span>
         <span class="text-sm font-semibold min-w-0 truncate" style="color: var(--text-primary)">{{ sourceName || '粘贴文本' }}</span>
         <span class="text-xs" style="color: var(--text-muted)">
           {{ plan.coverage.chars }} 字 · {{ plan.coverage.sections }} 个章节 · {{ plan.coverage.requirements }} 条需求 · {{ plan.coverage.params }} 项参数
         </span>
+        <span v-if="aiBusy === 'analyze'" class="text-xs" style="color: var(--accent-blue)">AI 正在梳理需求逻辑…</span>
         <span class="flex-1"></span>
-        <button class="ghost-btn small" @click="resetAll">重新导入</button>
+        <button v-if="aiAnalysisUsed && aiLocalBackup" class="ghost-btn small" :disabled="!!aiBusy" @click="restoreLocalAnalysis">恢复本地规则</button>
+        <button class="ghost-btn small" :disabled="!!aiBusy" @click="resetAll">重新导入</button>
       </div>
 
       <div v-if="plan.warnings?.length" class="warn-box mb-6">
@@ -64,8 +104,16 @@
 
       <!-- 2. 确认分析结果 -->
       <div class="mb-3">
-        <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">2. 确认分析结果</h2>
-        <p class="text-xs" style="color: var(--text-secondary)">自动识别的内容都可以直接改；改动会实时反映到右侧/下方的大纲预览</p>
+        <div class="flex flex-wrap items-center gap-2">
+          <h2 class="text-xl font-bold" style="color: var(--text-primary)">2. 确认分析结果</h2>
+          <span class="flex-1"></span>
+          <button v-if="aiReady" class="ghost-btn small" :disabled="!!aiBusy" @click="rerunAiAnalyze">
+            {{ aiBusy === 'analyze' ? 'AI 正在梳理…' : aiAnalysisUsed ? '✨ 用 AI 重新梳理' : '✨ 用 AI 深度梳理' }}
+          </button>
+        </div>
+        <p class="text-xs mt-1" style="color: var(--text-secondary)">
+          自动识别的内容都可以直接改；改动会实时反映到下方大纲预览。{{ aiAnalysisUsed ? '当前为 AI 梳理结果，可对照原文校对后使用。' : '当前为本地规则梳理结果。' }}
+        </p>
       </div>
 
       <div class="card-base p-6 mb-6">
@@ -226,10 +274,29 @@
       <!-- 4. 大纲预览 -->
       <div class="mb-3">
         <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">4. 预览大纲并导出</h2>
-        <p class="text-xs" style="color: var(--text-secondary)">系统已按「需求理解 → 总体方案 → 实施与保障」重组页序与版式，共 {{ deck.pages.length }} 页（16:9）</p>
+        <p class="text-xs" style="color: var(--text-secondary)">
+          {{ aiOutline ? 'AI 已按售前汇报逻辑生成逐页大纲，并自动合并点位地图与图片素材' : '系统已按「需求理解 → 总体方案 → 实施与保障」重组页序与版式' }}，共 {{ deck.pages.length }} 页（16:9）
+        </p>
       </div>
 
       <div class="card-base p-6">
+        <div class="flex flex-wrap items-center gap-2 mb-4">
+          <button v-if="aiReady" class="ai-btn" :disabled="!!aiBusy" @click="rerunAiOutline">
+            {{ aiBusy === 'outline' ? 'AI 正在生成大纲…' : aiOutline ? '✨ 用 AI 重新生成大纲' : '✨ 用 AI 生成方案大纲' }}
+          </button>
+          <span v-if="aiBusy === 'outline'" class="text-xs" style="color: var(--accent-blue)">正在结合需求分析、图片与点位重新排版，约需 20-40 秒…</span>
+          <template v-else-if="aiOutline">
+            <span class="tpl-badge ai">AI 大纲 · {{ aiOutlineInfo.sections }} 章 / {{ aiOutlineInfo.bodyPages }} 页正文</span>
+            <button class="ghost-btn small" @click="clearAiOutline">改用本地模板大纲</button>
+            <span v-if="outlineStale" class="outline-stale">分析内容已修改，点「用 AI 重新生成大纲」同步</span>
+          </template>
+          <span v-else-if="aiChecking" class="text-xs" style="color: var(--text-muted)">正在检测 AI 服务…</span>
+          <span v-else-if="aiReady" class="text-xs" style="color: var(--text-muted)">AI 已就绪：可用上方按钮按当前分析结果生成逐页大纲（本地模板大纲仍可随时使用）</span>
+          <span v-else class="text-xs" style="color: var(--text-muted)">
+            AI 未连接时仍可用本地模板大纲导出；启动本地服务并配置 Key 后即可启用 AI 大纲
+          </span>
+        </div>
+
         <div class="outline-list">
           <div v-for="p in outline" :key="p.no" class="outline-item" :class="{ section: p.isSection }">
             <div class="outline-no">{{ String(p.no).padStart(2, '0') }}</div>
@@ -244,7 +311,7 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-3 mt-5 pt-5" style="border-top: 1px dashed var(--border)">
-          <button class="doc-btn" :disabled="exporting" @click="onExport">
+          <button class="doc-btn" :disabled="exporting || !!aiBusy" @click="onExport">
             {{ exporting ? '正在生成…' : '导出完整方案 .pptx' }}
           </button>
           <span class="text-xs" style="color: var(--text-muted)">共 {{ deck.pages.length }} 页 · 含 {{ deck.meta.imageCount }} 张配图{{ deck.meta.hasMap ? ' + 点位地图' : '' }}</span>
@@ -259,12 +326,14 @@
 </template>
 
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { parseDocumentFile } from '../pptx/docparse.js'
 import { analyzeDocument, DOMAINS, SOLUTION_BY_TAG } from '../pptx/analyze.js'
 import { fileToDataUrl, compressImage, autoTagImage, IMAGE_TAGS, buildSchematicMap } from '../pptx/assets.js'
 import { buildDeck } from '../pptx/deckbuilder.js'
 import { LAYOUT_LABELS, pageSummary } from '../pptx/template.js'
+import { checkAiStatus, fetchAiModels, getAiConfig, saveAiConfig, DEFAULT_AI_MODELS } from '../pptx/ai.js'
+import { aiAnalyzeDocument, aiGenerateOutline, buildAiDeck, outlineStats } from '../pptx/aideck.js'
 
 const TAG_OPTIONS = [...Object.keys(SOLUTION_BY_TAG).filter((t) => t !== '综合要求'), '综合要求']
 
@@ -322,6 +391,29 @@ const mapUploadDataUrl = ref('')
 const exporting = ref(false)
 const status = ref('')
 const statusError = ref(false)
+const lastDocText = ref('')
+
+// ---------- AI 状态 ----------
+const aiCfg = getAiConfig()
+const aiChecking = ref(true)
+const aiReady = ref(false)
+const aiInitError = ref('')
+const aiError = ref('')
+const aiModels = ref(DEFAULT_AI_MODELS)
+const aiModel = ref(aiCfg.model)
+const aiProxyBase = ref(aiCfg.proxyBase)
+const aiAuto = ref(aiCfg.auto)
+const showAiSettings = ref(false)
+const aiBusy = ref('')
+const aiAnalysisUsed = ref(false)
+const aiLocalBackup = ref(null)
+const aiOutline = ref(null)
+const outlineBasis = ref('')
+let aiRunToken = 0
+
+const aiModelName = computed(() => aiModels.value.find((m) => m.id === aiModel.value)?.name || aiModel.value)
+const aiOutlineInfo = computed(() => outlineStats(aiOutline.value))
+const outlineStale = computed(() => !!aiOutline.value && outlineBasis.value !== '' && outlineBasis.value !== JSON.stringify(plan.value))
 
 const docInput = ref(null)
 const imgInput = ref(null)
@@ -424,6 +516,7 @@ function resetAll() {
   plan.value = null
   rawText.value = ''
   sourceName.value = ''
+  lastDocText.value = ''
   assets.value = []
   mapMode.value = 'auto'
   mapPointsText.value = ''
@@ -433,7 +526,158 @@ function resetAll() {
   error.value = ''
   status.value = ''
   statusError.value = false
+  aiRunToken += 1
+  aiBusy.value = ''
+  aiError.value = ''
+  aiAnalysisUsed.value = false
+  aiLocalBackup.value = null
+  aiOutline.value = null
+  outlineBasis.value = ''
 }
+
+function clonePlan(obj) {
+  return JSON.parse(JSON.stringify(obj))
+}
+
+function buildImageInfoForAi() {
+  return assets.value
+    .filter((a) => a.tag !== '点位地图')
+    .map((a) => ({ dataUrl: a.dataUrl, name: a.name, tag: a.tag, caption: a.caption || '' }))
+}
+
+function applyPlanToUi(nextPlan) {
+  plan.value = nextPlan
+  const meta = nextPlan.meta || {}
+  mapPointsText.value = (nextPlan.points || []).join('\n')
+  mapCaption.value = `${meta.clientName || meta.projectName || '项目'}· 点位与作业路线示意图`
+  if (mapMode.value === 'auto') regenMap()
+}
+
+/** AI 流水线：可选先深度梳理需求，再结合素材生成逐页大纲；任一步失败都保留本地结果 */
+async function executeAiPipeline(text, { withAnalyze = true } = {}) {
+  if (!aiReady.value || aiBusy.value) return
+  const token = ++aiRunToken
+  aiError.value = ''
+
+  if (withAnalyze) {
+    if (!text || text.trim().length < 20) return
+    // 第一次用 AI 覆盖前，先备份本地规则结果，便于一键恢复
+    if (!aiAnalysisUsed.value && plan.value) aiLocalBackup.value = clonePlan(plan.value)
+    aiBusy.value = 'analyze'
+    try {
+      const { analysis } = await aiAnalyzeDocument(text, {
+        model: aiModel.value,
+        fileName: sourceName.value,
+        proxyBase: aiProxyBase.value,
+      })
+      if (token !== aiRunToken) return
+      applyPlanToUi(analysis)
+      aiAnalysisUsed.value = true
+      aiOutline.value = null
+      outlineBasis.value = ''
+    } catch (e) {
+      if (token !== aiRunToken) return
+      aiError.value = `AI 梳理失败，已保留本地规则结果：${e?.message || e}`
+      aiBusy.value = ''
+      return
+    }
+  }
+
+  if (!plan.value) {
+    aiBusy.value = ''
+    return
+  }
+  aiBusy.value = 'outline'
+  try {
+    const { outline } = await aiGenerateOutline(plan.value, {
+      model: aiModel.value,
+      images: buildImageInfoForAi(),
+      proxyBase: aiProxyBase.value,
+    })
+    if (token !== aiRunToken) return
+    aiOutline.value = outline
+    outlineBasis.value = JSON.stringify(plan.value)
+  } catch (e) {
+    if (token !== aiRunToken) return
+    aiError.value = `AI 大纲生成失败，已使用本地模板大纲：${e?.message || e}`
+  } finally {
+    if (token === aiRunToken) aiBusy.value = ''
+  }
+}
+
+function rerunAiAnalyze() {
+  if (aiBusy.value) return
+  executeAiPipeline(lastDocText.value || rawText.value, { withAnalyze: true })
+}
+
+function rerunAiOutline() {
+  if (aiBusy.value || !plan.value) return
+  executeAiPipeline('', { withAnalyze: false })
+}
+
+function clearAiOutline() {
+  aiOutline.value = null
+  outlineBasis.value = ''
+  aiError.value = ''
+}
+
+function restoreLocalAnalysis() {
+  if (!aiLocalBackup.value) return
+  aiRunToken += 1
+  aiBusy.value = ''
+  applyPlanToUi(clonePlan(aiLocalBackup.value))
+  aiAnalysisUsed.value = false
+  aiOutline.value = null
+  outlineBasis.value = ''
+  aiError.value = ''
+}
+
+function onModelChange() {
+  saveAiConfig({ model: aiModel.value })
+}
+
+function onAiAutoChange() {
+  saveAiConfig({ auto: aiAuto.value })
+}
+
+async function onProxyChange() {
+  const v = String(aiProxyBase.value || '').trim().replace(/\/+$/, '')
+  aiProxyBase.value = v
+  saveAiConfig({ proxyBase: v })
+  await initAi()
+}
+
+async function initAi() {
+  aiChecking.value = true
+  aiInitError.value = ''
+  try {
+    const st = await checkAiStatus(aiProxyBase.value)
+    if (!st.ok) {
+      aiReady.value = false
+      aiInitError.value =
+        st.error === '未检测到 AI 代理服务（/api/ai）'
+          ? '未检测到 AI 代理服务：本地请用 node serve.mjs（npm run serve）启动站点；线上静态部署可在「AI 设置」中填写自建代理地址。当前仍可使用本地规则生成方案。'
+          : `AI 服务不可用（${st.error}），当前仍可使用本地规则生成方案。`
+      return
+    }
+    if (!st.hasKey) {
+      aiReady.value = false
+      aiInitError.value = 'AI 代理已连接，但服务端尚未配置 TOKENHUB_API_KEY，当前仍可使用本地规则生成方案。'
+      return
+    }
+    aiReady.value = true
+    const models = await fetchAiModels(aiProxyBase.value)
+    if (Array.isArray(models) && models.length) aiModels.value = models
+    if (!aiModels.value.some((m) => m.id === aiModel.value)) aiModel.value = aiModels.value[0].id
+  } catch (e) {
+    aiReady.value = false
+    aiInitError.value = `AI 服务检测失败：${e?.message || e}`
+  } finally {
+    aiChecking.value = false
+  }
+}
+
+onMounted(initAi)
 
 function runAnalysis(text, name) {
   error.value = ''
@@ -441,11 +685,21 @@ function runAnalysis(text, name) {
     const res = analyzeDocument(text, { fileName: name || '' })
     plan.value = JSON.parse(JSON.stringify(res))
     sourceName.value = name || ''
+    lastDocText.value = text
+    aiAnalysisUsed.value = false
+    aiLocalBackup.value = null
+    aiOutline.value = null
+    outlineBasis.value = ''
+    aiError.value = ''
     mapPointsText.value = (plan.value.points || []).join('\n')
     const meta = plan.value.meta
     mapCaption.value = `${meta.clientName || meta.projectName || '项目'}· 点位与作业路线示意图`
     mapMode.value = 'auto'
     regenMap()
+    // 已连接 AI 且开启自动模式时，自动完成「AI 深度梳理 + AI 生成大纲」
+    if (aiReady.value && aiAuto.value && text.trim().length >= 20) {
+      executeAiPipeline(text, { withAnalyze: true })
+    }
   } catch (e) {
     error.value = e?.message || String(e)
     plan.value = null
@@ -469,7 +723,6 @@ function useSample() {
 async function handleDocFile(file) {
   parsing.value = true
   error.value = ''
-  assets.value = []
   try {
     if (file.size > 20 * 1024 * 1024) throw new Error('文档超过 20MB，请精简后再上传')
     const res = await parseDocumentFile(file)
@@ -542,19 +795,34 @@ function removeAsset(uid) {
   assets.value = assets.value.filter((a) => a.uid !== uid)
 }
 
+const deckOptions = computed(() => ({
+  images: assets.value
+    .filter((a) => a.tag !== '点位地图')
+    .map((a) => ({
+      dataUrl: a.dataUrl,
+      caption: a.caption || a.name.replace(/\.[a-z0-9]+$/i, ''),
+      name: a.name,
+      tag: a.tag,
+    })),
+  map: {
+    dataUrl: mapUsed.value,
+    points: mapPoints(),
+    caption: mapCaption.value,
+    title: mapCaption.value,
+  },
+}))
+
 const deck = computed(() => {
   if (!plan.value) return null
-  return buildDeck(plan.value, {
-    images: assets.value
-      .filter((a) => a.tag !== '点位地图')
-      .map((a) => ({ dataUrl: a.dataUrl, caption: a.caption || a.name.replace(/\.[a-z0-9]+$/i, ''), tag: a.tag })),
-    map: {
-      dataUrl: mapUsed.value,
-      points: mapPoints(),
-      caption: mapCaption.value,
-      title: mapCaption.value,
-    },
-  })
+  const opts = deckOptions.value
+  if (aiOutline.value) {
+    try {
+      return buildAiDeck(plan.value, opts, aiOutline.value)
+    } catch (e) {
+      console.warn('[doc-studio] AI 大纲组装失败，回退到本地模板', e)
+    }
+  }
+  return buildDeck(plan.value, opts)
 })
 
 const outline = computed(() => {
@@ -577,14 +845,17 @@ async function onExport() {
   try {
     if (mapMode.value === 'auto' && mapPoints().length) regenMap()
     const { exportPptx } = await import('../pptx/build.js')
-    const tpl = buildDeck(plan.value, {
-      images: assets.value
-        .filter((a) => a.tag !== '点位地图')
-        .map((a) => ({ dataUrl: a.dataUrl, caption: a.caption || a.name.replace(/\.[a-z0-9]+$/i, ''), tag: a.tag })),
-      map: { dataUrl: mapUsed.value, points: mapPoints(), caption: mapCaption.value, title: mapCaption.value },
-    })
+    let tpl = null
+    if (aiOutline.value) {
+      try {
+        tpl = buildAiDeck(plan.value, deckOptions.value, aiOutline.value)
+      } catch (e) {
+        console.warn('[doc-studio] AI 大纲组装失败，导出时改用本地模板', e)
+      }
+    }
+    if (!tpl) tpl = buildDeck(plan.value, deckOptions.value)
     const res = await exportPptx(tpl, tpl.values)
-    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页），请查看浏览器下载。`
+    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}），请查看浏览器下载。`
   } catch (e) {
     console.error('[doc-studio] export failed', e)
     statusError.value = true
@@ -598,6 +869,82 @@ async function onExport() {
 <style scoped>
 .doc-studio {
   margin-bottom: 2rem;
+}
+.ai-bar {
+  border: 1px solid rgba(91, 141, 239, 0.28);
+  background: linear-gradient(135deg, rgba(91, 141, 239, 0.07), rgba(37, 184, 201, 0.04));
+}
+.ai-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #7f8fa5;
+}
+.ai-dot.ok {
+  background: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.16);
+}
+.ai-dot.checking {
+  background: #fbbf24;
+  animation: ai-pulse 1.2s ease-in-out infinite;
+}
+.ai-dot.off {
+  background: #f87171;
+}
+@keyframes ai-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.ai-settings {
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+.ai-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--bg-hover);
+  color: var(--text-secondary);
+}
+.ai-check {
+  accent-color: #5b8def;
+}
+.tpl-badge.ai {
+  color: #a78bfa;
+  background: rgba(167, 139, 250, 0.14);
+}
+.ai-btn {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(139, 92, 246, 0.45);
+  color: #c4b5fd;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.22), rgba(37, 184, 201, 0.14));
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+.ai-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: #a78bfa;
+}
+.ai-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.status-warn {
+  color: #fbbf24;
+}
+.outline-stale {
+  font-size: 11px;
+  color: #fbbf24;
 }
 .dropzone {
   border: 1.5px dashed var(--border-strong);
