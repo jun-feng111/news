@@ -1,5 +1,17 @@
 [
   {
+    "id": "036af853acab",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "summary": "OpenAI adds live video chat to ChatGPT",
+    "source": "TechCrunch",
+    "category": "AI",
+    "published": "2026-12-18T16:00:00.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+    "score": 85,
+    "tags": []
+  },
+  {
     "id": "aa114080021a",
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -84,39 +96,27 @@
     "tags": []
   },
   {
-    "id": "18966823ae06",
-    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "summary": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "id": "32fac7c5e1f0",
+    "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+    "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+    "summary": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
     "source": "TechCrunch",
     "category": "科技",
-    "published": "2026-12-17T19:55:41.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-    "score": 70,
+    "published": "2026-12-18T19:29:10.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
+    "score": 65,
     "tags": []
   },
   {
-    "id": "292e3077781c",
-    "title": "Small pipes could be a big business—if Autofac can automate it",
-    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "summary": "Small pipes could be a big business—if Autofac can automate it",
+    "id": "e3f820e82ab5",
+    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;",
+    "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+    "summary": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern",
     "source": "TechCrunch",
     "category": "科技",
-    "published": "2026-12-17T19:30:32.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
-    "score": 70,
-    "tags": []
-  },
-  {
-    "id": "b67c4948b15b",
-    "title": "Google Finance lands on iPhone with a dedicated iOS app",
-    "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-    "summary": "Google Finance lands on iPhone with a dedicated iOS app",
-    "source": "TechCrunch",
-    "category": "财经",
-    "published": "2026-12-17T19:01:29.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632",
-    "score": 70,
+    "published": "2026-12-18T17:04:15.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+    "score": 65,
     "tags": []
   },
   {
@@ -288,6 +288,33 @@
     "tags": []
   },
   {
+    "id": "18966823ae06",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-17T19:55:41.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
+  },
+  {
+    "id": "292e3077781c",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-17T19:30:32.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
+  },
+  {
+    "id": "b67c4948b15b",
+    "title": "Google Finance lands on iPhone with a dedicated iOS app",
+    "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-17T19:01:29.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632"
+  },
+  {
     "id": "bf4e9cd2fa84",
     "title": "Mistral takes aim at China’s open AI dominance with two new models",
     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
@@ -351,31 +378,76 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/7pool-sign-in-with-photos.png?resize=1200,675"
   },
   {
-    "id": "fdd464995a7d",
-    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "source": "TechCrunch",
+    "id": "c17a8785b847",
+    "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+    "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+    "source": "Ars Technica",
     "category": "科技",
-    "published": "2026-12-17T17:00:00.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675"
+    "published": "2026-12-18T18:41:54.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg"
   },
   {
-    "id": "e194ab0361d0",
-    "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-    "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-    "source": "TechCrunch",
+    "id": "50eea7560079",
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+    "source": "Ars Technica",
     "category": "科技",
-    "published": "2026-12-17T16:57:03.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/08-quick-shelving.jpg?w=1200"
+    "published": "2026-12-18T17:59:32.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
   },
   {
-    "id": "44103e9a9d1a",
-    "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-    "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-    "source": "TechCrunch",
+    "id": "de1dadeb2983",
+    "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+    "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+    "source": "Ars Technica",
     "category": "科技",
-    "published": "2026-12-17T16:00:00.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/marathon-fusion-materials-research.jpeg?resize=1200,800"
+    "published": "2026-12-18T17:45:32.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg"
+  },
+  {
+    "id": "11a428557bbc",
+    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+    "source": "Ars Technica",
+    "category": "科技",
+    "published": "2026-12-18T17:23:52.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
+  },
+  {
+    "id": "4519756e6941",
+    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "source": "Ars Technica",
+    "category": "科技",
+    "published": "2026-12-18T17:00:22.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg"
+  },
+  {
+    "id": "feb5aca8ea8a",
+    "title": "Edible  battery noodles  used to power implants",
+    "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+    "source": "Ars Technica",
+    "category": "科技",
+    "published": "2026-12-18T17:00:17.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg"
+  },
+  {
+    "id": "d9d73cc88c1d",
+    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "source": "Ars Technica",
+    "category": "科技",
+    "published": "2026-12-18T16:33:45.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+  },
+  {
+    "id": "83559b2833db",
+    "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+    "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+    "source": "Ars Technica",
+    "category": "科技",
+    "published": "2026-12-18T15:47:52.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg"
   },
   {
     "id": "1f1df490041e",
@@ -484,78 +556,6 @@
     "category": "科技",
     "published": "2026-12-17T12:15:24.000Z",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg"
-  },
-  {
-    "id": "f62ea371685e",
-    "title": "Open models had a moment this year: Here&#039;s what you need to know about them.",
-    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-17T12:00:05.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
-  },
-  {
-    "id": "e718ea7dcffd",
-    "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-    "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-16T19:46:55.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg"
-  },
-  {
-    "id": "8417003beae5",
-    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley&#039;s AI tools",
-    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-16T18:47:34.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg"
-  },
-  {
-    "id": "5e39dcf1fb05",
-    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-16T17:49:10.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
-  },
-  {
-    "id": "6bbab56b74c2",
-    "title": "China says Donald Trump and Xi Jinping agreed to  cooperate  on chips",
-    "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-16T15:14:56.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg"
-  },
-  {
-    "id": "088e1189e35f",
-    "title": "Everyone&#039;s pivoting to military space—except this deep space startup",
-    "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-16T14:43:16.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg"
-  },
-  {
-    "id": "58ac13bfbd14",
-    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-16T12:15:53.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
-  },
-  {
-    "id": "ed2928faeb79",
-    "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-    "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-15T23:33:33.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg"
   },
   {
     "id": "23fb421cf033",
@@ -738,6 +738,33 @@
     "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
   },
   {
+    "id": "43416c6102e8",
+    "title": "机器学习的第二课——神经网络（第二篇） - 鸢尾花的花语",
+    "url": "https://www.cnblogs.com/iris-water/p/24006465",
+    "source": "博客园",
+    "category": "开发",
+    "published": "2026-12-18T16:36:00.000Z",
+    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
+  },
+  {
+    "id": "efc3629ee42e",
+    "title": "20261218-PlatON LAT 代币增发事件：链级别的记账漏洞 - ACai_sec",
+    "url": "https://www.cnblogs.com/ACaiGarden/p/24017374",
+    "source": "博客园",
+    "category": "开发",
+    "published": "2026-12-18T16:11:00.000Z",
+    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
+  },
+  {
+    "id": "a2590cf020f2",
+    "title": "题解：P18199 [ICPC 2026 Yokohama R] Rainbow Items - Super_lollipop",
+    "url": "https://www.cnblogs.com/Superlollipop/p/24017164",
+    "source": "博客园",
+    "category": "开发",
+    "published": "2026-12-18T15:05:00.000Z",
+    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
+  },
+  {
     "id": "d1a3f3d40a87",
     "title": "mysql按照条件查询-聚合函数和分组查询 - 何人陪我共长生",
     "url": "https://www.cnblogs.com/ishoulgodo/p/24017025",
@@ -889,33 +916,6 @@
     "category": "开发",
     "published": "2026-12-17T14:30:00.000Z",
     "image": "https://img2024.cnblogs.com/blog/3791643/202612/3791643-20261217214836810-917186050.png"
-  },
-  {
-    "id": "1986a099805a",
-    "title": "周期性的代码治理：敏捷开发中 LLM 辅助优化与局部重构的工程学研究 - 冷豪",
-    "url": "https://www.cnblogs.com/learnhow/p/24006279",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-17T12:48:00.000Z",
-    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
-  },
-  {
-    "id": "0448b3f11ff5",
-    "title": "AI 智能体开发从零到企业实战（第 03 篇）：大语言模型 LLM 的基本工作原理——从训练数据到模型生成回答 - 佛祖让我来巡山",
-    "url": "https://www.cnblogs.com/sun-10387834/p/23979818",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-17T12:42:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/1465907/202612/1465907-20261215151525563-1436907830.png"
-  },
-  {
-    "id": "240f513b8986",
-    "title": "【轻量化复刻大模型 / π0.5】（11）Motus 中 Mixture‑of‑Transformers (MoT) 解析 - 罗西的思考",
-    "url": "https://www.cnblogs.com/rossiXYZ/p/23831432",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-17T12:21:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/1850883/202611/1850883-20261130215603351-1089621181.png"
   },
   {
     "id": "2d71563104bc",
