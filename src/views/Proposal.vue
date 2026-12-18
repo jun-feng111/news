@@ -43,6 +43,8 @@
       </button>
     </div>
 
+    <PptStyleBar />
+
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <!-- 表单 -->
       <div class="lg:col-span-5">
@@ -104,6 +106,8 @@ import { computed, ref } from 'vue'
 import DocStudio from '../components/DocStudio.vue'
 import { pptTemplates, getTemplate } from '../data/ppt-templates/index.js'
 import { resolvedPages, pageSummary, LAYOUT_LABELS } from '../pptx/template.js'
+import PptStyleBar from '../components/PptStyleBar.vue'
+import { pptStyleOptions } from '../pptx/template-style.js'
 
 const mode = ref('doc')
 const templates = pptTemplates
@@ -161,7 +165,7 @@ const onExport = async () => {
   try {
     // 动态加载 pptxgenjs，仅在真正导出时使用
     const { exportPptx } = await import('../pptx/build.js')
-    const res = await exportPptx(template.value, values.value)
+    const res = await exportPptx(template.value, values.value, pptStyleOptions())
     status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页），请查看浏览器下载。`
   } catch (e) {
     console.error('[proposal] export failed', e)

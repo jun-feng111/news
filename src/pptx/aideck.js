@@ -371,6 +371,25 @@ export function sanitizeOutline(raw, opts = {}) {
   }
 
   if (!sections.length) throw new Error('AI 返回的大纲没有可用页面，请重试或改用本地模板大纲')
+
+  // 同一章节内基础标题相同的多页表格，统一页码为（1/n）…（n/n），避免 AI 自带页码错乱或漏标
+  const tableGroups = new Map()
+  for (const sec of sections) {
+    for (const p of sec.pages) {
+      if (p.layout !== 'table') continue
+      const base = p.title.replace(/[（(]\s*\d+\s*\/\s*\d+\s*[）)]\s*$/, '').trim() || p.title
+      const key = `${sec.title}||${base}`
+      if (!tableGroups.has(key)) tableGroups.set(key, [])
+      tableGroups.get(key).push({ page: p, base })
+    }
+  }
+  for (const group of tableGroups.values()) {
+    if (group.length < 2) continue
+    group.forEach(({ page, base }, i) => {
+      page.title = `${base}（${i + 1}/${group.length}）`
+    })
+  }
+
   return { __validated: true, tagline: str(obj.tagline, 30), sections }
 }
 
@@ -384,7 +403,7 @@ export function outlineStats(outline) {
 
 // ============ 大纲 + 素材 -> PPT 模板 ============
 
-function makeCover(analysis, outline) {
+function makeCover(analysis, outline, options = {}) {
   const meta = analysis.meta || {}
   const values = deriveValues(analysis)
   const preset = DOMAIN_PRESETS[meta.domainId] || DOMAIN_PRESETS.street
@@ -405,6 +424,8 @@ function makeCover(analysis, outline) {
     subtitle: (outline && outline.tagline) || fallbackSub || location || '',
     highlights: highlights.slice(0, 4),
     meta: [company, author, date],
+    bgImage: options.coverBg || '',
+    bgColor: options.coverBgColor || '',
   }
 }
 
@@ -452,7 +473,7 @@ export function buildAiDeck(analysis = {}, options = {}, rawOutline) {
   const mapPoints = (mapOpt.points || analysis.points || []).map((p, i) => (typeof p === 'string' ? { no: i + 1, name: p } : p))
   const routeNote = mapOpt.routeNote || `${clientName || '项目'}点位与路线为方案阶段示意，最终以现场踏勘与实测为准。`
 
-  const pages = [makeCover(analysis, outline)]
+  const pages = [makeCover(analysis, outline, options)]
   const body = []
   let sectionNo = 0
   let imgIdx = 0
@@ -542,7 +563,14 @@ export function buildAiDeck(analysis = {}, options = {}, rawOutline) {
   const chapters = body.filter((p) => p.layout === 'section').map((p, i) => ({ no: p.no || pad2(i + 1), title: p.title, desc: p.subtitle || '' }))
   pages.push({ layout: 'toc', title: '目录', lead: `${projectName} · 方案汇报大纲`, items: chapters })
   pages.push(...body)
-  pages.push({ layout: 'closing', title: '感谢聆听', subtitle: `${projectName} · 欢迎交流指正`, company })
+  pages.push({
+    layout: 'closing',
+    title: '感谢聆听',
+    subtitle: `${projectName} · 欢迎交流指正`,
+    company,
+    bgImage: options.coverBg || '',
+    bgColor: options.coverBgColor || '',
+  })
 
   return {
     id: 'generated',
@@ -552,7 +580,7 @@ export function buildAiDeck(analysis = {}, options = {}, rawOutline) {
     sourceLabel: `来源：${meta.fileName || '需求文档'} · AI 辅助`,
     generated: true,
     aiGenerated: true,
-    theme: {},
+    theme: options.templateTheme || {},
     fields: [],
     pages,
     values,
@@ -589,7 +617,11 @@ export async function aiAnalyzeDocument(rawText, opts = {}) {
 /** AI 生成逐页大纲（需结合分析结果与图片素材） */
 export async function aiGenerateOutline(analysis, opts = {}) {
   const images = opts.images || []
-  const messages = buildOutlineMessages(analysis, { images, hasMap: true })
+  const messages = buildOutlineMessages(analysis, {
+    images,
+    hasMap: true,
+    templateOutline: opts.templateOutline || [],
+  })
   const res = await aiChat({
     model: opts.model,
     messages,

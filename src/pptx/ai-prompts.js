@@ -42,7 +42,7 @@ export function buildAnalysisMessages(docText) {
 约束：
 - painPoints 3-4 条，只来自文档现状；goals 3-4 条，来自文档目标或合理提炼。
 - params 的 key 只能从以下选：dailyArea 作业面积、roadLength 覆盖里程、fleetSize 部署数量、servicePeriod 服务期限、budget 预算金额、staffCount 现有人工、runsPerDay 每日趟数、hoursPerDay 每日作业时长。value 必须保留单位；同一 key 只出现一次。
-- points 没有明确点位时给空数组 []；highlights 给 2-4 个。
+- points 没有明确点位时给空数组 []；原文用“包括/涵盖/分别为/重点区域有”等列举的点位，必须逐个拆成独立条目、按原文顺序全部保留（最多 8 个，不得合并或省略，如“东门、西门、A座、B座”应输出 4 条）；highlights 给 2-4 个。
 - 不要输出需求之外的虚构案例、报价。
 <文档>
 ${clipDocument(docText)}
@@ -93,6 +93,10 @@ export function buildOutlineMessages(analysis, opts = {}) {
   const imgInfo = hasImages
     ? `已上传图片 ${images.length} 张（按上传顺序，系统会自动排入 gallery/imageText 页面）：\n${imgLines}`
     : '未上传图片。'
+  const tplOutline = (opts.templateOutline || []).filter(Boolean).slice(0, 12)
+  const tplInfo = tplOutline.length
+    ? `\n【用户模板页序参考】${tplOutline.join(' → ')}\n（仅借鉴其章节组织与叙事节奏，正文内容必须按本次客户需求重新组织，不要照抄模板标题）`
+    : ''
 
   const user = `请为以下项目设计 PPT 正文大纲 JSON，结构：
 {"tagline":"一句话方案定位（不超过24字）","sections":[{"title":"章节名","subtitle":"章节导语（不超过32字）","pages":[页面对象...]}]}
@@ -101,7 +105,7 @@ export function buildOutlineMessages(analysis, opts = {}) {
 ${JSON.stringify(compactAnalysis(analysis), null, 1)}
 【素材情况】
 ${imgInfo}
-点位地图：系统自动生成，共 ${(analysis.points || []).length || 0} 个点位：${(analysis.points || []).join('、') || '项目片区'}
+点位地图：系统自动生成，共 ${(analysis.points || []).length || 0} 个点位：${(analysis.points || []).join('、') || '项目片区'}${tplInfo}
 【全局要求】
 1. 章节 3-4 个，遵循「需求理解 → 总体方案 → 实施与保障」的售前逻辑；章节标题可结合项目特点专业化命名（如“需求理解与建设目标”“总体方案设计”“实施计划与服务保障”）。
 2. 正文页总数 15-18 页，各章节页数均衡，不要重复或凑页。
