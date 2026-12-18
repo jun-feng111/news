@@ -227,21 +227,55 @@ export function createAiHandler(options = {}) {
         }
         const maxTokens = Math.max(64, Math.min(Number(body.max_tokens) || 4096, 12000))
         const temperature = typeof body.temperature === 'number' ? Math.max(0, Math.min(body.temperature, 1.2)) : 0.2
-        const payload = {
+        const basePayload = {
           model,
           messages: messages.map((m) => ({ role: m.role, content: String(m.content) })),
           max_tokens: maxTokens,
           temperature,
           stream: false,
-          thinking: { type: body.thinking === true ? 'enabled' : 'disabled' },
         }
-        if (body.json) payload.response_format = { type: 'json_object' }
+        if (body.thinking === true) basePayload.thinking = { type: 'enabled' }
+        if (body.json) basePayload.response_format = { type: 'json_object' }
 
-        const data = await upstream('/chat/completions', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        })
+        // 不同模型对 thinking / response_format 的支持不一致：先按最优参数请求，被上游拒绝时逐项降级重试
+        const attempts = []
+        if (body.thinking === true) {
+          attempts.push(basePayload)
+        } else {
+          attempts.push({ ...basePayload, thinking: { type: 'disabled' } })
+          attempts.push(basePayload)
+        }
+        if (body.json) attempts.push({ ...basePayload, response_format: undefined })
+
+        let data = null
+        let lastErr = null
+        let idx = 0
+        while (idx < attempts.length) {
+          const payload = { ...attempts[idx++] }
+          if (payload.response_format === undefined) delete payload.response_format
+          try {
+            data = await upstream('/chat/completions', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload),
+            })
+            lastErr = null
+            break
+          } catch (e) {
+            lastErr = e
+            // 仅 400/422 参数类错误才降级重试；鉴权、额度、超时等直接抛出
+            if (!(e.status === 400 || e.status === 422)) throw e
+            const msg = String(e.message || '')
+            if (/temperature/i.test(msg) && payload.temperature !== 1) {
+              // 个别模型（如 Kimi 系列）只接受 temperature=1
+              attempts.push({ ...payload, temperature: 1 })
+              continue
+            }
+            const paramIssue = /thinking|response_format|json|reasoning|parameter|invalid|rejected|request/i.test(msg)
+            if (!paramIssue) throw e
+          }
+        }
+        if (lastErr) throw lastErr
         const choice = data?.choices?.[0]
         if (!choice?.message) {
           sendJson(res, 502, { ok: false, error: '模型未返回有效内容' }, cors.origin)
