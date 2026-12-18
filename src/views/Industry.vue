@@ -7,6 +7,7 @@
         围绕 {{ profile.company }} 的两条业务线，把“政策 → 场景 → 客户关注点 → 售前动作”串成一条线。
         文中公司数据均为公开口径，实际项目请以招标文件、检测报告与合同边界为准。
       </p>
+      <router-link to="/proposal" class="source-link" style="display: inline-block; margin-top: 12px">📑 去「方案工坊」按模板生成方案 PPT →</router-link>
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-8">

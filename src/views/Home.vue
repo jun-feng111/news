@@ -6,15 +6,21 @@
       <div class="flex flex-wrap items-center gap-3">
         <router-link to="/industry" class="cta primary">🏥 行业适配分析</router-link>
         <router-link to="/policy-daily" class="cta">📜 今日政策日报</router-link>
+        <router-link to="/proposal" class="cta">📑 方案工坊</router-link>
         <span class="text-xs" style="color: var(--text-muted)">{{ profile.company }}</span>
       </div>
     </section>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 mb-8">
       <router-link to="/industry" class="card-base p-5 quick-card">
         <div class="text-2xl mb-2">🎯</div>
         <div class="text-base font-bold mb-1" style="color: var(--text-primary)">售前方案能力</div>
         <div class="text-xs" style="color: var(--text-secondary)">需求诊断 → 场景设计 → 技术答疑 → 标书支撑</div>
+      </router-link>
+      <router-link to="/proposal" class="card-base p-5 quick-card">
+        <div class="text-2xl mb-2">📑</div>
+        <div class="text-base font-bold mb-1" style="color: var(--text-primary)">方案工坊</div>
+        <div class="text-xs" style="color: var(--text-secondary)">选模板 · 填参数 · 导出可编辑 PPT</div>
       </router-link>
       <router-link to="/policy-daily" class="card-base p-5 quick-card">
         <div class="text-2xl mb-2">📜</div>

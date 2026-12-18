@@ -7,6 +7,7 @@ const routes = [
   { path: '/detail/:id', name: 'detail', component: () => import('../views/Detail.vue') },
   { path: '/industry', name: 'industry', component: () => import('../views/Industry.vue') },
   { path: '/policy-daily', name: 'policy-daily', component: () => import('../views/PolicyDaily.vue') },
+  { path: '/proposal', name: 'proposal', component: () => import('../views/Proposal.vue') },
   { path: '/settings', name: 'settings', component: () => import('../views/Settings.vue') },
 ]
 
