@@ -93,9 +93,9 @@ export function buildDeck(analysis = {}, options = {}) {
   // ---------- 封面 ----------
   const highlights = []
   const labelSeen = new Set()
-  for (const s of stats) {
+  for (const s of [...(analysis.highlights || []), ...stats]) {
     if (highlights.length >= 4) break
-    if (!s.value || labelSeen.has(s.label)) continue
+    if (!s.value || !s.label || labelSeen.has(s.label)) continue
     labelSeen.add(s.label)
     highlights.push({ value: s.value, label: s.label })
   }
@@ -256,6 +256,7 @@ export function buildDeck(analysis = {}, options = {}) {
     caption: mapOpt.caption || `${clientName || '项目'}· 点位与作业路线示意图`,
     points: mapPoints,
     routeNote,
+    note: routeNote,
   }
   body.push(mapPage)
 

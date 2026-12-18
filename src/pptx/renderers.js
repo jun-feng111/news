@@ -229,10 +229,11 @@ function renderTimeline(pptx, slide, page, ctx) {
   }
   steps.forEach((s, i) => {
     const cx = MX + i * colW + colW / 2
+    const dense = n >= 5
     slide.addShape(pptx.ShapeType.ellipse, { x: cx - 0.29, y: cy - 0.29, w: 0.58, h: 0.58, fill: { color: i === 0 ? t.primary : t.sky }, line: { color: i === 0 ? t.primary : t.sky } })
     text(slide, s.no || String(i + 1).padStart(2, '0'), { x: cx - 0.29, y: cy - 0.29, w: 0.58, h: 0.58, fontSize: 12.5, bold: true, color: t.white, align: 'center', valign: 'middle' })
-    text(slide, s.title, { x: cx - colW / 2 + 0.05, y: cy + 0.42, w: colW - 0.1, h: 0.36, fontSize: n >= 6 ? 12 : 13.5, bold: true, color: t.ink, align: 'center', valign: 'top', fit: 'shrink' })
-    if (s.desc) text(slide, s.desc, { x: cx - colW / 2 + 0.08, y: cy + 0.8, w: colW - 0.16, h: 1.15, fontSize: n >= 6 ? 9 : 9.8, color: t.body, align: 'center', valign: 'top', lineSpacingMultiple: 1.15 })
+    text(slide, s.title, { x: cx - colW / 2 + 0.05, y: cy + 0.4, w: colW - 0.1, h: dense ? 0.58 : 0.38, fontSize: dense ? 11.5 : 13.5, bold: true, color: t.ink, align: 'center', valign: 'top', fit: 'shrink', lineSpacingMultiple: 1.05 })
+    if (s.desc) text(slide, s.desc, { x: cx - colW / 2 + 0.08, y: cy + (dense ? 1.0 : 0.8), w: colW - 0.16, h: dense ? 1.0 : 1.15, fontSize: dense ? 8.8 : 9.8, color: t.body, align: 'center', valign: 'top', lineSpacingMultiple: 1.15 })
   })
   if (page.note) text(slide, page.note, { x: MX, y: 4.82, w: CW, h: 0.28, fontSize: 9.3, color: t.muted, valign: 'middle', fit: 'shrink' })
 }
