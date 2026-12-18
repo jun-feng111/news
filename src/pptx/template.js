@@ -13,6 +13,10 @@ export const LAYOUT_LABELS = {
   compare: '对比',
   timeline: '流程',
   cases: '案例',
+  imageText: '图文',
+  imageLeft: '图文',
+  gallery: '图集',
+  map: '点位示意',
   closing: '结尾',
 }
 
@@ -78,6 +82,13 @@ export function pageSummary(page) {
       return (page.steps || []).map((s) => s.title).join(' → ')
     case 'cases':
       return (page.items || []).map((i) => i.name).join(' · ')
+    case 'imageText':
+    case 'imageLeft':
+      return [...(page.items || []).map((i) => (typeof i === 'string' ? i : i.title)), page.caption || ''].filter(Boolean).join(' · ')
+    case 'gallery':
+      return (page.images || []).map((i) => i.caption || '图片').join(' · ')
+    case 'map':
+      return `点位 ${(page.points || []).length} 个${page.caption ? ` · ${page.caption}` : ''}`
     case 'closing':
       return page.subtitle || ''
     default:

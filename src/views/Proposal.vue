@@ -2,13 +2,25 @@
   <div class="max-w-8xl mx-auto px-6 py-8">
     <section class="hero card-base p-8 mb-8">
       <div class="section-tag">方案工坊</div>
-      <h1 class="text-2xl md:text-3xl font-bold mt-3 mb-3" style="color: var(--text-primary)">把参考方案固化成模板，改几个参数就能导出 PPT</h1>
+      <h1 class="text-2xl md:text-3xl font-bold mt-3 mb-3" style="color: var(--text-primary)">
+        {{ mode === 'doc' ? '导入需求文档，自动梳理逻辑并生成完整售前方案 PPT' : '把参考方案固化成模板，改几个参数就能导出 PPT' }}
+      </h1>
       <p class="text-sm leading-relaxed max-w-3xl" style="color: var(--text-secondary)">
-        选择一套模板，填写客户名称与关键参数，右侧实时看到整份 PPT 的大纲，点击导出即可得到可继续编辑的 .pptx。
-        生成过程完全在本机浏览器完成，方案内容与客户信息不会上传。
+        {{
+          mode === 'doc'
+            ? '上传 Word 或粘贴客户需求、参数说明，自动提取需求要点、关键参数、痛点与目标，重构为「需求理解 → 总体方案 → 实施与保障」大纲；再配上现场照片和点位地图示意图，一键导出排版完整的 .pptx。全程在本机浏览器完成，资料不上传。'
+            : '选择一套模板，填写客户名称与关键参数，右侧实时看到整份 PPT 的大纲，点击导出即可得到可继续编辑的 .pptx。生成过程完全在本机浏览器完成，方案内容与客户信息不会上传。'
+        }}
       </p>
+      <div class="mode-tabs mt-5">
+        <button class="mode-tab" :class="{ active: mode === 'doc' }" @click="mode = 'doc'">📄 文档智能生成</button>
+        <button class="mode-tab" :class="{ active: mode === 'template' }" @click="mode = 'template'">🗂 模板直出（原功能）</button>
+      </div>
     </section>
 
+    <DocStudio v-show="mode === 'doc'" />
+
+    <template v-if="mode === 'template'">
     <div class="mb-3">
       <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">1. 选模板</h2>
       <p class="text-xs" style="color: var(--text-secondary)">模板提炼自真实参考方案，页序、版式与话术已固定，后续写方案只需填内容</p>
@@ -83,14 +95,17 @@
         </div>
       </div>
     </div>
+    </template>
   </div>
 </template>
 
 <script setup>
 import { computed, ref } from 'vue'
+import DocStudio from '../components/DocStudio.vue'
 import { pptTemplates, getTemplate } from '../data/ppt-templates/index.js'
 import { resolvedPages, pageSummary, LAYOUT_LABELS } from '../pptx/template.js'
 
+const mode = ref('doc')
 const templates = pptTemplates
 const activeId = ref(templates[0].id)
 const template = computed(() => getTemplate(activeId.value))
@@ -173,6 +188,33 @@ resetValues()
   background: rgba(91, 141, 239, 0.1);
   padding: 4px 10px;
   border-radius: 999px;
+}
+.mode-tabs {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+}
+.mode-tab {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 9px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.mode-tab:hover {
+  color: var(--text-primary);
+}
+.mode-tab.active {
+  color: #fff;
+  background: var(--gradient-1);
+  box-shadow: 0 4px 14px rgba(91, 141, 239, 0.25);
 }
 .tpl-card {
   display: block;

@@ -72,7 +72,9 @@ function renderCover(pptx, slide, page, ctx) {
   box(pptx, slide, 0.86, 1.12, 0.06, 0.72, t.sky)
 
   if (page.tag) text(slide, page.tag, { x: 1.06, y: 1.02, w: 7.6, h: 0.32, fontSize: 12.5, bold: true, color: t.sky, valign: 'middle', fit: 'shrink' })
-  text(slide, page.title, { x: 1.06, y: 1.38, w: 7.9, h: 1.32, fontSize: 32, bold: true, color: t.white, valign: 'middle', lineSpacingMultiple: 1.08, fit: 'shrink' })
+  const titleLen = String(page.title || '').length
+  const titleFs = titleLen > 26 ? 21 : titleLen > 20 ? 24 : titleLen > 14 ? 28 : 32
+  text(slide, page.title, { x: 1.06, y: 1.38, w: 7.95, h: 1.32, fontSize: titleFs, bold: true, color: t.white, valign: 'middle', lineSpacingMultiple: 1.08, fit: 'shrink' })
   if (page.subtitle) text(slide, page.subtitle, { x: 1.06, y: 2.78, w: 7.9, h: 0.42, fontSize: 15, color: 'BFD4E6', valign: 'middle', fit: 'shrink' })
 
   const hs = (page.highlights || []).slice(0, 4)
@@ -304,6 +306,143 @@ function renderCases(pptx, slide, page, ctx) {
   if (page.note) text(slide, page.note, { x: MX, y: 4.82, w: CW, h: 0.28, fontSize: 9.3, color: t.muted, valign: 'middle', fit: 'shrink' })
 }
 
+function addPhoto(pptx, slide, dataUrl, x, y, w, h, opts = {}) {
+  if (!dataUrl) return false
+  const t = opts.theme || DEFAULT_THEME
+  box(pptx, slide, x, y, w, h, t.white, { lineColor: opts.lineColor || t.line, lineWidth: 1 })
+  const pad = opts.pad === undefined ? 0.045 : opts.pad
+  const fit = opts.fit === 'contain' ? 'contain' : 'cover'
+  try {
+    slide.addImage({
+      data: dataUrl,
+      x: x + pad,
+      y: y + pad,
+      w: w - pad * 2,
+      h: h - pad * 2,
+      sizing: { type: fit, w: w - pad * 2, h: h - pad * 2 },
+    })
+    return true
+  } catch {
+    return false
+  }
+}
+
+function imageTextLayout(pptx, slide, page, ctx, side) {
+  const t = ctx.theme
+  drawBase(pptx, slide, page, ctx)
+  const items = (page.items || []).map((it) => (typeof it === 'string' ? { title: it, desc: '' } : it)).slice(0, 5)
+  const hasImg = !!page.image
+  const top = page.lead ? 1.66 : 1.36
+  const bottom = page.note ? 4.72 : 5.02
+  const imgW = hasImg ? 3.95 : 0
+  const gap = hasImg ? 0.34 : 0
+  const textW = hasImg ? CW - imgW - gap : CW
+  const textX = side === 'left' && hasImg ? MX + imgW + gap : MX
+  const imgX = side === 'left' ? MX : MX + CW - imgW
+  const availH = bottom - top
+
+  if (items.length) {
+    const rowH = Math.min(availH / items.length, 1.02)
+    const fs = items.length >= 5 ? 13 : 14.5
+    const ds = items.length >= 5 ? 9.6 : 10.5
+    items.forEach((it, i) => {
+      const y = top + i * rowH
+      box(pptx, slide, textX + 0.02, y + 0.08, 0.055, it.desc ? 0.42 : 0.26, i % 2 ? t.cyan : t.sky)
+      text(slide, it.title, { x: textX + 0.24, y, w: textW - 0.24, h: 0.32, fontSize: fs, bold: true, color: t.ink, valign: 'top', fit: 'shrink' })
+      if (it.desc) {
+        text(slide, it.desc, { x: textX + 0.24, y: y + 0.32, w: textW - 0.24, h: rowH - 0.38, fontSize: ds, color: t.body, valign: 'top', lineSpacingMultiple: 1.18 })
+      }
+    })
+  }
+
+  if (hasImg) {
+    const capH = page.caption ? 0.32 : 0
+    const ih = Math.min(availH - capH, 2.95)
+    addPhoto(pptx, slide, page.image, imgX, top, imgW, ih, { theme: t })
+    if (page.caption) {
+      text(slide, page.caption, { x: imgX, y: top + ih + 0.07, w: imgW, h: 0.24, fontSize: 9, color: t.muted, align: 'center', valign: 'middle', fit: 'shrink' })
+    }
+  }
+  if (page.note) text(slide, page.note, { x: MX, y: 4.82, w: CW, h: 0.28, fontSize: 9.3, color: t.muted, valign: 'middle', fit: 'shrink' })
+}
+
+function renderImageRight(pptx, slide, page, ctx) {
+  imageTextLayout(pptx, slide, page, ctx, 'right')
+}
+
+function renderImageLeft(pptx, slide, page, ctx) {
+  imageTextLayout(pptx, slide, page, ctx, 'left')
+}
+
+function renderGallery(pptx, slide, page, ctx) {
+  const t = ctx.theme
+  drawBase(pptx, slide, page, ctx)
+  const imgs = (page.images || []).filter((im) => im && im.dataUrl).slice(0, 6)
+  const n = imgs.length
+  if (!n) return
+  const rows = n <= 3 ? 1 : 2
+  const cols = Math.ceil(n / rows)
+  const gap = 0.2
+  const top0 = page.lead ? 1.66 : 1.38
+  const bottom = page.note ? 4.72 : 5.0
+  const w = (CW - gap * (cols - 1)) / cols
+  // 单行时按 4:3 控制图片高度并垂直居中，避免 3 列图片被裁成竖条
+  const h = rows === 1 ? Math.min(bottom - top0, w * 0.75 + 0.3) : (bottom - top0 - gap) / 2
+  const top = rows === 1 ? top0 + Math.max(0, (bottom - top0 - h) / 2) : top0
+  imgs.forEach((im, i) => {
+    const r = Math.floor(i / cols)
+    const c = i % cols
+    const x = MX + c * (w + gap)
+    const y = top + r * (h + gap)
+    const capH = im.caption ? 0.3 : 0
+    addPhoto(pptx, slide, im.dataUrl, x, y, w, h - capH, { theme: t })
+    if (im.caption) {
+      text(slide, im.caption, { x: x + 0.04, y: y + h - capH + 0.02, w: w - 0.08, h: capH - 0.02, fontSize: 9.5, color: t.body, align: 'center', valign: 'middle', fit: 'shrink' })
+    }
+  })
+  if (page.note) text(slide, page.note, { x: MX, y: 4.82, w: CW, h: 0.28, fontSize: 9.3, color: t.muted, valign: 'middle', fit: 'shrink' })
+}
+
+function renderMap(pptx, slide, page, ctx) {
+  const t = ctx.theme
+  drawBase(pptx, slide, page, ctx)
+  const top = page.lead ? 1.68 : 1.38
+  const bottom = 4.98
+  const hasImg = !!page.image
+  const imgW = hasImg ? 5.5 : 0
+  const panelX = MX + (hasImg ? imgW + 0.28 : 0)
+  const panelW = hasImg ? CW - imgW - 0.28 : CW
+
+  if (hasImg) {
+    const ih = bottom - top - (page.caption ? 0.3 : 0)
+    addPhoto(pptx, slide, page.image, MX, top, imgW, ih, { theme: t, fit: 'contain', pad: 0.05 })
+    if (page.caption) {
+      text(slide, page.caption, { x: MX, y: top + ih + 0.06, w: imgW, h: 0.24, fontSize: 9, color: t.muted, align: 'center', valign: 'middle', fit: 'shrink' })
+    }
+  }
+
+  const points = (page.points || []).slice(0, 8)
+  box(pptx, slide, panelX, top, panelW, bottom - top, t.softAlt, { round: true, radius: 0.08, lineColor: t.line })
+  const px = panelX + 0.22
+  const pw = panelW - 0.44
+  text(slide, page.panelTitle || '点位与路线说明', { x: px, y: top + 0.18, w: pw, h: 0.3, fontSize: 12.5, bold: true, color: t.primary, valign: 'middle', fit: 'shrink' })
+  const listTop = top + 0.56
+  const listBottom = bottom - 0.66
+  if (points.length) {
+    const rowH = Math.min((listBottom - listTop) / points.length, 0.44)
+    points.forEach((p, i) => {
+      const y = listTop + i * rowH
+      slide.addShape(pptx.ShapeType.ellipse, { x: px, y: y + (rowH - 0.25) / 2, w: 0.25, h: 0.25, fill: { color: i === 0 ? t.primary : t.sky }, line: { color: i === 0 ? t.primary : t.sky } })
+      text(slide, String(i + 1), { x: px, y: y + (rowH - 0.25) / 2, w: 0.25, h: 0.25, fontSize: 8, bold: true, color: t.white, align: 'center', valign: 'middle' })
+      text(slide, p.name || p, { x: px + 0.34, y, w: pw - 0.34, h: rowH, fontSize: points.length >= 7 ? 9.6 : 10.5, color: t.ink, valign: 'middle', fit: 'shrink' })
+    })
+  }
+  if (page.note) {
+    box(pptx, slide, px, bottom - 0.56, pw, 0.012, t.line)
+    text(slide, page.note, { x: px, y: bottom - 0.5, w: pw, h: 0.4, fontSize: 8.4, color: t.muted, valign: 'top', lineSpacingMultiple: 1.15 })
+  }
+}
+
 function renderClosing(pptx, slide, page, ctx) {
   const t = ctx.theme
   slide.background = { color: t.navy }
@@ -326,6 +465,10 @@ const RENDERERS = {
   timeline: renderTimeline,
   table: renderTable,
   cases: renderCases,
+  imageText: renderImageRight,
+  imageLeft: renderImageLeft,
+  gallery: renderGallery,
+  map: renderMap,
   closing: renderClosing,
 }
 
