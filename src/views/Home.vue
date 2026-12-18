@@ -1,9 +1,38 @@
 <template>
   <div class="max-w-8xl mx-auto px-6 py-8">
-    <div class="flex items-end justify-between mb-8">
+    <section class="hero card-base p-8 mb-8">
+      <div class="section-tag">{{ profile.role }} · {{ profile.location }}</div>
+      <h1 class="text-3xl md:text-4xl font-bold mt-4 mb-3" style="color: var(--text-primary)">{{ profile.tagline }}</h1>
+      <p class="text-sm md:text-base leading-relaxed max-w-3xl mb-5" style="color: var(--text-secondary)">{{ profile.intro }}</p>
+      <div class="flex flex-wrap items-center gap-3">
+        <router-link to="/industry" class="cta primary">🏥 行业适配分析</router-link>
+        <router-link to="/policy-daily" class="cta">📜 今日政策日报</router-link>
+        <span class="text-xs" style="color: var(--text-muted)">{{ profile.company }}</span>
+      </div>
+    </section>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+      <router-link to="/industry" class="card-base p-5 quick-card">
+        <div class="text-2xl mb-2">🎯</div>
+        <div class="text-base font-bold mb-1" style="color: var(--text-primary)">售前方案能力</div>
+        <div class="text-xs" style="color: var(--text-secondary)">需求诊断 → 场景设计 → 技术答疑 → 标书支撑</div>
+      </router-link>
+      <router-link to="/policy-daily" class="card-base p-5 quick-card">
+        <div class="text-2xl mb-2">📜</div>
+        <div class="text-base font-bold mb-1" style="color: var(--text-primary)">每日政策情报</div>
+        <div class="text-xs" style="color: var(--text-secondary)">国家级 · 医疗机器人 · 无人环卫 · 广东地方</div>
+      </router-link>
+      <router-link to="/articles" class="card-base p-5 quick-card">
+        <div class="text-2xl mb-2">📰</div>
+        <div class="text-base font-bold mb-1" style="color: var(--text-primary)">行业资讯流</div>
+        <div class="text-xs" style="color: var(--text-secondary)">今日政策 {{ policyCount }} 条 · 全部资讯 {{ articles.length }} 篇</div>
+      </router-link>
+    </div>
+
+    <div class="flex items-end justify-between mb-6">
       <div>
-        <h1 class="text-3xl font-bold mb-1" style="color: var(--text-primary)">{{ t('home.title') }}</h1>
-        <p class="text-sm" style="color: var(--text-secondary)">{{ dateStr }}</p>
+        <h2 class="text-2xl font-bold mb-1" style="color: var(--text-primary)">今日情报精选</h2>
+        <p class="text-sm" style="color: var(--text-secondary)">{{ dateStr }} · 自动采集与筛选</p>
       </div>
     </div>
 
@@ -41,11 +70,11 @@
         </div>
         <div>
           <TopList :items="topArticles" />
-          <router-link to="/skills" class="skills-btn card-base mt-4 p-4 flex items-center gap-3">
-            <span class="text-2xl">🛠️</span>
+          <router-link to="/policy-daily" class="card-base mt-4 p-4 flex items-center gap-3">
+            <span class="text-2xl">📜</span>
             <div>
-              <div class="text-sm font-bold" style="color: var(--text-primary)">技能常识</div>
-              <div class="text-xs" style="color: var(--text-secondary)">Linux命令 · 技术栈对比</div>
+              <div class="text-sm font-bold" style="color: var(--text-primary)">今日政策日报</div>
+              <div class="text-xs" style="color: var(--text-secondary)">国家政策 · 医疗机器人 · 无人环卫</div>
             </div>
             <span class="ml-auto" style="color: var(--text-muted)">→</span>
           </router-link>
@@ -56,15 +85,17 @@
 </template>
 
 <script setup>
-import { onMounted, computed } from 'vue'
+import { onMounted, computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import HeroCard from '../components/HeroCard.vue'
 import ArticleCard from '../components/ArticleCard.vue'
 import TopList from '../components/TopList.vue'
 import { useArticles } from '../composables/useArticles'
+import { profile } from '../data/site-profile'
 
 const { t, locale } = useI18n()
 const { articles, topArticles, loading, loadData } = useArticles()
+const policyCount = ref(0)
 
 const dateStr = computed(() => new Date().toLocaleDateString(locale.value === 'zh' ? 'zh-CN' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' }))
 
@@ -78,5 +109,51 @@ const latestArticles = computed(() => {
     .slice(0, 8)
 })
 
-onMounted(() => loadData())
+const loadPolicyCount = async () => {
+  try {
+    const res = await fetch('./public/data/policy-daily.json')
+    if (!res.ok) return
+    const data = await res.json()
+    policyCount.value = (data.items || []).length
+  } catch {
+    policyCount.value = 0
+  }
+}
+
+onMounted(() => {
+  loadData()
+  loadPolicyCount()
+})
 </script>
+
+<style scoped>
+.hero {
+  background: linear-gradient(135deg, rgba(91, 141, 239, 0.08), rgba(167, 139, 250, 0.06));
+  border-color: var(--border-strong);
+}
+.section-tag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--accent-blue);
+  background: rgba(91, 141, 239, 0.1);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.cta {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 9px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  background: var(--bg-hover);
+}
+.cta.primary {
+  color: #fff;
+  border-color: transparent;
+  background: var(--gradient-1);
+}
+.cta:hover { transform: translateY(-1px); }
+.quick-card { display: block; }
+</style>

@@ -1,0 +1,44 @@
+name: Daily Policy Brief
+
+on:
+  schedule:
+    # 每天北京时间 08:30（UTC 00:30），与每小时资讯流程错开 30 分钟
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: daily-policy-brief
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  policy-daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Generate policy daily brief
+        run: node scripts/collect-policy-daily.js
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/policy-daily.json
+          if git diff --staged --quiet; then
+            echo "No policy changes to commit"
+            exit 0
+          fi
+          git commit -m "auto: daily policy brief $(date -u '+%Y-%m-%d')"
+          git pull --rebase origin HEAD || true
+          git push

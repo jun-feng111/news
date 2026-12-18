@@ -1,6 +1,6 @@
 export default {
   app: {
-    title: 'News Hub',
+    title: 'Presales Intel Hub',
   },
   nav: {
     home: 'Home',
@@ -39,7 +39,7 @@ export default {
     col_category: 'Category',
     col_url: 'RSS URL',
     data_update: 'Data Update',
-    update_desc: 'GitHub Actions auto-collects 4 times daily (2:00, 8:00, 14:00, 20:00 UTC).\nOr trigger manually in Actions tab.',
+    update_desc: 'GitHub Actions refreshes industry news hourly and generates a policy digest daily at 00:30 UTC (08:30 Beijing time).\nOr trigger manually in the Actions tab.',
     favorites_stat: 'Favorites',
     favorited_count: 'Favorited: {count} articles',
   },

@@ -2,7 +2,7 @@
   <header class="glass sticky top-0 z-50" style="border-bottom: 1px solid var(--border)">
     <div class="max-w-8xl mx-auto px-6 h-16 flex items-center justify-between">
       <router-link to="/" class="flex items-center gap-2.5 flex-shrink-0">
-        <span class="text-2xl">📰</span>
+        <span class="text-2xl">🎯</span>
         <span class="text-xl font-bold gradient-text">{{ t('app.title') }}</span>
       </router-link>
 
@@ -20,10 +20,8 @@
             </el-dropdown-menu>
           </template>
         </el-dropdown>
-        <router-link to="/skills" class="nav-link" :class="{ active: $route.name === 'skills' }">🛠️ 技能常识</router-link>
-        <router-link to="/jobs" class="nav-link" :class="{ active: $route.name === 'jobs' }">💼 求职</router-link>
-        <router-link to="/domestic-jobs" class="nav-link" :class="{ active: $route.name === 'domestic-jobs' }">🇨🇳 国内岗位</router-link>
-        <router-link to="/china-jobs" class="nav-link" :class="{ active: $route.name === 'china-jobs' }">📊 中国岗位分析</router-link>
+        <router-link to="/industry" class="nav-link" :class="{ active: $route.name === 'industry' }">🏥 行业分析</router-link>
+        <router-link to="/policy-daily" class="nav-link" :class="{ active: $route.name === 'policy-daily' }">📜 政策日报</router-link>
       </nav>
 
       <div class="flex items-center gap-3">

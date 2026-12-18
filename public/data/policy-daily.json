@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T02:18:34.010Z",
+  "total": 8,
+  "sources": [
+    {
+      "name": "中国政府网·最新政策",
+      "url": "https://www.gov.cn/zhengce/zuixin/ZUIXINZHENGCE.json"
+    },
+    {
+      "name": "中国政府网·政策解读",
+      "url": "https://www.gov.cn/zhengce/jiedu/ZCJD_QZ.json"
+    },
+    {
+      "name": "既有政策资讯（AI 流程）",
+      "url": "./public/data/articles-lite.json"
+    }
+  ],
+  "groups": {
+    "医疗与医院": [
+      {
+        "id": "policy-jj8ap9",
+        "title": "《基层卫生健康发展“十五五”规划》解读",
+        "url": "https://www.gov.cn/zhengce/202612/content_7089177.htm",
+        "source": "中国政府网·政策解读",
+        "published": "2026-12-16",
+        "group": "医疗与医院",
+        "note": "关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。",
+        "relevance": "行业相关"
+      },
+      {
+        "id": "policy-k76t6e",
+        "title": "《全国心理健康和精神卫生“十五五”规划》解读",
+        "url": "https://www.gov.cn/zhengce/202611/content_7087388.htm",
+        "source": "中国政府网·政策解读",
+        "published": "2026-11-26",
+        "group": "医疗与医院",
+        "note": "关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。",
+        "relevance": "行业相关"
+      },
+      {
+        "id": "policy-3lig6v",
+        "title": "疾控“十五五”规划这样共绘健康蓝图",
+        "url": "https://www.gov.cn/zhengce/202611/content_7087246.htm",
+        "source": "中国政府网·政策解读",
+        "published": "2026-11-24",
+        "group": "医疗与医院",
+        "note": "关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。",
+        "relevance": "行业相关"
+      },
+      {
+        "id": "policy-ouagnj",
+        "title": "《关于印发第六批鼓励研发申报儿童药品清单的通知》政策解读",
+        "url": "https://www.gov.cn/zhengce/202611/content_7087064.htm",
+        "source": "中国政府网·政策解读",
+        "published": "2026-11-23",
+        "group": "医疗与医院",
+        "note": "关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。",
+        "relevance": "行业相关"
+      }
+    ],
+    "机器人与人工智能": [],
+    "环卫与低速无人车": [],
+    "广东地方": [],
+    "国家级": [
+      {
+        "id": "policy-e6v0dr",
+        "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+        "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+        "source": "中国政府网·最新政策",
+        "published": "2026-12-15",
+        "group": "国家级",
+        "note": "关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。",
+        "relevance": "宏观政策"
+      },
+      {
+        "id": "policy-l9jv9p",
+        "title": "生产安全事故隐患排查治理条例",
+        "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+        "source": "中国政府网·最新政策",
+        "published": "2026-12-15",
+        "group": "国家级",
+        "note": "关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。",
+        "relevance": "宏观政策"
+      },
+      {
+        "id": "policy-no495s",
+        "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+        "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+        "source": "中国政府网·最新政策",
+        "published": "2026-12-02",
+        "group": "国家级",
+        "note": "关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。",
+        "relevance": "宏观政策"
+      },
+      {
+        "id": "policy-skkdki",
+        "title": "跨境赌博防治条例",
+        "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+        "source": "中国政府网·最新政策",
+        "published": "2026-11-30",
+        "group": "国家级",
+        "note": "关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。",
+        "relevance": "宏观政策"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "policy-jj8ap9",
+      "title": "《基层卫生健康发展“十五五”规划》解读",
+      "url": "https://www.gov.cn/zhengce/202612/content_7089177.htm",
+      "source": "中国政府网·政策解读",
+      "published": "2026-12-16",
+      "group": "医疗与医院",
+      "note": "关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。",
+      "relevance": "行业相关"
+    },
+    {
+      "id": "policy-k76t6e",
+      "title": "《全国心理健康和精神卫生“十五五”规划》解读",
+      "url": "https://www.gov.cn/zhengce/202611/content_7087388.htm",
+      "source": "中国政府网·政策解读",
+      "published": "2026-11-26",
+      "group": "医疗与医院",
+      "note": "关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。",
+      "relevance": "行业相关"
+    },
+    {
+      "id": "policy-3lig6v",
+      "title": "疾控“十五五”规划这样共绘健康蓝图",
+      "url": "https://www.gov.cn/zhengce/202611/content_7087246.htm",
+      "source": "中国政府网·政策解读",
+      "published": "2026-11-24",
+      "group": "医疗与医院",
+      "note": "关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。",
+      "relevance": "行业相关"
+    },
+    {
+      "id": "policy-ouagnj",
+      "title": "《关于印发第六批鼓励研发申报儿童药品清单的通知》政策解读",
+      "url": "https://www.gov.cn/zhengce/202611/content_7087064.htm",
+      "source": "中国政府网·政策解读",
+      "published": "2026-11-23",
+      "group": "医疗与医院",
+      "note": "关注院内物流、药房/手术室智能管理、智能医疗装备与数据安全的表述，可用于医疗线技术交流。",
+      "relevance": "行业相关"
+    },
+    {
+      "id": "policy-e6v0dr",
+      "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+      "source": "中国政府网·最新政策",
+      "published": "2026-12-15",
+      "group": "国家级",
+      "note": "关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。",
+      "relevance": "宏观政策"
+    },
+    {
+      "id": "policy-l9jv9p",
+      "title": "生产安全事故隐患排查治理条例",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+      "source": "中国政府网·最新政策",
+      "published": "2026-12-15",
+      "group": "国家级",
+      "note": "关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。",
+      "relevance": "宏观政策"
+    },
+    {
+      "id": "policy-no495s",
+      "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+      "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+      "source": "中国政府网·最新政策",
+      "published": "2026-12-02",
+      "group": "国家级",
+      "note": "关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。",
+      "relevance": "宏观政策"
+    },
+    {
+      "id": "policy-skkdki",
+      "title": "跨境赌博防治条例",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+      "source": "中国政府网·最新政策",
+      "published": "2026-11-30",
+      "group": "国家级",
+      "note": "关注智能装备、场景应用、政府采购与安全合规相关条款，作为方案政策依据储备。",
+      "relevance": "宏观政策"
+    }
+  ]
+}
