@@ -48,10 +48,16 @@ export function loadAiServerConfig(rootDir = process.cwd()) {
   const envLocal = parseEnvFile(path.join(rootDir, '.env.local'))
   const envFile = parseEnvFile(path.join(rootDir, '.env'))
   let fileKey = ''
-  try {
-    fileKey = fs.readFileSync(path.join(rootDir, '.workbuddy', 'tencent-key.txt'), 'utf8').trim()
-  } catch {
-    // 忽略
+  for (const f of ['ai-key.txt', path.join('.workbuddy', 'tencent-key.txt')]) {
+    try {
+      const v = fs.readFileSync(path.join(rootDir, f), 'utf8').trim()
+      if (v) {
+        fileKey = v
+        break
+      }
+    } catch {
+      // 忽略
+    }
   }
   const key = (process.env.TOKENHUB_API_KEY || envLocal.TOKENHUB_API_KEY || envFile.TOKENHUB_API_KEY || fileKey || '').trim()
   const base = (process.env.TOKENHUB_BASE_URL || envLocal.TOKENHUB_BASE_URL || envFile.TOKENHUB_BASE_URL || DEFAULT_BASE).replace(/\/+$/, '')

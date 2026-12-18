@@ -9,7 +9,8 @@ import { createAiHandler } from './server/ai-proxy.mjs'
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url))
 const PORT = Number(process.env.PORT) || 3220
-const HOST = process.env.HOST || '127.0.0.1'
+// 云端发布时平台会注入 PORT，此时必须监听 0.0.0.0；本地直接运行时仍只监听 127.0.0.1
+const HOST = process.env.HOST || (process.env.PORT ? '0.0.0.0' : '127.0.0.1')
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
