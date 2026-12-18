@@ -1,0 +1,7 @@
+{
+  "id": "68bed08c0d43",
+  "title": "[AI/Tool/WebSearch] SearXNG：可自托管的隐私元搜索引擎，也是 AI Agent 的免费搜索后端 - 数据知音",
+  "url": "https://www.cnblogs.com/know-data/p/23958742",
+  "contentZh": "",
+  "contentFull": "0 序 最近在家里自建了私有化部署的大模型服务（Ollama + Qwen3.5:9B） + DSH，但DSH调用家里的私有化大模型、且执行联网任务时，若没有配置 Ollama 官方的 Api Key（提供了 Web Search 服务），会报错。 而我的诉求是完全不依赖任何云服务，自然不希望 ds"
+}

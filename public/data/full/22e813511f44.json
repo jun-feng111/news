@@ -1,0 +1,7 @@
+{
+  "id": "22e813511f44",
+  "title": "重庆新能源车企招人-座舱系统开发/CICD 集成/测试都有",
+  "url": "https://www.v2ex.com/t/1264518#reply2",
+  "contentZh": "",
+  "contentFull": "各位大佬，年底我司最近又开始招人了，我想来 V 站碰碰运气，希望捞几个大佬带带我。\n系统开发：\n1.车控车设链路搭建，希望候选人熟悉 CAN 、Lin 、DDS 、SOME/IP 、ARXML 等，熟悉安卓 Vehicle HAL 与 CarService ；\n2.舱内/外摄像头相关业务，希望候选人熟悉 Linux v4l2,安卓系统 EVS HAL\\Camera HAL,Camera Service 以及 Camera2 API ，做过 DVR\\AVM\\OMS\\DMS 相关业务；\n3.仪表/HUD 相关业务，熟悉 QNX/Linux 系统，熟悉 Linux weston 窗口系统，熟悉 Android AMS/WMS/Surfaceflinger ，有 Kanzi 、团结引擎、OpenGL ES 相关使用经验；\n4.OTA/FOTA/SOTA 相关业务，希望后续人熟悉车载座舱 OTA 业务，熟悉 Android A/B 分区升级，Apex 热更新，UpdateEngine 相关工作原理；\n版本集成：\n1.CI&CD 流水线搭建，熟悉 Gerrit、Gitlab、Jenkens 私有化部署与定制开发；\n2.具备量产版本管理、分支管理、门禁流水线设计等相关经验；\n测试：\n1.具备主流车企测试相关工作经验，熟悉座舱语音、车控相关测试业务；\n2.能熟练使用 ADB/CANOe/VehicleSpy 等工具，熟悉 CAN 报文、以太网报文、日志抓取等相关操作；\n3.具备测试用例编写、自动化测试开发相关经验\n有过车企量产经验的大佬欢迎投递简历，全程为大家服务，保证服务到位。 薪资水平在重庆中上水平。开发这块儿根据年限和当前薪资待遇来，20K +水平没问题的。除此之外五险一金、年度体检这些福利待遇该有的都有。\n微信（ base64 ）：Y29kZXJmYW5CYWJ5R28=\n"
+}

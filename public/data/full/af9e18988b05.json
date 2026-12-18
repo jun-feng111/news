@@ -1,0 +1,7 @@
+{
+  "id": "af9e18988b05",
+  "title": "远程高级 GO 开发工程师",
+  "url": "https://www.v2ex.com/t/1263373#reply0",
+  "contentZh": "",
+  "contentFull": "高级 GO 开发工程师\n薪资范围：20-37K\n需求：2 名\n————\n岗位职责：\n\n使用 Go 语言开发高性能的后端服务和微服务，并基于 Vue 3 完成配套前端页面，独立交付完整功能。\n设计并实现高并发、高可用的分布式系统，参与技术方案评审与 Code Review。\n设计、开发和维护 RESTful API 与 gRPC 接口，负责与前端及其他服务的联调。\n提升服务吞吐量与响应速度，治理慢查询与缓存，参与线上故障定位与复盘。\n使用 MongoDB、MySQL、Redis、Elasticsearch 实现数据存储、缓存与检索；使用 Kafka、RabbitMQ、NATS 实现消息与异步处理。\n参与 AI 能力落地，包括大模型 API 接入、RAG 与向量检索（Qdrant）、Agent 与工具调用。\n任职要求\n计算机相关专业本科及以上，或同等工程经验；5 年以上 Go 后端开发经验，主导过至少一个线上核心系统。\n深入理解 Go 并发模型（goroutine / channel）、内存管理与 GC、调度等运行时机制，能使用 pprof / trace 进行性能调优。\n具备微服务架构设计与开发经验，熟悉 gRPC / Protobuf；有高并发、分布式系统或大型 SaaS 产品后端设计经验者优先。\n精通 MongoDB（数据建模、索引、聚合、分片、性能优化）、MySQL（事务、隔离级别、锁、索引调优、执行计划）、Redis（数据结构、过期与淘汰策略、分布式锁）。\n熟悉 Kafka、RabbitMQ、NATS 等消息队列（可靠投递、幂等、顺序消费、积压处理），熟悉 Elasticsearch（索引设计、检索与聚合）。\n熟悉 Linux、Docker 与 CI/CD，熟悉 Nginx 部署与优化（反向代理、负载均衡、限流、HTTPS）。\n理解 HTTP 鉴权与会话（JWT、OAuth2、Session），熟悉常见安全问题（SQL 注入、XSS、CSRF、RCE、SSRF、越权）及防护方法。\n具备良好的问题定位与线上排障能力（日志、链路追踪、CPU / 内存 / IO、慢 SQL）。\n具备前端开发能力：HTML5、CSS3、JavaScript 基础扎实，熟练使用 Vue 3（Composition API）、TypeScript、Vite、Pinia，能独立完成中后台页面。\n日常熟练使用 AI Coding 工具（Claude Code、Cursor、Codex 等），能对 AI 产出的代码做方案把关、审查和验收。\n\n[加分项]\n\n有 3 人以上团队管理经验，或担任过项目技术负责人。\n有大模型应用落地经验：RAG、向量数据库、Agent、MCP / Function Calling。\n有 Nuxt / SSR 经验。\n有 Kubernetes、Prometheus / Grafana 等云原生与可观测性实践。\n有大流量 C 端产品（内容、媒体、电商等）后端经验。\n有开源项目、技术博客或可演示的个人作品。\n\n更多远程岗位咨询详细，可直接添加或发简历到 TG：@skyewen20251\n有意向投递简历到 Email 邮箱： [email protected]\n"
+}

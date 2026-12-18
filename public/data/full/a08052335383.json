@@ -1,0 +1,7 @@
+{
+  "id": "a08052335383",
+  "title": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
+  "url": "https://www.infoq.cn/article/zcQEV2AMxuQefvR7BEdX?utm_source=rss&amp;utm_medium=article",
+  "contentZh": "",
+  "contentFull": "亚马逊云科技宣布 AWS Context 正式可用。该服务可构建企业共享上下文图谱，描绘组织内部的数据、术语和规则之间的关联方式，从而让智能体可以查询这张“地图”，而不再仅仅依赖手工编写的提示词和技能。亚马逊云科技表示，针对符合条件的自有数据库和分析服务，创建和存储这些图谱不收取额外费用。该服务直接连接数据和文档所在的原有位置，把业务术语、计算逻辑和策略映射成一个图谱，智能体可以通过 MCP 工具对其进行搜索和检索，包括基于 Amazon Bedrock AgentCore、AWS Quick、AWS Strands、Claude Code 和 Kiro 构建的智能体。返回结果继承调用者的 AWS 身份与访问管理（IAM）权限，每条回答都支持溯源。高级全栈工程师 Shamar Morrison 在 LinkedIn 上写道：导致智能体失败的多数是上下文问题，而不是大模型本身。一份记录字段含义及其来源的图谱对准确率的提升优于使用更长的上下文窗口，而来源可见才是让回答在生产环境中可被审查的关键。AWS Context 的设计目标是随着智能体和专家的使用而不断改进。团队可以添加数据字典、查询示例和检索指令。由人工审查参与的治理策略决定哪些变更会进入共享图谱，评估测试则用于检查上下文质量。亚马逊云科技表示，一个内部版本已运行超过一年，覆盖 900 多万个节点，每天支撑数百万次查询。在一项内部测试中，智能体借助图谱找到正确仪表盘的频率提高了 40%。西班牙对外银行（BBVA）的 AI 数据负责人 Gregorio Blanco 表示，在评估申请人违约风险的场景中，智能体的表现在早期测试中从基于原始数据的 54% 正确率提升到使用 AWS Context 后的 89%，经修正后进一步提高到 97%。3M 执行副总裁兼首席信息与数字官 Bobby George 表示，在预览版中，针对销售订单核心问题的准确率翻了一倍，且回答可追溯到经认证的来源，这些来源在供应链、财务和全球业务服务部门之间共享。与正式可用版本同时推出的还有预览版中的 Ontologies（本体）功能，客户可以导入已达成共识的定义，其中包括基于开源项目 Context Ontology Accelerator 开展的工作。Snowflake 和 Databricks 的目录也可以接入同一份图谱。自动发现能力涵盖 AWS 服务元数据、自定义业务元数据，以及基于 Glue Data Catalog 新增能力的数据血缘。面向软件开发智能体、用于对代码仓库进行推理的 Context for code 计划于明年初推出。AWS Context 已在美国东部（弗吉尼亚北部）、美国西部（俄勒冈）和欧洲（爱尔兰）正式可用。客户可从 AWS 管理控制台打开该服务，并通过 AWS Context MCP 工具与智能体集成。符合条件的免费图谱存储覆盖 Amazon Aurora、Amazon RDS、Amazon DynamoDB 和 Amazon Athena 等服务。【声明：本文由 InfoQ 翻译，未经许可禁止转载。】查看英文原文：https://www.infoq.com/news/2026/12/aws-context-ga/"
+}

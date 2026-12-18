@@ -1,0 +1,7 @@
+{
+  "id": "df7b503810ab",
+  "title": "为什么C++中在构造函数中使用初始化列表更快？ - iou_q",
+  "url": "https://www.cnblogs.com/wpure/p/23862480",
+  "contentZh": "",
+  "contentFull": "\n首先，成员初始化列表是指：在类的构造函数中，不在函数体内对成员变量赋值，而是在构造函数的花括号前面使用冒号和初始化列表赋值 （对类类型成员有影响，内置类型没有影响），类类型不了解的先学下。\n比较：\n\n初始化列表: 一次带参构造，它少了一次调用构造函数的过程\n函数体中赋值：一次默认构造函数调用，一次赋值\n\n为什么呢？\nBase m_a用了初始化列表，调用了一次带参构造函数（m_a 也是类类型成员，但它在初始化列表里指定了 m_a(1)，所以调用的是带参构造而不是默认构造）\nBase m_b没有用，调用了一次默认构造函数（因为是类的类类型成员，结合构造函数的调用顺序来看），调用了一次带参构造函数（这个是因为Base(2)本身是临时变量，会调用带参构造），还有一次赋值，所以更慢。\n\n点击查看代码\n#include <iostream>\nusing namespace std;\nclass Base{\npublic:\n    Base(){\n        cout<<\"默认构造函数\"<<endl;\n    }\n    Base(int a){\n        m_n=a;\n        cout<<\"Base(\"<<m_n<<\")\"<<endl;\n    }\n    Base(const Base &base){\n        cout<<\"拷贝构造函数调用\"<<endl;\n        m_n=base.m_n;\n    }\n    Base &operator=(const Base &base){\n         cout<<\"赋值运算符\"<<endl;\n         m_n=base.m_n;\n         return *this;\n    }\n    ~Base(){}\n    int m_n;\n};\nclass B{\npublic:\n    //先用初始化列表\n    B():m_a(1){\n        //赋值\n        m_b=Base(2);\n    }\n    //设置两个Base类来验证，子对象\n    Base m_a;\n    Base m_b;\n};\nint main(){\n    B b;\n    return 0;\n}\n\n当只有m_b作为函数体内赋值，输出：\n默认构造函数\nBase(2)\n赋值运算符\n\n当只有m_a作为初始化列表，输出：\nBase(1)\n\n\n哪些初始化操作必须用到初始化列表\n\n当初始化一个引用成员变量时;\n初始化一个const成员变量时;\n当调用一个基类的构造函数,而构造函数拥有一组参数时;\n当调用一个成员类的构造函数,而他拥有一组参数;\n\n\n\n"
+}
