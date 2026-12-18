@@ -9,7 +9,11 @@
  *   1) 中国政府网「最新政策」JSON
  *   2) 中国政府网「政策解读」JSON
  *   3) 广东省人民政府「省政府文件」页（HTML 解析）
- *   4) 既有 AI 流程产出的 articles-lite.json 中的「政策」类文章
+ *   4) 工信部科技司「文件发布」（调用 MIIT build/unit 列表接口）
+ *   5) 工信部装备工业发展中心「政策文件」页（静态列表）
+ *   6) 广东省工业和信息化厅「通知公告」页
+ *   7) 惠州市人民政府「部门规范性文件」页（覆盖功能型无人车管理细则）
+ *   8) 既有 AI 流程产出的 articles-lite.json 中的「政策」类文章
  *
  * 国际源：
  *   1) 欧盟委员会 · 数字战略 RSS
@@ -39,6 +43,25 @@ const LITE_PATH = path.join(DATA_DIR, 'articles-lite.json')
 const GOV_LATEST_JSON = 'https://www.gov.cn/zhengce/zuixin/ZUIXINZHENGCE.json'
 const GOV_INTERPRET_JSON = 'https://www.gov.cn/zhengce/jiedu/ZCJD_QZ.json'
 const GD_POLICY_PAGE = 'https://www.gd.gov.cn/zwgk/wjk/qbwj/index.html'
+// 工信部科技司「文件发布」列表由接口动态渲染，直接调用其 build/unit 接口拿 HTML 片段
+const MIIT_KJS_URL =
+  'https://www.miit.gov.cn/api-gateway/jpaas-publish-server/front/page/build/unit?' +
+  new URLSearchParams({
+    parseType: 'buildstatic',
+    webId: '8d828e408d90447786ddbe128d495e9e',
+    tplSetId: '209741b2109044b5b7695700b2bec37e',
+    pageType: 'column',
+    tagId: '当前栏目_list',
+    editType: 'null',
+    pageId: '7df23bf39e2d42b793ebfcc3319015b7',
+  }).toString()
+const MIIT_KJS_PAGE = 'https://www.miit.gov.cn/jgsj/kjs/wjfb/index.html'
+const MIIT_EIDC_PAGE = 'https://www.miit-eidc.org.cn/col/col1730/index.html'
+const GDII_TZGG_PAGE = 'https://gdii.gd.gov.cn/zwgk/tzgg1011/index.html'
+const HUIZHOU_PAGE = 'https://www.huizhou.gov.cn/zwgk/fggw/bmgfxwj/index.html'
+
+// 部委 / 地方官方源更新频率低，窗口放宽到 150 天，保证「十五五」规划、强制国标这类文件不会漏
+const OFFICIAL_WINDOW_DAYS = 150
 
 const GROUPS = ['医疗与医院', '机器人与人工智能', '环卫与低速无人车', '广东地方', '国家级']
 const DOMAIN_TAGS = ['医疗与医院', '机器人与人工智能', '环卫与低速无人车']
@@ -142,6 +165,10 @@ const TOPIC_RULES = [
 // 国际条目必须先命中这些行业词，避免外交/人事/经济类噪声
 const INTL_RELEVANT_RE =
   /(robot|robotic|artificial intelligence|\bai\b|autonomous|self-driving|driverless|medical device|digital health|health data|medtech|health technology|machine learning|assistive|smart hospital|automation|drone)/i
+
+// 地方文件页条数多、噪声大，命中这些词的直接丢弃（与售前场景无关的民生/执法/财政类）
+const LOCAL_NOISE_RE =
+  /(胎儿|性别鉴定|举报奖励|租住|租赁住房|水利|文化广电|旅游体育|行政处罚|裁量|电动自行车|医疗保障局|医保局|公积金|体育赛事|人口|计划生育|粮食|林业|畜牧|消防|养老机构登记)/
 
 const INTL_FEEDS = [
   { name: '欧盟委员会 · 数字战略', area: '欧盟', url: 'https://digital-strategy.ec.europa.eu/en/rss.xml' },
@@ -337,6 +364,93 @@ function sortItems(a, b) {
 }
 
 // ---------- 国内源 ----------
+
+// 工信部科技司列表接口：返回 { data: { html } }
+function parseMiitUnitApi(raw) {
+  let html = ''
+  try {
+    const json = typeof raw === 'string' ? JSON.parse(raw) : raw
+    html = json?.data?.html || ''
+  } catch {
+    return []
+  }
+  const rows = []
+  const re =
+    /<a[^>]+href=["']([^"']+)["'][^>]*title=["']([^"']*)["'][^>]*>[\s\S]*?<\/a>\s*<span[^>]*>(\d{4}-\d{2}-\d{2})<\/span>/g
+  let m
+  while ((m = re.exec(html))) {
+    const href = m[1]
+    if (!href || /^(#|javascript:)/.test(href)) continue
+    rows.push({
+      url: href.startsWith('http') ? href : `https://www.miit.gov.cn${href}`,
+      title: decodeXml(m[2]),
+      published: m[3],
+    })
+  }
+  return rows
+}
+
+// 工信部装备工业发展中心「政策文件」静态列表
+function parseMiitEidc(html) {
+  const rows = []
+  const re =
+    /<a href='([^']+)'[^>]*title='([^']*)'[^>]*>[\s\S]*?<\/a>\s*<span class="art_time">\[(\d{4}-\d{2}-\d{2})\]/g
+  let m
+  while ((m = re.exec(html))) {
+    rows.push({ url: m[1], title: decodeXml(m[2]), published: m[3] })
+  }
+  return rows
+}
+
+// 广东省工信厅 通知公告列表
+function parseGdiiList(html) {
+  const rows = []
+  const re =
+    /<a href="(https?:\/\/gdii\.gd\.gov\.cn\/[^"]*\/content\/post_\d+\.html|https?:\/\/gdii\.gd\.gov\.cn\/hdjlpt\/[^"]+)"[^>]*title="([^"]*)"[^>]*>[\s\S]*?<\/a>\s*<span class="date">(\d{4}-\d{2}-\d{2})<\/span>/g
+  let m
+  while ((m = re.exec(html))) {
+    rows.push({ url: m[1], title: decodeXml(m[2]), published: m[3] })
+  }
+  return rows
+}
+
+// 惠州市政府「部门规范性文件」列表
+function parseHuizhouList(html) {
+  const rows = []
+  const blocks = html.match(/<ul class="ul_art_row">[\s\S]*?<\/ul>/g) || []
+  for (const block of blocks) {
+    const url = (block.match(/href="([^"]+)"/) || [])[1]
+    const title = decodeXml((block.match(/title="([^"]*)"/) || [])[1] || '')
+    const published = (block.match(/li_art_date">\s*([\d-]+)/) || [])[1] || ''
+    if (url && title && published) rows.push({ url, title, published })
+  }
+  return rows
+}
+
+// 把官方列表统一转成条目，并按「政策日报」口径过滤：行业相关 + 时间窗口
+function buildOfficialItems(rows, { source, area, sourceType, guangdong = false }) {
+  return dedupe(
+    rows
+      .filter((r) => r.title && r.url && withinDays(normalizeDate(r.published), OFFICIAL_WINDOW_DAYS))
+      .filter((r) => !LOCAL_NOISE_RE.test(r.title))
+      .map((r) =>
+        makeItem({
+          title: r.title,
+          url: r.url,
+          source,
+          region: '国内',
+          area,
+          sourceType,
+          published: r.published,
+          guangdong,
+        }),
+      )
+      // 部委/地方官方源必须命中领域标签（医疗 / 机器人AI / 环卫低速无人车），或命中核心售前场景（如首台套、智能医疗装备）
+      .filter(
+        (a) => a.tags.some((t) => DOMAIN_TAGS.includes(t)) || a.topics.some((tp) => /首台|装备|物流|消杀|智慧医院|药房|道路测试|环卫/.test(tp)),
+      ),
+  )
+}
 
 function parseGovJson(raw, { source, sourceType }) {
   if (!Array.isArray(raw)) return []
@@ -554,7 +668,7 @@ async function main() {
       .filter((a) => {
         if (a.relevance !== '宏观政策') return true
         if (!withinDays(a.published, 10)) return false
-        if (/(表彰|任免|人事|创业|防洪|安全生产|事故|退役|文旅|农业|农村|体育|生态|自然保护)/.test(a.title)) return false
+        if (/(表彰|任免|人事|创业|防洪|安全生产|事故|退役|文旅|农业|农村|体育|生态|自然保护|铁路|合格证|要素市场化|碰撞后安全)/.test(a.title)) return false
         return /(国务院|规划|条例|意见|方案|办法|通知|决定|部署|政策)/.test(a.title)
       })
     domestic.push(...items)
@@ -603,7 +717,73 @@ async function main() {
     console.warn(`  广东省政府文件抓取失败，跳过：${e.message}`)
   }
 
-  // 4. 既有政策资讯（AI 流程）
+  // 4. 工信部科技司 · 文件发布
+  try {
+    const raw = await fetchWithTimeout(MIIT_KJS_URL, { timeoutMs: 20000, accept: 'application/json' })
+    const rows = parseMiitUnitApi(raw)
+    const items = buildOfficialItems(rows, {
+      source: '工业和信息化部 · 科技司文件发布',
+      area: '全国',
+      sourceType: '官方文件',
+    })
+    domestic.push(...items)
+    activeSources.push({ name: '工业和信息化部 · 科技司文件发布', url: MIIT_KJS_PAGE, region: '国内' })
+    console.log(`  工信部科技司文件：列表 ${rows.length} 条，保留 ${items.length} 条（近 ${OFFICIAL_WINDOW_DAYS} 天，行业相关）`)
+  } catch (e) {
+    console.warn(`  工信部科技司抓取失败，跳过：${e.message}`)
+  }
+
+  // 5. 工信部装备工业发展中心 · 政策文件
+  try {
+    const html = await fetchWithTimeout(MIIT_EIDC_PAGE, { timeoutMs: 20000, accept: 'text/html' })
+    const rows = parseMiitEidc(html)
+    const items = buildOfficialItems(rows, {
+      source: '工业和信息化部 · 装备工业发展中心政策文件',
+      area: '全国',
+      sourceType: '官方文件',
+    })
+    domestic.push(...items)
+    activeSources.push({ name: '工业和信息化部 · 装备工业发展中心政策文件', url: MIIT_EIDC_PAGE, region: '国内' })
+    console.log(`  工信部装备中心政策：列表 ${rows.length} 条，保留 ${items.length} 条（近 ${OFFICIAL_WINDOW_DAYS} 天，行业相关）`)
+  } catch (e) {
+    console.warn(`  工信部装备中心抓取失败，跳过：${e.message}`)
+  }
+
+  // 6. 广东省工业和信息化厅 · 通知公告
+  try {
+    const html = await fetchWithTimeout(GDII_TZGG_PAGE, { timeoutMs: 20000, accept: 'text/html' })
+    const rows = parseGdiiList(html)
+    const items = buildOfficialItems(rows, {
+      source: '广东省工业和信息化厅 · 通知公告',
+      area: '广东',
+      sourceType: '地方政府',
+      guangdong: true,
+    })
+    domestic.push(...items)
+    activeSources.push({ name: '广东省工业和信息化厅 · 通知公告', url: GDII_TZGG_PAGE, region: '国内' })
+    console.log(`  广东省工信厅通知公告：列表 ${rows.length} 条，保留 ${items.length} 条（近 ${OFFICIAL_WINDOW_DAYS} 天，行业相关）`)
+  } catch (e) {
+    console.warn(`  广东省工信厅抓取失败，跳过：${e.message}`)
+  }
+
+  // 7. 惠州市政府 · 部门规范性文件（含功能型无人车 / 低速无人车管理细则）
+  try {
+    const html = await fetchWithTimeout(HUIZHOU_PAGE, { timeoutMs: 20000, accept: 'text/html' })
+    const rows = parseHuizhouList(html)
+    const items = buildOfficialItems(rows, {
+      source: '惠州市人民政府 · 部门规范性文件',
+      area: '惠州',
+      sourceType: '地方政府',
+      guangdong: true,
+    })
+    domestic.push(...items)
+    activeSources.push({ name: '惠州市人民政府 · 部门规范性文件', url: HUIZHOU_PAGE, region: '国内' })
+    console.log(`  惠州市规范性文件：列表 ${rows.length} 条，保留 ${items.length} 条（近 ${OFFICIAL_WINDOW_DAYS} 天，行业相关）`)
+  } catch (e) {
+    console.warn(`  惠州市规范性文件抓取失败，跳过：${e.message}`)
+  }
+
+  // 8. 既有政策资讯（AI 流程）
   const liteItems = parseLiteArticles()
   domestic.push(...liteItems)
   console.log(`  既有政策资讯：${liteItems.length} 条（近 10 天）`)
