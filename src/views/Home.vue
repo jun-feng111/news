@@ -1,8 +1,7 @@
 <template>
   <div class="max-w-8xl mx-auto px-6 py-8">
     <section class="hero card-base p-8 mb-8">
-      <div class="section-tag">{{ profile.role }} · {{ profile.location }}</div>
-      <h1 class="text-3xl md:text-4xl font-bold mt-4 mb-3" style="color: var(--text-primary)">{{ profile.tagline }}</h1>
+      <h1 class="text-3xl md:text-4xl font-bold mb-3" style="color: var(--text-primary)">{{ profile.tagline }}</h1>
       <p class="text-sm md:text-base leading-relaxed max-w-3xl mb-5" style="color: var(--text-secondary)">{{ profile.intro }}</p>
       <div class="flex flex-wrap items-center gap-3">
         <router-link to="/industry" class="cta primary">🏥 行业适配分析</router-link>
