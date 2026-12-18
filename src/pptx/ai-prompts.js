@@ -42,7 +42,7 @@ export function buildAnalysisMessages(docText) {
 约束：
 - painPoints 3-4 条，只来自文档现状；goals 3-4 条，来自文档目标或合理提炼。
 - params 的 key 只能从以下选：dailyArea 作业面积、roadLength 覆盖里程、fleetSize 部署数量、servicePeriod 服务期限、budget 预算金额、staffCount 现有人工、runsPerDay 每日趟数、hoursPerDay 每日作业时长。value 必须保留单位；同一 key 只出现一次。
-- points 没有明确点位时给空数组 []；highlights 给 2-4 个。
+- points 没有明确点位时给空数组 []；原文用“包括/涵盖/分别为/重点区域有”等列举的点位，必须逐个拆成独立条目、按原文顺序全部保留（最多 8 个，不得合并或省略，如“东门、西门、A座、B座”应输出 4 条）；highlights 给 2-4 个。
 - 不要输出需求之外的虚构案例、报价。
 <文档>
 ${clipDocument(docText)}

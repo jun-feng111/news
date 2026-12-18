@@ -371,6 +371,25 @@ export function sanitizeOutline(raw, opts = {}) {
   }
 
   if (!sections.length) throw new Error('AI 返回的大纲没有可用页面，请重试或改用本地模板大纲')
+
+  // 同一章节内基础标题相同的多页表格，统一页码为（1/n）…（n/n），避免 AI 自带页码错乱或漏标
+  const tableGroups = new Map()
+  for (const sec of sections) {
+    for (const p of sec.pages) {
+      if (p.layout !== 'table') continue
+      const base = p.title.replace(/[（(]\s*\d+\s*\/\s*\d+\s*[）)]\s*$/, '').trim() || p.title
+      const key = `${sec.title}||${base}`
+      if (!tableGroups.has(key)) tableGroups.set(key, [])
+      tableGroups.get(key).push({ page: p, base })
+    }
+  }
+  for (const group of tableGroups.values()) {
+    if (group.length < 2) continue
+    group.forEach(({ page, base }, i) => {
+      page.title = `${base}（${i + 1}/${group.length}）`
+    })
+  }
+
   return { __validated: true, tagline: str(obj.tagline, 30), sections }
 }
 
