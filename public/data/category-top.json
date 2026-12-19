@@ -1,67 +1,17 @@
 {
-  "AI": [
-    {
-      "id": "036af853acab",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "OpenAI adds live video chat to ChatGPT",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T16:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "0e0621b8ee3c",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Anthropic wants to pace AI development。 Wall Street is betting on acceleration",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T20:48:26.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "aa114080021a",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "Thinking Machines launches its real-time AI model in limited preview",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T01:32:25.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "d4585979f444",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T22:19:44.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "f66a0a1a227e",
-      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T23:43:27.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
-      "score": 65,
-      "tags": []
-    }
-  ],
   "科技": [
+    {
+      "id": "ebca58006e55",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "summary": "The best gadgets to make traveling easier this holiday season",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-19T17:23:18.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "ff04b45ea3a4",
       "title": "Cybersecurity leaders are not alright",
@@ -99,28 +49,110 @@
       "tags": []
     },
     {
-      "id": "32fac7c5e1f0",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "summary": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "id": "5348290d7395",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "summary": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
       "source": "TechCrunch",
       "category": "科技",
-      "published": "2026-12-18T19:29:10.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
-      "score": 60,
+      "published": "2026-12-19T18:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675",
+      "score": 65,
+      "tags": []
+    }
+  ],
+  "AI": [
+    {
+      "id": "0e0621b8ee3c",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Anthropic wants to pace AI development。 Wall Street is betting on acceleration",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-18T20:48:26.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+      "score": 75,
       "tags": []
     },
     {
-      "id": "e3f820e82ab5",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "summary": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern",
+      "id": "d4585979f444",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-18T17:04:15.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
-      "score": 60,
+      "category": "AI",
+      "published": "2026-12-18T22:19:44.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "score": 70,
       "tags": []
+    },
+    {
+      "id": "f66a0a1a227e",
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-18T23:43:27.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+      "score": 65,
+      "tags": []
+    }
+  ],
+  "开发": [
+    {
+      "id": "531299866309",
+      "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
+      "url": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/x0Vl4gjL1QQvfMmsVVD3",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T17:23:17.000Z",
+      "image": "https://static001.infoq.cn/resource/image/00/f9/00c47514971d8417be08f174d187f9f9.jpg",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "88b9ecac70ae",
+      "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
+      "url": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/QGgUps2xT411uZzx7NtF",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T17:08:28.000Z",
+      "image": "https://static001.infoq.cn/resource/image/f8/a6/f81e7239748eb35dab14313563bafba6.jpeg",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "a3116603f18a",
+      "title": "多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解",
+      "url": "https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/9UsHp9TBuwhyzrkBmoKd",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T17:33:01.000Z",
+      "image": "https://static001.infoq.cn/resource/image/8a/84/8a7f4b5653788c75119f1de79e2b6d84.png",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "2f5868a28651",
+      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-19T15:54:45.000Z",
+      "image": "https://static001.infoq.cn/resource/image/85/76/85b7a8357a677cb880d001b5994d5876.jpeg"
+    },
+    {
+      "id": "da67e8d5a1ab",
+      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+      "url": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-19T15:25:50.000Z",
+      "image": "https://static001.infoq.cn/resource/image/ac/8d/ac6560d78f94fbd3c269e499f2cb378d.jpeg"
     }
   ],
   "社会": [
@@ -183,53 +215,6 @@
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
-    }
-  ],
-  "开发": [
-    {
-      "id": "2f5868a28651",
-      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-19T15:54:45.000Z",
-      "image": "https://static001.infoq.cn/resource/image/85/76/85b7a8357a677cb880d001b5994d5876.jpeg"
-    },
-    {
-      "id": "da67e8d5a1ab",
-      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
-      "url": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-19T15:25:50.000Z",
-      "image": "https://static001.infoq.cn/resource/image/ac/8d/ac6560d78f94fbd3c269e499f2cb378d.jpeg"
-    },
-    {
-      "id": "84d6a41290d2",
-      "title": "打造青创第一城 建设人才新高地——2026浦东国际人才港论坛举行",
-      "url": "https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-19T13:28:02.000Z",
-      "image": "https://static001.infoq.cn/resource/image/e5/f2/e5d479a07f7f38492263d064eb741ef2.jpg"
-    },
-    {
-      "id": "65287db2634a",
-      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-19T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/58/fe/58yyff2dcf903526c5dfc2e18f454afe.jpg"
-    },
-    {
-      "id": "37358cb5337a",
-      "title": "利用智能手机传感器构建可靠的远程信息处理管道",
-      "url": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-19T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/62/1f/6261c11538f147ed34282076b1573e1f.jpg"
     }
   ],
   "财经": [

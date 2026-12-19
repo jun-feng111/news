@@ -1,14 +1,14 @@
 [
   {
-    "id": "036af853acab",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "summary": "OpenAI adds live video chat to ChatGPT",
+    "id": "ebca58006e55",
+    "title": "The best gadgets to make traveling easier this holiday season",
+    "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+    "summary": "The best gadgets to make traveling easier this holiday season",
     "source": "TechCrunch",
-    "category": "AI",
-    "published": "2026-12-18T16:00:00.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-    "score": 80,
+    "category": "科技",
+    "published": "2026-12-19T17:23:18.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
+    "score": 75,
     "tags": []
   },
   {
@@ -20,18 +20,6 @@
     "category": "AI",
     "published": "2026-12-18T20:48:26.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-    "score": 75,
-    "tags": []
-  },
-  {
-    "id": "aa114080021a",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "summary": "Thinking Machines launches its real-time AI model in limited preview",
-    "source": "TechCrunch",
-    "category": "AI",
-    "published": "2026-12-18T01:32:25.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
     "score": 75,
     "tags": []
   },
@@ -84,6 +72,18 @@
     "tags": []
   },
   {
+    "id": "5348290d7395",
+    "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
+    "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+    "summary": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-19T18:00:00.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675",
+    "score": 65,
+    "tags": []
+  },
+  {
     "id": "f66a0a1a227e",
     "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -104,7 +104,7 @@
     "category": "科技",
     "published": "2026-12-18T19:29:10.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
-    "score": 60,
+    "score": 55,
     "tags": []
   },
   {
@@ -116,7 +116,43 @@
     "category": "科技",
     "published": "2026-12-18T17:04:15.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
-    "score": 60,
+    "score": 55,
+    "tags": []
+  },
+  {
+    "id": "531299866309",
+    "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
+    "url": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&amp;utm_medium=article",
+    "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/x0Vl4gjL1QQvfMmsVVD3",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-17T17:23:17.000Z",
+    "image": "https://static001.infoq.cn/resource/image/00/f9/00c47514971d8417be08f174d187f9f9.jpg",
+    "score": 55,
+    "tags": []
+  },
+  {
+    "id": "88b9ecac70ae",
+    "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
+    "url": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&amp;utm_medium=article",
+    "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/QGgUps2xT411uZzx7NtF",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-17T17:08:28.000Z",
+    "image": "https://static001.infoq.cn/resource/image/f8/a6/f81e7239748eb35dab14313563bafba6.jpeg",
+    "score": 55,
+    "tags": []
+  },
+  {
+    "id": "a3116603f18a",
+    "title": "多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解",
+    "url": "https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&amp;utm_medium=article",
+    "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/9UsHp9TBuwhyzrkBmoKd",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-17T17:33:01.000Z",
+    "image": "https://static001.infoq.cn/resource/image/8a/84/8a7f4b5653788c75119f1de79e2b6d84.png",
+    "score": 50,
     "tags": []
   },
   {
@@ -240,6 +276,24 @@
     "tags": []
   },
   {
+    "id": "036af853acab",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-18T16:00:00.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
+  },
+  {
+    "id": "aa114080021a",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-18T01:32:25.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+  },
+  {
     "id": "e4e38903430f",
     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
@@ -310,24 +364,6 @@
     "category": "科技",
     "published": "2026-12-17T19:30:32.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
-  },
-  {
-    "id": "b67c4948b15b",
-    "title": "Google Finance lands on iPhone with a dedicated iOS app",
-    "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-    "source": "TechCrunch",
-    "category": "科技",
-    "published": "2026-12-17T19:01:29.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632"
-  },
-  {
-    "id": "bf4e9cd2fa84",
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "source": "TechCrunch",
-    "category": "科技",
-    "published": "2026-12-17T18:29:37.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
   },
   {
     "id": "cb2ff945eaf9",
@@ -663,31 +699,13 @@
     "image": "https://static001.infoq.cn/resource/image/b9/ab/b9d3418f8e0e42e32b1b2506aedd96ab.png"
   },
   {
-    "id": "a3116603f18a",
-    "title": "多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解",
-    "url": "https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "315336d8060b",
+    "title": "用一键安装脚本在 Linux 上部署 RustFS 并上传第一个对象 - RustFS",
+    "url": "https://www.cnblogs.com/rustfs/p/24024250",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-17T17:33:01.000Z",
-    "image": "https://static001.infoq.cn/resource/image/8a/84/8a7f4b5653788c75119f1de79e2b6d84.png"
-  },
-  {
-    "id": "531299866309",
-    "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-    "url": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
-    "category": "开发",
-    "published": "2026-12-17T17:23:17.000Z",
-    "image": "https://static001.infoq.cn/resource/image/00/f9/00c47514971d8417be08f174d187f9f9.jpg"
-  },
-  {
-    "id": "88b9ecac70ae",
-    "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-    "url": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
-    "category": "开发",
-    "published": "2026-12-17T17:08:28.000Z",
-    "image": "https://static001.infoq.cn/resource/image/f8/a6/f81e7239748eb35dab14313563bafba6.jpeg"
+    "published": "2026-12-19T17:06:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/3679519/202601/3679519-20260127092523298-2120431234.png"
   },
   {
     "id": "27c10d5c3b28",
@@ -858,15 +876,6 @@
     "source": "博客园",
     "category": "开发",
     "published": "2026-12-18T15:05:00.000Z",
-    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
-  },
-  {
-    "id": "d1a3f3d40a87",
-    "title": "mysql按照条件查询-聚合函数和分组查询 - 何人陪我共长生",
-    "url": "https://www.cnblogs.com/ishoulgodo/p/24017025",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-18T14:20:00.000Z",
     "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
   },
   {
