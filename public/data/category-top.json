@@ -1,18 +1,6 @@
 {
   "AI": [
     {
-      "id": "0e0621b8ee3c",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Anthropic wants to pace AI development。 Wall Street is betting on acceleration",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T20:48:26.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-      "score": 80,
-      "tags": []
-    },
-    {
       "id": "036af853acab",
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -21,18 +9,6 @@
       "category": "AI",
       "published": "2026-12-18T16:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "aa114080021a",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "Thinking Machines launches its real-time AI model in limited preview",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T01:32:25.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
       "score": 80,
       "tags": []
     },
@@ -47,9 +23,69 @@
       "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
       "score": 75,
       "tags": []
+    },
+    {
+      "id": "0e0621b8ee3c",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Anthropic wants to pace AI development。 Wall Street is betting on acceleration",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-18T20:48:26.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "aa114080021a",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "Thinking Machines launches its real-time AI model in limited preview",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-18T01:32:25.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "f66a0a1a227e",
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-18T23:43:27.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+      "score": 70,
+      "tags": []
     }
   ],
   "科技": [
+    {
+      "id": "ff04b45ea3a4",
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "summary": "Cybersecurity leaders are not alright",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-19T02:45:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "158d43620beb",
+      "title": "What Colossal didn&#8217;t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "summary": "What Colossal didn&#8217;t say about its dire wolves",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-19T01:10:18.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "36a948372e01",
       "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
@@ -63,18 +99,6 @@
       "tags": []
     },
     {
-      "id": "e4e38903430f",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "summary": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-18T01:02:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
-      "score": 70,
-      "tags": []
-    },
-    {
       "id": "32fac7c5e1f0",
       "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
       "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
@@ -83,35 +107,35 @@
       "category": "科技",
       "published": "2026-12-18T19:29:10.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
-      "score": 65,
+      "score": 60,
       "tags": []
     },
     {
-      "id": "29d6ec251e88",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "summary": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "id": "e3f820e82ab5",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "summary": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern",
       "source": "TechCrunch",
       "category": "科技",
-      "published": "2026-12-17T22:55:45.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "0ce5ba104633",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-17T22:16:36.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
-      "score": 65,
+      "published": "2026-12-18T17:04:15.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+      "score": 60,
       "tags": []
     }
   ],
   "社会": [
+    {
+      "id": "6777057184fb",
+      "title": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-17/10750109.shtml",
+      "summary": "中新网12月17日电 据教育部网站消息，2027年全国硕士研究生招生考试在即。为严肃考风考纪，维护国家教育考试公平和考生合法权益，国家教育统一考试工作部际联席会议有关成员单位联合部署、齐抓共管，严厉打",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-17T01:25:06.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
     {
       "id": "b8de1d328acf",
       "title": "贵州：计划到2030年 力争劳动年龄人口平均受教育年限达到11年",
@@ -159,21 +183,27 @@
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
-    },
-    {
-      "id": "aaaf6ab9935c",
-      "title": "武汉市教育局通知：明天继续停课一天",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-15/10749073.shtml",
-      "summary": "中新网12月15日电 据“武汉教育”官方微博消息，为保障学生安全，据最新天气预报，武汉市教育局发布通知：全市幼儿园、小学、初中明天(12月16日)停课。家长无法照料的，可将孩子送到学校，学校将妥善安排",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-15T08:53:06.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 45,
-      "tags": []
     }
   ],
   "开发": [
+    {
+      "id": "65287db2634a",
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-19T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/58/fe/58yyff2dcf903526c5dfc2e18f454afe.jpg"
+    },
+    {
+      "id": "37358cb5337a",
+      "title": "利用智能手机传感器构建可靠的远程信息处理管道",
+      "url": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-19T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/62/1f/6261c11538f147ed34282076b1573e1f.jpg"
+    },
     {
       "id": "23fb421cf033",
       "title": "InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜",
@@ -200,70 +230,52 @@
       "category": "开发",
       "published": "2026-12-18T14:00:00.000Z",
       "image": "https://static001.infoq.cn/resource/image/13/40/13767990c1103306e04563b7b078ff40.jpg"
-    },
-    {
-      "id": "b33a885e5c79",
-      "title": "软件开发人员如何通过夯实基础来提升自我并保持高效",
-      "url": "https://www.infoq.cn/article/TMfgGYwhhaUDdyxeTmW7?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-18T13:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/ef/11/ef768889604d871863e6040b33bcd711.jpg"
-    },
-    {
-      "id": "f6db4bcb6b24",
-      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-      "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-18T12:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/6b/6e/6be16c6e72fec3a64c17ac2518232e6e.jpg"
     }
   ],
   "财经": [
     {
-      "id": "e038e6fd3826",
-      "title": "首艘、首次、首台！本周多领域硬核成果上新",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
+      "id": "bfa65ecf8101",
+      "title": "海南清洁能源国际创新联合会揭牌 共建清洁能源岛产业生态",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751516.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-18T22:55:40.000Z",
+      "published": "2026-12-19T03:54:45.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "350b41385301",
-      "title": "敦煌限定版139.9万元，焕新极氪009光辉上市发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml",
+      "id": "cfde764a8aa3",
+      "title": "快递业务收入增速“跑赢”业务量增速",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751510.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-18T14:05:05.000Z",
+      "published": "2026-12-19T03:17:24.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b38bcf9eb10f",
-      "title": "沁州黄、潞党参带动 山西长治推动特优农业提质增效",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751415.shtml",
+      "id": "c4add0b04466",
+      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751500.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-18T14:01:20.000Z",
+      "published": "2026-12-19T03:02:03.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "94148e9dba51",
-      "title": "晋东南门户长治推进现代物流业发展 打造中部崛起重要通道中心城市",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751414.shtml",
+      "id": "754bc340c3a8",
+      "title": "山东济南以“医”为基筑新城 健康产业链条加速成型",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751494.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-18T14:00:20.000Z",
+      "published": "2026-12-19T02:57:57.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "c61be89c37ed",
-      "title": "山西长治能源转型嵌入产业升级 瞄准传统、新兴和未来",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751408.shtml",
+      "id": "75973ac37754",
+      "title": "11月份国家铁路日均装车数突破20万 创历史新高",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751501.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-18T13:59:28.000Z",
+      "published": "2026-12-19T02:43:32.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
