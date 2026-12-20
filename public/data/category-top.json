@@ -21,7 +21,7 @@
       "category": "科技",
       "published": "2026-12-19T17:23:18.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -45,18 +45,18 @@
       "category": "科技",
       "published": "2026-12-19T01:10:18.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903",
-      "score": 70,
+      "score": 65,
       "tags": []
     },
     {
-      "id": "5348290d7395",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
-      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "summary": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
+      "id": "36a948372e01",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "summary": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
       "source": "TechCrunch",
       "category": "科技",
-      "published": "2026-12-19T18:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675",
+      "published": "2026-12-18T22:30:13.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675",
       "score": 65,
       "tags": []
     }
@@ -87,18 +87,6 @@
       "tags": []
     },
     {
-      "id": "f66a0a1a227e",
-      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T23:43:27.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
-      "score": 65,
-      "tags": []
-    },
-    {
       "id": "d4585979f444",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -109,9 +97,33 @@
       "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
       "score": 65,
       "tags": []
+    },
+    {
+      "id": "f66a0a1a227e",
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-18T23:43:27.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+      "score": 60,
+      "tags": []
     }
   ],
   "开发": [
+    {
+      "id": "51b043a857ad",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/ID6JaD188Bir1ildILN4",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-17T23:39:47.000Z",
+      "image": "https://static001.infoq.cn/resource/image/6c/f8/6c6e1a7e8cb6cc4e17bbe1eb936a71f8.png",
+      "score": 60,
+      "tags": []
+    },
     {
       "id": "a125998d458d",
       "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
@@ -159,21 +171,21 @@
       "image": "https://static001.infoq.cn/resource/image/f8/a6/f81e7239748eb35dab14313563bafba6.jpeg",
       "score": 55,
       "tags": []
-    },
-    {
-      "id": "8dfdde94a4c1",
-      "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
-      "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/4soYkKwRXz5vOjCYZQ5m",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-17T20:51:08.000Z",
-      "image": "https://static001.infoq.cn/resource/image/83/56/830ab7a38fb2951767fda8d0c7d08556.png",
-      "score": 50,
-      "tags": []
     }
   ],
   "社会": [
+    {
+      "id": "24adf136f099",
+      "title": "2027研考准备就绪！教育部提醒广大考生诚信考试",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-18/10750776.shtml",
+      "summary": "中新网12月18日电 据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。教育部深入学习贯彻党的二十届五中全会精神，坚持以考生为中心，会同国家教育统一",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-18T01:06:11.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 60,
+      "tags": []
+    },
     {
       "id": "83e83366d3b1",
       "title": "一片落叶的“高光时刻”：唐山乡村课堂刻出“人间万象”",
@@ -199,43 +211,34 @@
       "tags": []
     },
     {
-      "id": "b8de1d328acf",
-      "title": "贵州：计划到2030年 力争劳动年龄人口平均受教育年限达到11年",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-15/10749021.shtml",
-      "summary": "中新网贵阳12月15日电 (记者 杨茜)到2030年，力争贵州省劳动年龄人口平均受教育年限达到11年，高中阶段教育完成率达到80%以上，高等教育毛入学率达到60%以上",
-      "source": "中新网教育",
+      "id": "a5b8d10b912e",
+      "title": "雨雪结束天晴≠回暖！明早全国多地气温将创新低",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751846.shtml",
+      "source": "中新网社会",
       "category": "社会",
-      "published": "2026-12-15T08:18:21.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
+      "published": "2026-12-20T01:04:55.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b748d2497652",
-      "title": "2026美国青少年文化体验研习营在闽南师范大学开营",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-15/10749002.shtml",
-      "summary": "中新网漳州12月15日电 (陈诗婷)14日，“寻梦海丝·芳华闽南”2026美国青少年文化体验研习营在闽南师范大学开营。来自美国北亚利桑那大学的师生们将在为期一周的时间里走进福建漳州和闽南师范大学课堂，",
-      "source": "中新网教育",
+      "id": "2c21de7997c7",
+      "title": "湖北省终止低温雨雪冰冻灾害四级应急响应",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751837.shtml",
+      "source": "中新网社会",
       "category": "社会",
-      "published": "2026-12-15T08:08:44.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
-    },
-    {
-      "id": "4dcea6a07de9",
-      "title": "金砖赛场夺冠记：泰国鲁班工坊学生把程序“跑”进真实设备",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-15/10748986.shtml",
-      "summary": "中新网天津12月15日电 题：金砖赛场夺冠记：泰国鲁班工坊学生把程序“跑”进真实设备",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-15T07:56:21.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
+      "published": "2026-12-20T00:40:15.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ],
   "财经": [
+    {
+      "id": "20da066a13eb",
+      "title": "奕境注册资本增至55亿元 战略加码落地",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
+      "source": "中新网财经",
+      "category": "财经",
+      "published": "2026-12-20T01:11:21.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+    },
     {
       "id": "d3a08fac9540",
       "title": "解读中央经济工作会议：进出口增长如何延续？",
@@ -270,15 +273,6 @@
       "source": "中新网财经",
       "category": "财经",
       "published": "2026-12-19T13:47:38.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "a56ecd38e4bf",
-      "title": "专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml",
-      "source": "中新网财经",
-      "category": "财经",
-      "published": "2026-12-19T13:28:11.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
