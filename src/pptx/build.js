@@ -2,6 +2,7 @@
 import pptxgen from 'pptxgenjs'
 import { renderSlide, DEFAULT_THEME } from './renderers.js'
 import { resolveValues, fillDeep, LAYOUT_LABELS } from './template.js'
+import { buildSpeakerNotes } from './notes.js'
 
 /** 生成演示文稿对象（不落盘），供导出与测试复用 */
 export function buildPresentation(template, values = {}, options = {}) {
@@ -35,6 +36,11 @@ export function buildPresentation(template, values = {}, options = {}) {
       sectionLabel,
       company: vars.company || '',
     })
+    // 演讲备注：AI 大纲生成了 speakerNotes 时优先使用，否则按页面结构生成口播稿
+    if (options.speakerNotes !== false) {
+      const notes = buildSpeakerNotes(page, { vars, projectName: vars.projectName, clientName: vars.clientName, sectionLabel, pageNo: i + 1, total: pages.length })
+      if (notes) slide.addNotes(notes)
+    }
   })
   return { pptx, vars, pages }
 }

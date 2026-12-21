@@ -19,7 +19,11 @@ export function clipDocument(text = '', max = 16000) {
   return `${head}\n\n……（中间内容较长已省略）……\n\n${tail}`
 }
 
-export function buildAnalysisMessages(docText) {
+export function buildAnalysisMessages(docText, opts = {}) {
+  const faithful = opts.faithful === true
+  const faithfulRule = faithful
+    ? '\n【忠实原文模式已开启】所有数字、单位、客户名称、项目名称、点位名称、产品型号、时间期限必须与原文逐字一致，禁止润色、四舍五入、改写或补充；原文没有的信息一律不填。'
+    : ''
   const user = `请阅读文档并输出如下结构的 JSON：
 {
   "meta": {
@@ -44,7 +48,7 @@ export function buildAnalysisMessages(docText) {
 - painPoints 3-4 条，只来自文档现状；goals 3-4 条，来自文档目标或合理提炼。
 - params 的 key 只能从以下选：dailyArea 作业面积、roadLength 覆盖里程、fleetSize 部署数量、servicePeriod 服务期限、budget 预算金额、staffCount 现有人工、runsPerDay 每日趟数、hoursPerDay 每日作业时长。value 必须保留单位；同一 key 只出现一次。
 - points 没有明确点位时给空数组 []；原文用“包括/涵盖/分别为/重点区域有”等列举的点位，必须逐个拆成独立条目、按原文顺序全部保留（最多 8 个，不得合并或省略，如“东门、西门、A座、B座”应输出 4 条）；highlights 给 2-4 个。
-- 不要输出需求之外的虚构案例、报价。
+- 不要输出需求之外的虚构案例、报价。${faithfulRule}
 <文档>
 ${clipDocument(docText)}
 </文档>`
@@ -84,6 +88,12 @@ function compactAnalysis(analysis = {}) {
  */
 export function buildOutlineMessages(analysis, opts = {}) {
   const images = (opts.images || []).filter(Boolean)
+  const faithful = opts.faithful === true
+  const targetPages = Math.max(6, Math.min(24, Number(opts.targetPages) || 0))
+  const audienceMap = { leadership: '公司领导/决策层：突出投资回报、风险可控、整体进度与效益', technical: '技术/业务负责人：突出技术路线、接口边界、参数响应与实施细节', procurement: '采购/商务：突出配置清单、服务承诺、报价边界与验收标准' }
+  const audience = audienceMap[opts.audience] || ''
+  const toneMap = { concise: '精简：每页只讲一个核心观点，文案尽量短，适合高层快速过会', detailed: '详尽：保留更多技术细节与响应条目，适合技术评审与标书支撑' }
+  const tone = toneMap[opts.tone] || ''
   const hasImages = images.length > 0
   const imgLines = hasImages
     ? images
@@ -109,8 +119,9 @@ ${imgInfo}
 点位地图：系统自动生成，共 ${(analysis.points || []).length || 0} 个点位：${(analysis.points || []).join('、') || '项目片区'}${tplInfo}
 【全局要求】
 1. 章节 3-4 个，遵循「需求理解 → 总体方案 → 实施与保障」的售前逻辑；章节标题可结合项目特点专业化命名（如“需求理解与建设目标”“总体方案设计”“实施计划与服务保障”）。
-2. 正文页总数 15-18 页，各章节页数均衡，不要重复或凑页。
-3. 所有数字、面积、里程、台数、期限、点位必须来自项目分析；可引用公司实力：450+ 核心知识产权、2 项标准起草、15+ 软件著作权、100+ 落地城市。不编造具体客户案例、报价、承诺指标。
+2. 正文页总数${targetPages ? `约 ${targetPages} 页（允许 ±2 页）` : '15-18 页'}，各章节页数均衡，不要重复或凑页。${audience ? `\n   汇报受众：${audience}。` : ''}${tone ? `\n   表达详略：${tone}。` : ''}
+3. 所有数字、面积、里程、台数、期限、点位必须来自项目分析；可引用公司实力：450+ 核心知识产权、2 项标准起草、15+ 软件著作权、100+ 落地城市。不编造具体客户案例、报价、承诺指标。${faithful ? '\n   【忠实原文模式已开启】所有数字、单位、客户名称、项目名称、点位名称与型号必须逐字保留，禁止润色、概括、改写或补充。' : ''}
+3.1 每个页面对象都要带 "speakerNotes" 字段：60-120 字的现场口播讲稿，用自然口语，讲清本页要传达的核心结论和一句过渡语；不要写“这一页介绍了”等机械句式，不要复述标题。
 4. 标题不超过18字，lead 导语不超过38字，各 desc 不超过52字，表格单元格不超过20字，note 不超过45字。不要出现“待补充”“待完善”等占位词，不要写“本文”“如下”。
 5. 只从以下 layout 中选择，并严格遵守字段与数量：
    - "bullets"：{layout, title, lead, items:[{title, desc}]}，4-5 项。适合项目背景、服务范围、核心价值等。

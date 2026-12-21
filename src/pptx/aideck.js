@@ -6,6 +6,7 @@ import { deriveValues, COMPANY_STATS } from './deckbuilder.js'
 import { todayLabel } from './template.js'
 import { aiChat, parseJsonLoose } from './ai.js'
 import { buildAnalysisMessages, buildOutlineMessages } from './ai-prompts.js'
+import { buildSpeakerNotes } from './notes.js'
 
 const PARAM_KEYS = {
   dailyArea: '作业面积',
@@ -303,14 +304,20 @@ function splitTable(page, title, lead) {
       rowH: n <= 4 ? 0.46 : n === 5 ? 0.42 : 0.4,
       fontSize,
       note: ci === chunks.length - 1 ? str(page.note, 60) : '',
+      // 口播稿只放在第一页，避免表格分页后每页重复
+      ...(ci === 0 && page.speakerNotes ? { speakerNotes: str(page.speakerNotes, 400) } : {}),
     }
   })
 }
 
-/**
- * 校验并清洗 AI 返回的大纲；无效页会被丢弃，表格超行自动分页
- * @returns {{ __validated: true, tagline: string, sections: Array }}
- */
+/** 保留页面备注字段：note 用于页面脚注，speakerNotes 用于 PPT 演讲备注 */
+function notesOf(p) {
+  const out = {}
+  if (p.note) out.note = str(p.note, 60)
+  if (p.speakerNotes) out.speakerNotes = str(p.speakerNotes, 400)
+  return out
+}
+
 export function sanitizeOutline(raw, opts = {}) {
   if (raw && raw.__validated) return raw
   const obj = typeof raw === 'string' ? parseJsonLoose(raw) : raw || {}
@@ -333,35 +340,35 @@ export function sanitizeOutline(raw, opts = {}) {
 
       if (layout === 'bullets') {
         const items = cleanItems(p.items, { min: 2, max: 6, titleMax: 22, descMax: 72 })
-        if (items.length) pages.push({ layout, title, lead, items, ...(p.note ? { note: str(p.note, 60) } : {}) })
+        if (items.length) pages.push({ layout, title, lead, items, ...notesOf(p) })
       } else if (layout === 'cards') {
         const items = cleanItems(p.items, { min: 2, max: 4, titleMax: 16, descMax: 62 })
-        if (items.length) pages.push({ layout, title, lead, items, ...(p.note ? { note: str(p.note, 60) } : {}) })
+        if (items.length) pages.push({ layout, title, lead, items, ...notesOf(p) })
       } else if (layout === 'stats') {
         const items = toList(p.items)
           .map((it) => ({ value: str(it?.value, 14), label: str(it?.label, 16), desc: str(it?.desc, 44) }))
           .filter((it) => it.value && it.label)
           .slice(0, 4)
-        if (items.length >= 2) pages.push({ layout, title, lead, items, ...(p.note ? { note: str(p.note, 60) } : {}) })
+        if (items.length >= 2) pages.push({ layout, title, lead, items, ...notesOf(p) })
       } else if (layout === 'compare') {
         const left = normSide(p.left)
         const right = normSide(p.right)
-        if (left && right) pages.push({ layout, title, lead, left, right, ...(p.note ? { note: str(p.note, 60) } : {}) })
+        if (left && right) pages.push({ layout, title, lead, left, right, ...notesOf(p) })
       } else if (layout === 'timeline') {
         const steps = toList(p.steps)
           .map((s, i) => ({ no: pad2(i + 1), title: str(s?.title, 16), desc: str(s?.desc, 34) }))
           .filter((s) => s.title)
           .slice(0, 6)
-        if (steps.length >= 3) pages.push({ layout, title, lead, steps, ...(p.note ? { note: str(p.note, 60) } : {}) })
+        if (steps.length >= 3) pages.push({ layout, title, lead, steps, ...notesOf(p) })
       } else if (layout === 'table') {
         pages.push(...splitTable(p, title, lead))
       } else if (layout === 'map') {
-        pages.push({ layout: 'map', title, lead, note: str(p.note, 64) })
+        pages.push({ layout: 'map', title, lead, ...notesOf(p) })
       } else if (layout === 'gallery') {
-        if (opts.hasImages) pages.push({ layout: 'gallery', title, lead })
+        if (opts.hasImages) pages.push({ layout: 'gallery', title, lead, ...notesOf(p) })
       } else if (layout === 'imageText' || layout === 'imageLeft') {
         const items = cleanItems(p.items, { min: 2, max: 5, titleMax: 20, descMax: 58 })
-        if (items.length) pages.push({ layout, title, lead, items, caption: str(p.caption, 18) })
+        if (items.length) pages.push({ layout, title, lead, items, caption: str(p.caption, 18), ...notesOf(p) })
       }
       totalPages += 1
       if (totalPages >= 26) break
@@ -388,6 +395,15 @@ export function sanitizeOutline(raw, opts = {}) {
     group.forEach(({ page, base }, i) => {
       page.title = `${base}（${i + 1}/${group.length}）`
     })
+  }
+
+  // AI 未返回 speakerNotes 时，按页面结构生成规则口播稿，保证每页都有演讲备注
+  for (const sec of sections) {
+    for (const p of sec.pages) {
+      if (p.speakerNotes) continue
+      const note = buildSpeakerNotes(p, { projectName: str(obj.tagline, 24) })
+      if (note) p.speakerNotes = note
+    }
   }
 
   return { __validated: true, tagline: str(obj.tagline, 30), sections }
@@ -438,6 +454,7 @@ function makeMapPage(p, mapOpt, mapPoints, routeNote, clientName) {
     caption: mapOpt.caption || `${clientName || '项目'} · 点位与作业路线示意图`,
     points: mapPoints,
     note: p?.note || routeNote,
+    ...(p?.speakerNotes ? { speakerNotes: p.speakerNotes } : {}),
     routeNote,
   }
 }
@@ -501,7 +518,7 @@ export function buildAiDeck(analysis = {}, options = {}, rawOutline) {
         const group = images.slice(imgIdx, imgIdx + 4)
         if (!group.length) continue
         imgIdx += group.length
-        body.push(makeGalleryPage(p.title, p.lead, group))
+        body.push({ ...makeGalleryPage(p.title, p.lead, group), ...(p.speakerNotes ? { speakerNotes: p.speakerNotes } : {}) })
         continue
       }
       if (p.layout === 'imageText' || p.layout === 'imageLeft') {
@@ -515,10 +532,11 @@ export function buildAiDeck(analysis = {}, options = {}, rawOutline) {
             items: p.items,
             image: im.dataUrl,
             caption: p.caption || im.caption || stripExt(im.name),
+            ...(p.speakerNotes ? { speakerNotes: p.speakerNotes } : {}),
           })
         } else if (p.items && p.items.length >= 2) {
           // 没有可用图片时退化为纯文字要点页
-          body.push({ layout: 'bullets', title: p.title, lead: p.lead, items: p.items })
+          body.push({ layout: 'bullets', title: p.title, lead: p.lead, items: p.items, ...(p.speakerNotes ? { speakerNotes: p.speakerNotes } : {}) })
         }
         continue
       }
@@ -599,7 +617,7 @@ export function buildAiDeck(analysis = {}, options = {}, rawOutline) {
 /** AI 深度分析需求文档；失败时抛错，由调用方回退到本地规则结果 */
 export async function aiAnalyzeDocument(rawText, opts = {}) {
   const base = opts.base || analyzeDocument(rawText, { fileName: opts.fileName || '' })
-  const messages = buildAnalysisMessages(rawText)
+  const messages = buildAnalysisMessages(rawText, { faithful: opts.faithful })
   const res = await aiChat({
     model: opts.model,
     messages,
@@ -621,6 +639,10 @@ export async function aiGenerateOutline(analysis, opts = {}) {
     images,
     hasMap: true,
     templateOutline: opts.templateOutline || [],
+    faithful: opts.faithful,
+    targetPages: opts.targetPages,
+    audience: opts.audience,
+    tone: opts.tone,
   })
   const res = await aiChat({
     model: opts.model,
