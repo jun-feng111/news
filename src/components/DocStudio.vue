@@ -782,6 +782,17 @@ function restoreHistory(id) {
     outlineBasis.value = JSON.stringify(plan.value)
     aiAnalysisUsed.value = h.mode === 'ai'
   }
+  // 还原生成参数，保证「继续编辑」沿用原方案口径
+  if (h.genParams) {
+    const gp = h.genParams
+    targetPages.value = Number(gp.targetPages) || 0
+    audience.value = gp.audience || 'leadership'
+    tone.value = gp.tone || 'standard'
+    faithful.value = gp.faithful !== false
+    if (gp.aiModel) aiModel.value = gp.aiModel
+    onGenChange()
+    if (gp.aiModel) onModelChange()
+  }
   status.value = `已恢复历史方案「${h.projectName}」${h.outline ? '（含 AI 大纲）' : ''}，请重新上传图片素材后导出。`
 }
 
@@ -1026,6 +1037,13 @@ async function onExport() {
       pageCount: res.slideCount,
       imageCount: (tpl.meta?.imageCount ?? assets.value.length),
       mode: aiOutline.value ? 'ai' : 'local',
+      genParams: {
+        targetPages: Number(targetPages.value) || 0,
+        audience: audience.value,
+        tone: tone.value,
+        faithful: faithful.value,
+        aiModel: aiModel.value,
+      },
     })
     historyList.value = listHistory()
     status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}${pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : ''}${saved.ok ? ' · 已存入历史' : ''}），请查看浏览器下载。`
