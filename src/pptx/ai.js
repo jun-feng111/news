@@ -19,14 +19,23 @@ export const DEFAULT_AI_MODELS = [
   { id: 'step-5', name: 'Step 5', hint: '阶跃星辰' },
 ]
 
+const TARGET_PAGES = [0, 10, 15, 20]
+const AUDIENCES = ['leadership', 'technical', 'procurement']
+const TONES = ['standard', 'concise', 'detailed']
+
 export function getAiConfig() {
-  const fallback = { model: DEFAULT_MODEL, proxyBase: '', auto: true }
+  const fallback = { model: DEFAULT_MODEL, proxyBase: '', auto: true, targetPages: 0, audience: 'leadership', tone: 'standard', faithful: true }
   try {
     const raw = JSON.parse(localStorage.getItem(CFG_KEY) || '{}')
     return {
       model: typeof raw.model === 'string' && raw.model ? raw.model : fallback.model,
       proxyBase: typeof raw.proxyBase === 'string' ? raw.proxyBase.trim().replace(/\/+$/, '') : '',
       auto: raw.auto !== false,
+      // 生成参数需跨刷新持久化：非法值回退到默认，保证提示词注入稳定
+      targetPages: TARGET_PAGES.includes(Number(raw.targetPages)) ? Number(raw.targetPages) : 0,
+      audience: AUDIENCES.includes(raw.audience) ? raw.audience : 'leadership',
+      tone: TONES.includes(raw.tone) ? raw.tone : 'standard',
+      faithful: raw.faithful !== false,
     }
   } catch {
     return fallback

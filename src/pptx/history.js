@@ -24,7 +24,7 @@ function persist(items) {
 
 /**
  * 保存一份方案快照
- * @param {{ plan: object, outline: object|null, sourceName: string, rawText: string, imageCount: number, mode: string }} item
+ * @param {{ plan: object, outline: object|null, sourceName: string, rawText: string, imageCount: number, mode: string, genParams?: object }} item
  */
 export function saveHistory(item) {
   const plan = item?.plan || {}
@@ -39,6 +39,8 @@ export function saveHistory(item) {
     mode: item.mode || 'local',
     pageCount: item.pageCount || 0,
     imageCount: item.imageCount || 0,
+    // 生成参数随方案一起保存，恢复后继续编辑时保持同一套口径
+    genParams: item.genParams ? JSON.parse(JSON.stringify(item.genParams)) : null,
     // 完整分析结果与大纲，恢复后可继续编辑/重新导出；rawText 截断避免 localStorage 超限
     plan: JSON.parse(JSON.stringify(plan)),
     outline: item.outline ? JSON.parse(JSON.stringify(item.outline)) : null,

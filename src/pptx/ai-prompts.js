@@ -89,7 +89,9 @@ function compactAnalysis(analysis = {}) {
 export function buildOutlineMessages(analysis, opts = {}) {
   const images = (opts.images || []).filter(Boolean)
   const faithful = opts.faithful === true
-  const targetPages = Math.max(6, Math.min(24, Number(opts.targetPages) || 0))
+  // 0 = 自动模式（提示词走默认 15-18 页），不能被 clamp 成 6 页
+  const rawPages = Number(opts.targetPages) || 0
+  const targetPages = rawPages > 0 ? Math.max(6, Math.min(24, rawPages)) : 0
   const audienceMap = { leadership: '公司领导/决策层：突出投资回报、风险可控、整体进度与效益', technical: '技术/业务负责人：突出技术路线、接口边界、参数响应与实施细节', procurement: '采购/商务：突出配置清单、服务承诺、报价边界与验收标准' }
   const audience = audienceMap[opts.audience] || ''
   const toneMap = { concise: '精简：每页只讲一个核心观点，文案尽量短，适合高层快速过会', detailed: '详尽：保留更多技术细节与响应条目，适合技术评审与标书支撑' }
