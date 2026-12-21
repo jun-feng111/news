@@ -2,8 +2,10 @@
 // .docx 通过 JSZip 读取 word/document.xml 与 word/media 下的内嵌图片
 
 import JSZip from 'jszip'
+import { parseSpreadsheetFile } from './xlssparse.js'
 
 const TEXT_EXT = ['txt', 'md', 'markdown', 'text']
+const SHEET_EXT = ['xlsx', 'xlsm', 'xls', 'csv']
 const MIME_BY_EXT = {
   png: 'image/png',
   jpg: 'image/jpeg',
@@ -138,6 +140,13 @@ export async function parseDocumentFile(file) {
   if (ext === 'doc') {
     throw new Error('暂不支持旧版 .doc 二进制格式，请在 Word/WPS 中“另存为 .docx”后再上传，或直接复制文本粘贴。')
   }
+  if (ext === 'xls') {
+    throw new Error('暂不支持旧版 .xls 二进制表格，请在 Excel/WPS 中“另存为 .xlsx”后再上传，或导出为 .csv。')
+  }
+  if (SHEET_EXT.includes(ext) || (!ext && /spreadsheet|excel|csv/.test(file.type || ''))) {
+    const res = await parseSpreadsheetFile(file)
+    return res
+  }
   if (TEXT_EXT.includes(ext) || (!ext && /^text\//.test(file.type || ''))) {
     const buf = await file.arrayBuffer()
     const text = decodeTextBuffer(buf)
@@ -153,5 +162,5 @@ export async function parseDocumentFile(file) {
   if (ext === 'pdf') {
     throw new Error('暂不支持直接解析 PDF，请复制 PDF 文字粘贴到文本框，或将 Word 源文件另存为 .docx 上传。')
   }
-  throw new Error(`不支持的文件类型：.${ext}，请上传 .docx / .txt / .md 文件`)
+  throw new Error(`不支持的文件类型：.${ext}，请上传 .docx / .txt / .md 文档或 .xlsx / .csv 表格`)
 }

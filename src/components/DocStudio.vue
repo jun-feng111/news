@@ -41,7 +41,7 @@
     <div class="mb-3">
       <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">1. 导入客户资料</h2>
       <p class="text-xs" style="color: var(--text-secondary)">
-        上传 Word（.docx）/ 文本（.txt / .md），或直接粘贴需求文字；本地规则解析在浏览器完成。开启 AI 辅助时，文档文字会发送至腾讯云 TokenHub 用于梳理与生成大纲，图片不上传
+        上传 Word（.docx）、Excel（.xlsx / .csv）、文本（.txt / .md），或直接粘贴需求文字；表格内容会自动提取为可分析文本。本地解析在浏览器完成；开启 AI 辅助时，文字会发送至腾讯云 TokenHub，图片不上传
       </p>
     </div>
 
@@ -56,8 +56,8 @@
       >
         <div class="text-3xl mb-2">📥</div>
         <div class="text-sm font-semibold" style="color: var(--text-primary)">点击选择或把文件拖到这里</div>
-        <div class="text-xs mt-1" style="color: var(--text-muted)">支持 .docx / .txt / .md 文档；也可以同时拖入现场照片、产品图、地图截图</div>
-        <input ref="docInput" type="file" accept=".docx,.txt,.md,.markdown" class="hidden" @change="onDocPick" />
+        <div class="text-xs mt-1" style="color: var(--text-muted)">支持 .docx / .txt / .md 文档与 .xlsx / .csv 表格；也可以同时拖入现场照片、产品图、地图截图</div>
+        <input ref="docInput" type="file" accept=".docx,.txt,.md,.markdown,.xlsx,.xlsm,.csv" class="hidden" @change="onDocPick" />
       </div>
       <p v-if="parsing" class="text-xs mt-3" style="color: var(--accent-blue)">正在解析文档并梳理需求逻辑…</p>
       <p v-if="error" class="text-xs mt-3 status-error">{{ error }}</p>
@@ -96,6 +96,36 @@
         <span class="flex-1"></span>
         <button v-if="aiAnalysisUsed && aiLocalBackup" class="ghost-btn small" :disabled="!!aiBusy" @click="restoreLocalAnalysis">恢复本地规则</button>
         <button class="ghost-btn small" :disabled="!!aiBusy" @click="resetAll">重新导入</button>
+      </div>
+
+      <!-- 表格解析预览 -->
+      <div v-if="parsedTables.length" class="card-base p-4 mb-6">
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="text-sm font-semibold" style="color: var(--text-primary)">📊 表格已提取</span>
+          <span class="text-xs" style="color: var(--text-muted)">共 {{ parsedTables.length }} 个工作表，内容已并入需求分析与 PPT 生成</span>
+        </div>
+        <div class="flex flex-wrap gap-2 mb-3">
+          <button
+            v-for="(t, i) in parsedTables"
+            :key="i"
+            class="ghost-btn small"
+            :class="{ active: activeSheet === i }"
+            @click="activeSheet = i"
+          >{{ t.sheet }}（{{ t.rowCount }} 行）</button>
+        </div>
+        <div v-if="activeTable" class="table-preview-wrap">
+          <table class="table-preview">
+            <thead><tr><th v-for="(h, i) in activeTable.header" :key="i">{{ h }}</th></tr></thead>
+            <tbody>
+              <tr v-for="(r, i) in activeTable.rows.slice(0, 8)" :key="i">
+                <td v-for="(c, j) in r" :key="j">{{ c || '—' }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs mt-2" style="color: var(--text-muted)">
+          仅预览前 8 行，完整表格内容已用于分析与生成；如列识别有误，可在下方“确认分析结果”中手工修改需求与参数。
+        </p>
       </div>
 
       <div v-if="plan.warnings?.length" class="warn-box mb-6">
@@ -401,6 +431,9 @@ const exporting = ref(false)
 const status = ref('')
 const statusError = ref(false)
 const lastDocText = ref('')
+const parsedTables = ref([])
+const activeSheet = ref(0)
+const activeTable = computed(() => parsedTables.value[activeSheet.value] || null)
 
 // ---------- AI 状态 ----------
 const aiCfg = getAiConfig()
@@ -532,6 +565,8 @@ function resetAll() {
   rawText.value = ''
   sourceName.value = ''
   lastDocText.value = ''
+  parsedTables.value = []
+  activeSheet.value = 0
   assets.value = []
   mapMode.value = 'auto'
   mapPointsText.value = ''
@@ -707,6 +742,7 @@ function runAnalysis(text, name) {
     aiOutline.value = null
     outlineBasis.value = ''
     aiError.value = ''
+    parsedTables.value = []
     mapPointsText.value = (plan.value.points || []).join('\n')
     const meta = plan.value.meta
     mapCaption.value = `${meta.clientName || meta.projectName || '项目'}· 点位与作业路线示意图`
@@ -755,6 +791,8 @@ async function handleDocFile(file) {
     }
     rawText.value = res.text
     runAnalysis(res.text, file.name)
+    parsedTables.value = res.tables || []
+    activeSheet.value = 0
     if (res.warnings?.length) error.value = res.warnings.join(' ')
   } catch (e) {
     error.value = e?.message || String(e)
@@ -1036,6 +1074,37 @@ async function onExport() {
   font-size: 12px;
   padding: 6px 12px;
   border-radius: 8px;
+}
+.ghost-btn.small.active {
+  color: var(--accent-blue);
+  border-color: var(--accent-blue);
+  background: rgba(11, 95, 165, 0.1);
+}
+.table-preview-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.table-preview {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.table-preview th,
+.table-preview td {
+  padding: 7px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+.table-preview th {
+  background: var(--bg-secondary, rgba(127, 143, 165, 0.1));
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.table-preview tr:last-child td {
+  border-bottom: none;
 }
 .link-btn {
   color: var(--accent-blue);

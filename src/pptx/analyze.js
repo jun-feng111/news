@@ -395,7 +395,7 @@ function extractMeta(text, sections, domain, fileName = '') {
   ])
   if (!projectName) {
     // 优先取文档首行标题（去掉 markdown #），其次找像项目名的章节标题，排除“项目背景/项目概况”等通用小节
-    const first = (text.split('\n').map((s) => s.trim()).find(Boolean) || '').replace(/^#+\s*/, '').replace(/^【|】$/g, '')
+    const first = (text.split('\n').map((s) => s.trim()).find((s) => s && !/^#{0,4}\s*工作表[：:]/.test(s)) || '').replace(/^#+\s*/, '').replace(/^【|】$/g, '')
     const generic = /背景|概况|概述|目标|需求|范围|内容|要求|计划|保障|清单|说明|参数|分析|现状|痛点|预算|验收|原则|标准|服务|建设内容|实施/
     if (first.length >= 4 && first.length <= 40 && /(方案|项目|需求|采购|建设)/.test(first) && (first.length >= 12 || !generic.test(first))) projectName = first
   }
@@ -486,7 +486,7 @@ function extractParams(text) {
     if (!kv) continue
     const label = kv[1].trim()
     const value = kv[2].trim()
-    if (/^(客户|采购人|甲方|项目名称|方案名称|项目地点|实施地点|服务地点|日期|时间|编制|汇报|联系人|电话|邮箱|地址|公司|编制单位|汇报人)/.test(label)) continue
+    if (/^(客户|采购人|甲方|项目名称|方案名称|项目地点|实施地点|服务地点|日期|时间|编制|汇报|联系人|电话|邮箱|地址|公司|编制单位|汇报人|工作表)/.test(label)) continue
     if (/[。；;]/.test(value) && value.length > 18) continue
     if (extras.length >= 8) break
     if (params.some((p) => p.label === label)) continue
@@ -513,7 +513,7 @@ function extractRequirements(text, sections) {
   const rawSentences = []
   for (const line of text.split('\n')) {
     const t = line.trim()
-    if (!t || t.startsWith('#')) continue
+    if (!t || t.startsWith('#') || t.includes('|')) continue
     for (const s of t.split(/(?<=[。；;！!？?])\s*/)) {
       const c = s.replace(/^[\-–—•·●▪○\d]+[、.．)）]\s*/, '').trim()
       if (c.length >= 8) rawSentences.push(c)
@@ -668,9 +668,42 @@ export function extractPoints(text, meta) {
   return pts.slice(0, 8)
 }
 
+// 从 Markdown 表格中提取可用于规则分析的干净行：键值项进参数，含约束词的单元格进需求
+export function tableAnalysisLines(text = '') {
+  const blocks = []
+  let cur = null
+  for (const raw of String(text).split('\n')) {
+    const t = raw.trim()
+    if (/^\|[\s|:-]+\|$/.test(t)) continue
+    if (t.startsWith('|') && t.endsWith('|')) {
+      const cells = t.slice(1, -1).split('|').map((c) => c.trim())
+      if (!cur) cur = { header: cells, rows: [] }
+      else cur.rows.push(cells)
+    } else if (cur) {
+      blocks.push(cur)
+      cur = null
+    }
+  }
+  if (cur) blocks.push(cur)
+  const lines = []
+  for (const b of blocks) {
+    for (const row of b.rows) {
+      row.forEach((cell, i) => {
+        const v = String(cell || '').trim()
+        if (!v) return
+        const h = String(b.header?.[i] || '').trim()
+        const generic = !h || /^列\d+$/.test(h) || /备注|说明|要求|需求|内容/.test(h)
+        if (generic && /需|应|须|必须|不低于|至少|支持|具备|确保|提供|满足/.test(v)) lines.push(v.slice(0, 120))
+        else if (h && !/^列\d+$/.test(h)) lines.push(`${h}：${v.slice(0, 60)}`)
+      })
+    }
+  }
+  return lines
+}
+
 /**
  * 主入口：分析需求文档
- * @param {string} rawText 文档纯文本
+ * @param {string} rawText 文档纯文本（可含 Markdown 表格，来自 .docx 或导入的 .xlsx/.csv）
  * @param {{ fileName?: string, imageCount?: number }} opts
  */
 export function analyzeDocument(rawText, opts = {}) {
@@ -681,8 +714,10 @@ export function analyzeDocument(rawText, opts = {}) {
   const { lead, sections } = splitSections(text)
   const meta = extractMeta(text, sections, domain, opts.fileName || '')
   const sentences = sentencesOf(text.split('\n'))
-  const { params, extras } = extractParams(text)
-  const requirements = extractRequirements(text, sections)
+  const tableLines = tableAnalysisLines(text)
+  const analysisText = tableLines.length ? `${text}\n${tableLines.join('\n')}` : text
+  const { params, extras } = extractParams(analysisText)
+  const requirements = extractRequirements(analysisText, sections)
   const painPoints = extractPainPoints(sentences)
   const reqTitles = new Set(requirements.map((r) => r.title))
   const goals = extractGoals(sentences, reqTitles)
