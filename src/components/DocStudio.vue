@@ -16,7 +16,44 @@
           <input v-model="aiAuto" type="checkbox" class="ai-check" @change="onAiAutoChange" />
           导入后自动用 AI 梳理并生成大纲
         </label>
+        <button class="ghost-btn small" @click="showGenSettings = !showGenSettings">{{ showGenSettings ? '收起生成设置' : '生成设置' }}</button>
         <button class="ghost-btn small" @click="showAiSettings = !showAiSettings">{{ showAiSettings ? '收起设置' : 'AI 设置' }}</button>
+      </div>
+      <div v-if="showGenSettings" class="ai-settings mt-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3">
+          <label class="field">
+            <span class="field-label">正文页数</span>
+            <select v-model="targetPages" class="field-input" @change="onGenChange">
+              <option :value="0">自动（15-18 页）</option>
+              <option :value="10">精简（约 10 页）</option>
+              <option :value="15">标准（约 15 页）</option>
+              <option :value="20">详尽（约 20 页）</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">汇报受众</span>
+            <select v-model="audience" class="field-input" @change="onGenChange">
+              <option value="leadership">公司领导 / 决策层</option>
+              <option value="technical">技术 / 业务负责人</option>
+              <option value="procurement">采购 / 商务</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">表达详略</span>
+            <select v-model="tone" class="field-input" @change="onGenChange">
+              <option value="standard">标准</option>
+              <option value="concise">精简（高层过会）</option>
+              <option value="detailed">详尽（技术评审）</option>
+            </select>
+          </label>
+          <label class="flex items-start gap-2 text-xs cursor-pointer" style="color: var(--text-secondary)">
+            <input v-model="faithful" type="checkbox" class="ai-check mt-1" @change="onGenChange" />
+            <span>忠实原文模式：数字、名称、单位逐字保留，禁止 AI 润色改写（售前校对推荐开启）</span>
+          </label>
+        </div>
+        <p class="text-xs mt-2 leading-relaxed" style="color: var(--text-muted)">
+          生成参数会写入提示词影响 AI 大纲；导出的 PPT 每页都带有演讲备注（口播稿），可在 PowerPoint / WPS 的「备注」中查看和编辑。
+        </p>
       </div>
       <div v-if="showAiSettings" class="ai-settings mt-3">
         <label class="field">
@@ -80,6 +117,28 @@
         </button>
         <button class="ghost-btn" :disabled="parsing" @click="useSample">载入示例需求</button>
         <span class="text-xs" style="color: var(--text-muted)">示例可帮助快速体验完整流程</span>
+      </div>
+
+      <div class="history-block mt-6 pt-5" style="border-top: 1px dashed var(--border)">
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="field-group-title !mb-0">历史方案（保存在本机浏览器，最多 12 份）</span>
+          <span class="flex-1"></span>
+          <button v-if="historyList.length" class="ghost-btn small" @click="onClearHistory">清空历史</button>
+        </div>
+        <p v-if="!historyList.length" class="text-xs" style="color: var(--text-muted)">还没有历史方案。每次导出后会自动保存一份，下次打开页面可在这里恢复继续修改。</p>
+        <div v-else class="history-list">
+          <div v-for="h in historyList" :key="h.id" class="history-item">
+            <div class="min-w-0 flex-1">
+              <div class="text-sm font-semibold truncate" style="color: var(--text-primary)">{{ h.projectName }}</div>
+              <div class="text-xs mt-0.5" style="color: var(--text-muted)">
+                {{ h.clientName || '未填写客户' }} · {{ h.pageCount }} 页 · {{ h.mode === 'ai' ? 'AI 大纲' : '本地规则' }} · {{ h.imageCount }} 张图 · {{ h.savedAt?.slice(0, 16)?.replace('T', ' ') || '' }}
+              </div>
+            </div>
+            <button class="ghost-btn small" @click="restoreHistory(h.id)">恢复</button>
+            <button class="icon-btn" title="删除这条" @click="onRemoveHistory(h.id)">✕</button>
+          </div>
+        </div>
+        <p class="text-xs mt-2" style="color: var(--text-muted)">历史只保存文字分析结果与大纲，不保存图片；恢复后请重新上传需要的现场照片。</p>
       </div>
     </div>
 
@@ -373,6 +432,7 @@ import { checkAiStatus, fetchAiModels, getAiConfig, saveAiConfig, DEFAULT_AI_MOD
 import { aiAnalyzeDocument, aiGenerateOutline, buildAiDeck, outlineStats } from '../pptx/aideck.js'
 import PptStyleBar from './PptStyleBar.vue'
 import { pptStyle, pptStyleOptions, pptStyleTemplateOutline } from '../pptx/template-style.js'
+import { listHistory, saveHistory, removeHistory, clearHistory } from '../pptx/history.js'
 
 const TAG_OPTIONS = [...Object.keys(SOLUTION_BY_TAG).filter((t) => t !== '综合要求'), '综合要求']
 
@@ -446,6 +506,12 @@ const aiModel = ref(aiCfg.model)
 const aiProxyBase = ref(aiCfg.proxyBase)
 const aiAuto = ref(aiCfg.auto)
 const showAiSettings = ref(false)
+const showGenSettings = ref(false)
+const targetPages = ref(aiCfg.targetPages ?? 0)
+const audience = ref(aiCfg.audience || 'leadership')
+const tone = ref(aiCfg.tone || 'standard')
+const faithful = ref(aiCfg.faithful !== false)
+const historyList = ref(listHistory())
 const aiBusy = ref('')
 const aiAnalysisUsed = ref(false)
 const aiLocalBackup = ref(null)
@@ -619,6 +685,7 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
         model: aiModel.value,
         fileName: sourceName.value,
         proxyBase: aiProxyBase.value,
+        faithful: faithful.value,
       })
       if (token !== aiRunToken) return
       applyPlanToUi(analysis)
@@ -644,6 +711,10 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
       images: buildImageInfoForAi(),
       proxyBase: aiProxyBase.value,
       templateOutline: pptStyleTemplateOutline(),
+      faithful: faithful.value,
+      targetPages: targetPages.value,
+      audience: audience.value,
+      tone: tone.value,
     })
     if (token !== aiRunToken) return
     aiOutline.value = outline
@@ -685,6 +756,43 @@ function restoreLocalAnalysis() {
 
 function onModelChange() {
   saveAiConfig({ model: aiModel.value })
+}
+
+function onGenChange() {
+  saveAiConfig({
+    targetPages: Number(targetPages.value) || 0,
+    audience: audience.value,
+    tone: tone.value,
+    faithful: faithful.value,
+  })
+}
+
+function restoreHistory(id) {
+  const h = listHistory().find((x) => x.id === id)
+  if (!h) return
+  error.value = ''
+  historyList.value = listHistory()
+  resetAll()
+  sourceName.value = h.sourceName || '历史方案'
+  rawText.value = h.rawText || ''
+  lastDocText.value = h.rawText || ''
+  applyPlanToUi(clonePlan(h.plan))
+  if (h.outline) {
+    aiOutline.value = h.outline
+    outlineBasis.value = JSON.stringify(plan.value)
+    aiAnalysisUsed.value = h.mode === 'ai'
+  }
+  status.value = `已恢复历史方案「${h.projectName}」${h.outline ? '（含 AI 大纲）' : ''}，请重新上传图片素材后导出。`
+}
+
+function onRemoveHistory(id) {
+  removeHistory(id)
+  historyList.value = listHistory()
+}
+
+function onClearHistory() {
+  clearHistory()
+  historyList.value = []
 }
 
 function onAiAutoChange() {
@@ -910,7 +1018,17 @@ async function onExport() {
     }
     if (!tpl) tpl = buildDeck(plan.value, deckOptions.value)
     const res = await exportPptx(tpl, tpl.values)
-    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}${pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : ''}），请查看浏览器下载。`
+    const saved = saveHistory({
+      plan: plan.value,
+      outline: aiOutline.value,
+      sourceName: sourceName.value,
+      rawText: lastDocText.value || rawText.value,
+      pageCount: res.slideCount,
+      imageCount: (tpl.meta?.imageCount ?? assets.value.length),
+      mode: aiOutline.value ? 'ai' : 'local',
+    })
+    historyList.value = listHistory()
+    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}${pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : ''}${saved.ok ? ' · 已存入历史' : ''}），请查看浏览器下载。`
   } catch (e) {
     console.error('[doc-studio] export failed', e)
     statusError.value = true
@@ -1079,6 +1197,20 @@ async function onExport() {
   color: var(--accent-blue);
   border-color: var(--accent-blue);
   background: rgba(11, 95, 165, 0.1);
+}
+.history-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 10px;
+}
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-card, rgba(20, 20, 28, 0.6));
 }
 .table-preview-wrap {
   overflow-x: auto;
