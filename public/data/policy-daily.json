@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T05:30:45.773Z",
-  "total": 30,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T06:04:41.406Z",
+  "total": 31,
   "regionCounts": {
     "国内": 14,
-    "国际": 16
+    "国际": 17
   },
   "groups": {
     "医疗与医院": 11,
-    "机器人与人工智能": 18,
+    "机器人与人工智能": 19,
     "环卫与低速无人车": 2,
     "广东地方": 0,
     "国家级": 3
   },
   "tagCounts": {
     "医疗与医院": 11,
-    "机器人与人工智能": 18,
+    "机器人与人工智能": 19,
     "环卫与低速无人车": 2,
     "广东地方": 0,
     "国家级": 3
@@ -496,6 +496,28 @@
       ],
       "note": "机器人产业政策，可作为行业趋势与公司定位背书。",
       "summary": ""
+    },
+    {
+      "id": "policy-7w9xlf",
+      "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+      "url": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+      "source": "英国政府 · 人工智能公告",
+      "region": "国际",
+      "area": "英国",
+      "sourceType": "国际官方",
+      "published": "2026-12-20",
+      "tags": [
+        "机器人与人工智能"
+      ],
+      "relevance": "行业相关",
+      "topics": [
+        "人工智能+"
+      ],
+      "keywords": [
+        "AI"
+      ],
+      "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
+      "summary": "The Ministry of Defence is working with British company Valarian to build a secure system for storing and sharing sensitive military data."
     },
     {
       "id": "policy-3pzzxr",
