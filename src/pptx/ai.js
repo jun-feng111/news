@@ -19,7 +19,13 @@ export const DEFAULT_AI_MODELS = [
   { id: 'step-5', name: 'Step 5', hint: '阶跃星辰' },
 ]
 
-const TARGET_PAGES = [0, 10, 15, 20]
+// 正文页数：0=自动；自定义值限制在 6-24（与提示词侧 clamp 保持一致）
+const PAGE_PRESETS = [0, 10, 15, 20]
+function normalizeTargetPages(v) {
+  const n = Number(v)
+  if (!Number.isFinite(n) || n <= 0) return 0
+  return Math.max(6, Math.min(24, Math.round(n)))
+}
 const AUDIENCES = ['leadership', 'technical', 'procurement']
 const TONES = ['standard', 'concise', 'detailed']
 
@@ -32,7 +38,7 @@ export function getAiConfig() {
       proxyBase: typeof raw.proxyBase === 'string' ? raw.proxyBase.trim().replace(/\/+$/, '') : '',
       auto: raw.auto !== false,
       // 生成参数需跨刷新持久化：非法值回退到默认，保证提示词注入稳定
-      targetPages: TARGET_PAGES.includes(Number(raw.targetPages)) ? Number(raw.targetPages) : 0,
+      targetPages: normalizeTargetPages(raw.targetPages),
       audience: AUDIENCES.includes(raw.audience) ? raw.audience : 'leadership',
       tone: TONES.includes(raw.tone) ? raw.tone : 'standard',
       faithful: raw.faithful !== false,
