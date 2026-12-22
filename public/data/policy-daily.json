@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T06:04:41.406Z",
-  "total": 31,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T06:58:02.956Z",
+  "total": 30,
   "regionCounts": {
     "国内": 14,
-    "国际": 17
+    "国际": 16
   },
   "groups": {
-    "医疗与医院": 11,
-    "机器人与人工智能": 19,
+    "医疗与医院": 10,
+    "机器人与人工智能": 18,
     "环卫与低速无人车": 2,
     "广东地方": 0,
     "国家级": 3
   },
   "tagCounts": {
-    "医疗与医院": 11,
-    "机器人与人工智能": 19,
+    "医疗与医院": 10,
+    "机器人与人工智能": 18,
     "环卫与低速无人车": 2,
     "广东地方": 0,
     "国家级": 3
@@ -400,32 +400,6 @@
       ],
       "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
       "summary": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special contro"
-    },
-    {
-      "id": "policy-dy2pp",
-      "title": "MHRA seeks views on software and AI medical devices improvements",
-      "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
-      "source": "英国政府 · 人工智能公告",
-      "region": "国际",
-      "area": "英国",
-      "sourceType": "国际官方",
-      "published": "2026-12-11",
-      "tags": [
-        "医疗与医院",
-        "机器人与人工智能"
-      ],
-      "relevance": "重点相关",
-      "topics": [
-        "智能医疗装备/器械",
-        "人工智能+"
-      ],
-      "keywords": [
-        "MHRA",
-        "medical",
-        "AI"
-      ],
-      "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。 人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
-      "summary": "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission&#39;s recommendations."
     },
     {
       "id": "policy-lur50y",
