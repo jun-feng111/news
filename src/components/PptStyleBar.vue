@@ -23,7 +23,7 @@
     >
       <div class="text-sm" style="color: var(--text-primary)">把 .pptx 模板拖到这里，或点击选择文件</div>
       <div class="text-xs mt-1" style="color: var(--text-muted)">
-        支持 4:3 / 16:9 模板；只提取风格（配色 / 字体 / 封面底图 / 参考页序），模板文件不上传服务器，输出统一按 16:9 排版
+        支持 4:3 / 16:9、最大 500MB 模板；完整导入页面结构 / 版式 / 图片 / 母版 / 配色，只替换正文内容，其余保持与模板一致。文件仅在本地浏览器处理，不上传服务器
       </div>
     </div>
 
@@ -58,22 +58,30 @@
 
       <div class="flex flex-wrap items-center gap-x-4 gap-y-2 mt-3">
         <label class="flex items-center gap-1.5 text-xs cursor-pointer" style="color: var(--text-secondary)">
-          <input v-model="pptStyle.useTheme" type="checkbox" class="s-check" />
-          套用模板配色与字体
+          <input v-model="pptStyle.fullReuse" type="checkbox" class="s-check" />
+          <span>完整复用模板（保留结构、版式、图片、母版，只换文字）</span>
         </label>
-        <label
-          v-if="pptStyle.coverBg || pptStyle.coverColor"
-          class="flex items-center gap-1.5 text-xs cursor-pointer"
-          style="color: var(--text-secondary)"
-        >
-          <input v-model="pptStyle.useCover" type="checkbox" class="s-check" />
-          {{ pptStyle.coverBg ? '封面与结尾沿用模板底图' : '封面沿用模板底色' }}
-        </label>
+        <template v-if="!pptStyle.fullReuse">
+          <label class="flex items-center gap-1.5 text-xs cursor-pointer" style="color: var(--text-secondary)">
+            <input v-model="pptStyle.useTheme" type="checkbox" class="s-check" />
+            套用模板配色与字体
+          </label>
+          <label
+            v-if="pptStyle.coverBg || pptStyle.coverColor"
+            class="flex items-center gap-1.5 text-xs cursor-pointer"
+            style="color: var(--text-secondary)"
+          >
+            <input v-model="pptStyle.useCover" type="checkbox" class="s-check" />
+            {{ pptStyle.coverBg ? '封面与结尾沿用模板底图' : '封面沿用模板底色' }}
+          </label>
+        </template>
         <span class="flex-1"></span>
         <button class="s-link" @click="clearPptStyle">移除模板，用默认风格</button>
       </div>
       <p class="text-xs mt-2" style="color: var(--text-muted)">
-        只提取模板的配色、字体、封面底图与页序，正文内容全部来自你的需求文档、图片素材与点位地图，不会复用模板原文。
+        {{ pptStyle.fullReuse
+          ? '完整复用：输出 PPT 与模板的页面结构、图形、图片、配色、母版完全一致，仅把文字替换为本次方案内容；页数不足时自动复制模板版式页，多余页自动移除。'
+          : '仅提取模板的配色、字体、封面底图与页序，正文按统一 16:9 版式重新排版。' }}
       </p>
     </template>
 

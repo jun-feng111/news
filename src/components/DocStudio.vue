@@ -95,7 +95,7 @@
       >
         <div class="text-3xl mb-2">📥</div>
         <div class="text-sm font-semibold" style="color: var(--text-primary)">点击选择或把文件拖到这里</div>
-        <div class="text-xs mt-1" style="color: var(--text-muted)">支持 .docx / .txt / .md 文档、.xlsx / .csv 表格与 .pptx 演示文稿；PPT 会按页提取标题、正文、表格、备注、图表与图片。也可以同时拖入现场照片、产品图、地图截图</div>
+        <div class="text-xs mt-1" style="color: var(--text-muted)">支持 .docx / .txt / .md 文档、.xlsx / .csv 表格与 .pptx 演示文稿（单文件最大 500MB）；PPT 会按页提取标题、正文、表格、备注、图表与图片。也可以同时拖入现场照片、产品图、地图截图</div>
         <input ref="docInput" type="file" accept=".docx,.docm,.txt,.md,.markdown,.xlsx,.xlsm,.csv,.pptx,.pptm" class="hidden" @change="onDocPick" />
       </div>
       <p v-if="parsing" class="text-xs mt-3" style="color: var(--accent-blue)">正在解析文档并梳理需求逻辑…</p>
@@ -462,7 +462,7 @@ import { LAYOUT_LABELS, pageSummary } from '../pptx/template.js'
 import { checkAiStatus, fetchAiModels, getAiConfig, saveAiConfig, DEFAULT_AI_MODELS } from '../pptx/ai.js'
 import { aiAnalyzeDocument, aiGenerateOutline, buildAiDeck, outlineStats } from '../pptx/aideck.js'
 import PptStyleBar from './PptStyleBar.vue'
-import { pptStyle, pptStyleOptions, pptStyleTemplateOutline } from '../pptx/template-style.js'
+import { pptStyle, pptStyleOptions, pptStyleTemplateOutline, pptCloneOptions } from '../pptx/template-style.js'
 import { listHistory, saveHistory, removeHistory, clearHistory } from '../pptx/history.js'
 
 const TAG_OPTIONS = [...Object.keys(SOLUTION_BY_TAG).filter((t) => t !== '综合要求'), '综合要求']
@@ -962,7 +962,8 @@ async function handleDocFile(file) {
   parsing.value = true
   error.value = ''
   try {
-    if (file.size > 20 * 1024 * 1024) throw new Error('文档超过 20MB，请精简后再上传')
+    if (file.size > 500 * 1024 * 1024) throw new Error('文档超过 500MB，请精简后再上传')
+    if (file.size > 80 * 1024 * 1024) status.value = `文件较大（${(file.size / 1024 / 1024).toFixed(0)}MB），正在本地解析，请稍候…`
     const res = await parseDocumentFile(file)
     if (!res.text || res.text.trim().length < 20) throw new Error('文档中没有读取到足够的文字内容，请检查文件是否为空或为扫描件')
     // 文档内嵌图片自动收入素材库
@@ -1038,6 +1039,17 @@ function removeAsset(uid) {
   assets.value = assets.value.filter((a) => a.uid !== uid)
 }
 
+function downloadBlob(blob, fileName) {
+  const url = URL.createObjectURL(blob)
+  const a = document.createElement('a')
+  a.href = url
+  a.download = fileName
+  document.body.appendChild(a)
+  a.click()
+  a.remove()
+  setTimeout(() => URL.revokeObjectURL(url), 30000)
+}
+
 const deckOptions = computed(() => ({
   ...pptStyleOptions(),
   images: assets.value
@@ -1098,7 +1110,26 @@ async function onExport() {
       }
     }
     if (!tpl) tpl = buildDeck(plan.value, deckOptions.value)
-    const res = await exportPptx(tpl, tpl.values)
+
+    const cloneOpts = pptCloneOptions()
+    let res
+    if (cloneOpts) {
+      // 完整复用模板：以模板为骨架，只替换文字，保留结构/图片/母版
+      status.value = '正在按模板结构生成 PPT，请稍候…'
+      const { cloneTemplateToPptx } = await import('../pptx/ppt-clone.js')
+      const cloneResult = await cloneTemplateToPptx(cloneOpts.template, tpl.pages || [], tpl.values || {}, {
+        onProgress: (msg) => { status.value = msg },
+        withNotes: true,
+      })
+      const client = String(tpl.values?.clientName || '').trim()
+      const project = String(tpl.values?.projectName || '售前方案').trim()
+      const prefix = client && !project.includes(client) ? `${client}-` : ''
+      const fileName = `${(prefix + project).replace(/[\\/:*?"<>|\r\n]+/g, '_').replace(/\s+/g, ' ').trim().slice(0, 60)}.pptx`
+      downloadBlob(cloneResult.blob, fileName)
+      res = { fileName, slideCount: cloneResult.slideCount }
+    } else {
+      res = await exportPptx(tpl, tpl.values)
+    }
     const saved = saveHistory({
       plan: plan.value,
       outline: aiOutline.value,
@@ -1116,7 +1147,8 @@ async function onExport() {
       },
     })
     historyList.value = listHistory()
-    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}${pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : ''}${saved.ok ? ' · 已存入历史' : ''}），请查看浏览器下载。`
+    const modeTag = cloneOpts ? ' · 完整复用模板结构' : pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : ''
+    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}${modeTag}${saved.ok ? ' · 已存入历史' : ''}），请查看浏览器下载。`
   } catch (e) {
     console.error('[doc-studio] export failed', e)
     statusError.value = true
