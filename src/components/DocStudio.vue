@@ -78,7 +78,7 @@
     <div class="mb-3">
       <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">1. 导入客户资料</h2>
       <p class="text-xs" style="color: var(--text-secondary)">
-        上传 Word（.docx）、Excel（.xlsx / .csv）、文本（.txt / .md），或直接粘贴需求文字；表格内容会自动提取为可分析文本。本地解析在浏览器完成；开启 AI 辅助时，文字会发送至腾讯云 TokenHub，图片不上传
+        上传 Word（.docx）、Excel（.xlsx / .csv）、PPT（.pptx）、文本（.txt / .md），或直接粘贴需求文字；表格与 PPT 会按页/按表提取为可分析文本，PPT 的备注、图表与图片一并整理。本地解析在浏览器完成；开启 AI 辅助时，文字会发送至腾讯云 TokenHub，图片不上传
       </p>
     </div>
 
@@ -93,8 +93,8 @@
       >
         <div class="text-3xl mb-2">📥</div>
         <div class="text-sm font-semibold" style="color: var(--text-primary)">点击选择或把文件拖到这里</div>
-        <div class="text-xs mt-1" style="color: var(--text-muted)">支持 .docx / .txt / .md 文档与 .xlsx / .csv 表格；也可以同时拖入现场照片、产品图、地图截图</div>
-        <input ref="docInput" type="file" accept=".docx,.txt,.md,.markdown,.xlsx,.xlsm,.csv" class="hidden" @change="onDocPick" />
+        <div class="text-xs mt-1" style="color: var(--text-muted)">支持 .docx / .txt / .md 文档、.xlsx / .csv 表格与 .pptx 演示文稿；PPT 会按页提取标题、正文、表格、备注、图表与图片。也可以同时拖入现场照片、产品图、地图截图</div>
+        <input ref="docInput" type="file" accept=".docx,.docm,.txt,.md,.markdown,.xlsx,.xlsm,.csv,.pptx,.pptm" class="hidden" @change="onDocPick" />
       </div>
       <p v-if="parsing" class="text-xs mt-3" style="color: var(--accent-blue)">正在解析文档并梳理需求逻辑…</p>
       <p v-if="error" class="text-xs mt-3 status-error">{{ error }}</p>
@@ -155,6 +155,35 @@
         <span class="flex-1"></span>
         <button v-if="aiAnalysisUsed && aiLocalBackup" class="ghost-btn small" :disabled="!!aiBusy" @click="restoreLocalAnalysis">恢复本地规则</button>
         <button class="ghost-btn small" :disabled="!!aiBusy" @click="resetAll">重新导入</button>
+      </div>
+
+      <!-- PPT 逐页提取预览 -->
+      <div v-if="parsedSlides.length" class="card-base p-4 mb-6">
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="text-sm font-semibold" style="color: var(--text-primary)">📑 PPT 已按页提取</span>
+          <span class="text-xs" style="color: var(--text-muted)">共 {{ parsedSlides.length }} 页，{{ parsedTables.length }} 个表格、{{ parsedCharts.length }} 个图表、{{ parsedSlides.reduce((n, s) => n + s.images, 0) }} 张图片；内容已并入需求分析与 PPT 生成</span>
+        </div>
+        <div class="ppt-slide-tabs">
+          <button
+            v-for="s in parsedSlides"
+            :key="s.no"
+            class="ghost-btn small"
+            :class="{ active: activeSlide === s.no - 1 }"
+            @click="activeSlide = s.no - 1"
+          >第 {{ s.no }} 页</button>
+        </div>
+        <div v-if="currentSlide" class="ppt-slide-detail mt-3">
+          <div class="text-sm font-semibold mb-2" style="color: var(--text-primary)">{{ currentSlide.title || '（本页未识别到标题）' }}</div>
+          <div v-if="currentSlide.paragraphs.length" class="text-xs" style="color: var(--text-secondary); white-space: pre-line">{{ currentSlide.paragraphs.slice(0, 20).map((p) => `${'　'.repeat(p.level)}${p.text}`).join('\n') }}</div>
+          <div class="flex flex-wrap gap-3 mt-3 text-xs" style="color: var(--text-muted)">
+            <span>表格 {{ currentSlide.tables }} 个</span>
+            <span>图表 {{ currentSlide.charts }} 个</span>
+            <span>图片 {{ currentSlide.images }} 张</span>
+            <span>正文 {{ currentSlide.paragraphs.length }} 段</span>
+          </div>
+          <div v-if="currentSlide.notes" class="text-xs mt-2" style="color: var(--text-muted); white-space: pre-line">演讲备注：{{ currentSlide.notes }}</div>
+        </div>
+        <p class="text-xs mt-2" style="color: var(--text-muted)">逐页预览仅显示前 20 段文字；完整内容已用于分析与生成。图片已加入下方素材库，可在导出时选用。</p>
       </div>
 
       <!-- 表格解析预览 -->
@@ -494,6 +523,10 @@ const lastDocText = ref('')
 const parsedTables = ref([])
 const activeSheet = ref(0)
 const activeTable = computed(() => parsedTables.value[activeSheet.value] || null)
+const parsedSlides = ref([])
+const parsedCharts = ref([])
+const activeSlide = ref(0)
+const currentSlide = computed(() => parsedSlides.value[activeSlide.value] || null)
 
 // ---------- AI 状态 ----------
 const aiCfg = getAiConfig()
@@ -633,6 +666,9 @@ function resetAll() {
   lastDocText.value = ''
   parsedTables.value = []
   activeSheet.value = 0
+  parsedSlides.value = []
+  parsedCharts.value = []
+  activeSlide.value = 0
   assets.value = []
   mapMode.value = 'auto'
   mapPointsText.value = ''
@@ -849,27 +885,31 @@ async function initAi() {
 
 onMounted(initAi)
 
-function runAnalysis(text, name) {
+function runAnalysis(text, name, fullText = '') {
   error.value = ''
+  const docText = fullText || text
   try {
     const res = analyzeDocument(text, { fileName: name || '' })
     plan.value = JSON.parse(JSON.stringify(res))
     sourceName.value = name || ''
-    lastDocText.value = text
+    lastDocText.value = docText
     aiAnalysisUsed.value = false
     aiLocalBackup.value = null
     aiOutline.value = null
     outlineBasis.value = ''
     aiError.value = ''
     parsedTables.value = []
+    parsedSlides.value = []
+    parsedCharts.value = []
+    activeSlide.value = 0
     mapPointsText.value = (plan.value.points || []).join('\n')
     const meta = plan.value.meta
     mapCaption.value = `${meta.clientName || meta.projectName || '项目'}· 点位与作业路线示意图`
     mapMode.value = 'auto'
     regenMap()
     // 已连接 AI 且开启自动模式时，自动完成「AI 深度梳理 + AI 生成大纲」
-    if (aiReady.value && aiAuto.value && text.trim().length >= 20) {
-      executeAiPipeline(text, { withAnalyze: true })
+    if (aiReady.value && aiAuto.value && docText.trim().length >= 20) {
+      executeAiPipeline(docText, { withAnalyze: true })
     }
   } catch (e) {
     error.value = e?.message || String(e)
@@ -909,9 +949,12 @@ async function handleDocFile(file) {
       }
     }
     rawText.value = res.text
-    runAnalysis(res.text, file.name)
+    runAnalysis(res.analyzeText || res.text, file.name, res.text)
     parsedTables.value = res.tables || []
     activeSheet.value = 0
+    parsedSlides.value = res.slides || []
+    parsedCharts.value = res.charts || []
+    activeSlide.value = 0
     if (res.warnings?.length) error.value = res.warnings.join(' ')
   } catch (e) {
     error.value = e?.message || String(e)
@@ -1229,6 +1272,20 @@ async function onExport() {
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--bg-card, rgba(20, 20, 28, 0.6));
+}
+.ppt-slide-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 116px;
+  overflow-y: auto;
+}
+.ppt-slide-detail {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-hover, rgba(127, 143, 165, 0.06));
+  line-height: 1.6;
 }
 .table-preview-wrap {
   overflow-x: auto;

@@ -1,11 +1,14 @@
-// 资料文档解析：支持 .docx / .txt / .md，全程在浏览器本地完成
+// 资料文档解析：支持 .docx / .txt / .md / .xlsx / .csv / .pptx，全程在浏览器本地完成
 // .docx 通过 JSZip 读取 word/document.xml 与 word/media 下的内嵌图片
+// .pptx 按页提取标题、正文、表格、备注、图表与图片信息
 
 import JSZip from 'jszip'
 import { parseSpreadsheetFile } from './xlssparse.js'
+import { parsePptxContent } from './pptparse.js'
 
 const TEXT_EXT = ['txt', 'md', 'markdown', 'text']
 const SHEET_EXT = ['xlsx', 'xlsm', 'xls', 'csv']
+const PPT_EXT = ['pptx', 'pptm']
 const MIME_BY_EXT = {
   png: 'image/png',
   jpg: 'image/jpeg',
@@ -143,6 +146,9 @@ export async function parseDocumentFile(file) {
   if (ext === 'xls') {
     throw new Error('暂不支持旧版 .xls 二进制表格，请在 Excel/WPS 中“另存为 .xlsx”后再上传，或导出为 .csv。')
   }
+  if (ext === 'ppt' || ext === 'pps') {
+    throw new Error('暂不支持旧版 .ppt 二进制演示文稿，请在 PowerPoint/WPS 中“另存为 .pptx”后再上传。')
+  }
   if (SHEET_EXT.includes(ext) || (!ext && /spreadsheet|excel|csv/.test(file.type || ''))) {
     const res = await parseSpreadsheetFile(file)
     return res
@@ -152,15 +158,17 @@ export async function parseDocumentFile(file) {
     const text = decodeTextBuffer(buf)
     return { name, ext: ext || 'txt', text, images: [], warnings: [] }
   }
-  if (ext === 'docx') {
-    if (/\.docm$/i.test(name)) {
-      // 启用宏的文档按 docx 解析，宏不会执行
-    }
+  if (ext === 'docx' || ext === 'docm') {
+    // 启用宏的文档按 docx 解析，宏不会执行
     const res = await parseDocx(file)
     return { name, ext: 'docx', ...res }
+  }
+  if (PPT_EXT.includes(ext) || (!ext && /presentation|powerpoint/.test(file.type || ''))) {
+    const res = await parsePptxContent(file, name)
+    return res
   }
   if (ext === 'pdf') {
     throw new Error('暂不支持直接解析 PDF，请复制 PDF 文字粘贴到文本框，或将 Word 源文件另存为 .docx 上传。')
   }
-  throw new Error(`不支持的文件类型：.${ext}，请上传 .docx / .txt / .md 文档或 .xlsx / .csv 表格`)
+  throw new Error(`不支持的文件类型：.${ext}，请上传 .docx / .txt / .md 文档、.xlsx / .csv 表格或 .pptx 演示文稿`)
 }
