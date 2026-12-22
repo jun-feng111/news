@@ -23,12 +23,14 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3">
           <label class="field">
             <span class="field-label">正文页数</span>
-            <select v-model="targetPages" class="field-input" @change="onGenChange">
-              <option :value="0">自动（15-18 页）</option>
-              <option :value="10">精简（约 10 页）</option>
-              <option :value="15">标准（约 15 页）</option>
-              <option :value="20">详尽（约 20 页）</option>
+            <select v-model="pageChoice" class="field-input" @change="onPageChoiceChange">
+              <option value="0">自动（15-18 页）</option>
+              <option value="10">精简（约 10 页）</option>
+              <option value="15">标准（约 15 页）</option>
+              <option value="20">详尽（约 20 页）</option>
+              <option value="custom">自定义页数…</option>
             </select>
+            <input v-if="pageChoice === 'custom'" v-model.number="customPages" @input="onCustomPagesInput" type="number" min="6" max="24" step="1" class="field-input mt-2" placeholder="输入 6-24 之间的页数" />
           </label>
           <label class="field">
             <span class="field-label">汇报受众</span>
@@ -540,7 +542,15 @@ const aiProxyBase = ref(aiCfg.proxyBase)
 const aiAuto = ref(aiCfg.auto)
 const showAiSettings = ref(false)
 const showGenSettings = ref(false)
+const PAGE_PRESETS = [0, 10, 15, 20]
+function clampPages(n) {
+  const v = Math.round(Number(n))
+  if (!Number.isFinite(v) || v <= 0) return 12
+  return Math.max(6, Math.min(24, v))
+}
 const targetPages = ref(aiCfg.targetPages ?? 0)
+const pageChoice = ref(PAGE_PRESETS.includes(Number(aiCfg.targetPages)) ? String(aiCfg.targetPages) : 'custom')
+const customPages = ref(PAGE_PRESETS.includes(Number(aiCfg.targetPages)) ? 12 : (Number(aiCfg.targetPages) || 12))
 const audience = ref(aiCfg.audience || 'leadership')
 const tone = ref(aiCfg.tone || 'standard')
 const faithful = ref(aiCfg.faithful !== false)
@@ -794,6 +804,20 @@ function onModelChange() {
   saveAiConfig({ model: aiModel.value })
 }
 
+function onPageChoiceChange() {
+  if (pageChoice.value === 'custom') {
+    targetPages.value = clampPages(customPages.value)
+  } else {
+    targetPages.value = Number(pageChoice.value) || 0
+  }
+  onGenChange()
+}
+
+function onCustomPagesInput() {
+  targetPages.value = clampPages(customPages.value)
+  onGenChange()
+}
+
 function onGenChange() {
   saveAiConfig({
     targetPages: Number(targetPages.value) || 0,
@@ -821,7 +845,10 @@ function restoreHistory(id) {
   // 还原生成参数，保证「继续编辑」沿用原方案口径
   if (h.genParams) {
     const gp = h.genParams
-    targetPages.value = Number(gp.targetPages) || 0
+    const restoredPages = Number(gp.targetPages) || 0
+    targetPages.value = restoredPages
+    pageChoice.value = PAGE_PRESETS.includes(restoredPages) ? String(restoredPages) : 'custom'
+    customPages.value = PAGE_PRESETS.includes(restoredPages) ? 12 : (restoredPages || 12)
     audience.value = gp.audience || 'leadership'
     tone.value = gp.tone || 'standard'
     faithful.value = gp.faithful !== false
