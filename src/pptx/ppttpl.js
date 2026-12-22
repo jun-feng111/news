@@ -221,10 +221,14 @@ function resolveTarget(baseDir, target) {
   return out.join('/')
 }
 
+const MAX_COVER_BYTES = 16 * 1024 * 1024 // 封面图超过 16MB 不做 base64 预览，避免大模板内存溢出
+
 async function readMedia(zip, mediaPath) {
   if (!mediaPath) return ''
   const f = zip.file(mediaPath)
   if (!f) return ''
+  const rawSize = f._data?.uncompressedSize || f._data?.compressedSize || 0
+  if (rawSize > MAX_COVER_BYTES) return ''
   const ext = (mediaPath.match(/\.([a-z0-9]+)$/i) || [])[1]?.toLowerCase() || ''
   const mime = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', bmp: 'image/bmp', webp: 'image/webp', svg: 'image/svg+xml' }[ext]
   if (!mime) return ''

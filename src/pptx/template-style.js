@@ -19,6 +19,9 @@ export const pptStyle = reactive({
   coverColor: '',
   useTheme: true,
   useCover: true,
+  // 完整复用模式：保留模板结构/图片/母版，只替换文字
+  fullReuse: true,
+  rawTemplate: null,
 })
 
 export async function loadPptStyle(file) {
@@ -28,14 +31,16 @@ export async function loadPptStyle(file) {
     pptStyle.error = '请上传 .pptx 格式的 PowerPoint 模板（旧版 .ppt 请先在 PowerPoint / WPS 中另存为 .pptx）'
     return
   }
-  if (file.size > 60 * 1024 * 1024) {
-    pptStyle.error = '模板文件超过 60MB，请压缩或精简后再上传'
+  if (file.size > 500 * 1024 * 1024) {
+    pptStyle.error = '模板文件超过 500MB，请压缩或精简后再上传'
     return
   }
   pptStyle.loading = true
   pptStyle.error = ''
   try {
     const buf = await file.arrayBuffer()
+    // 保留原始模板字节，供「完整复用结构与规划」导出时克隆；不解码媒体，内存友好
+    pptStyle.rawTemplate = buf
     const res = await analyzePptxTemplate(buf, name)
     let coverBg = res.coverBg || ''
     if (coverBg && typeof document !== 'undefined') {
@@ -60,6 +65,7 @@ export async function loadPptStyle(file) {
       coverColor: res.coverColor && hexLum(res.coverColor) < 0.4 ? res.coverColor : '',
       useTheme: true,
       useCover: !!coverBg || !!(res.coverColor && hexLum(res.coverColor) < 0.4),
+      fullReuse: true,
     })
   } catch (e) {
     pptStyle.error = e?.message || String(e)
@@ -85,6 +91,8 @@ export function clearPptStyle() {
     coverColor: '',
     useTheme: true,
     useCover: true,
+    fullReuse: true,
+    rawTemplate: null,
   })
 }
 
@@ -92,12 +100,23 @@ export function clearPptStyle() {
 export function pptStyleOptions() {
   if (!pptStyle.loaded || !pptStyle.theme) return {}
   const out = {}
+  // 完整复用模式由克隆引擎接管导出，pptxgenjs 的风格覆盖不再需要
+  if (pptStyle.fullReuse && pptStyle.rawTemplate) return out
   if (pptStyle.useTheme) out.templateTheme = { ...pptStyle.theme }
   if (pptStyle.useCover) {
     if (pptStyle.coverBg) out.coverBg = pptStyle.coverBg
     if (pptStyle.coverColor) out.coverBgColor = pptStyle.coverColor
   }
   return out
+}
+
+/** 完整复用模式的导出参数 */
+export function pptCloneOptions() {
+  if (!pptStyle.loaded || !pptStyle.fullReuse || !pptStyle.rawTemplate) return null
+  return {
+    template: pptStyle.rawTemplate,
+    fileName: pptStyle.fileName,
+  }
 }
 
 /** 模板页序标题（供 AI 借鉴章节组织） */

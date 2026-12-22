@@ -4,8 +4,9 @@
 
 import JSZip from 'jszip'
 
-const MAX_SLIDES = 80
+const MAX_SLIDES = 200
 const MAX_IMAGES = 12
+const MAX_IMAGE_BYTES = 12 * 1024 * 1024 // 单张超过 12MB 的媒体不转 base64，避免大文件内存溢出
 const MAX_TEXT_PER_SLIDE = 2400
 const MAX_TABLE_ROWS = 300
 
@@ -286,6 +287,9 @@ export async function parsePptxContent(input, fileName = '资料.pptx') {
       seenMedia.add(mediaPath)
       const mf = zip.file(mediaPath)
       if (!mf) continue
+      // 大文件保护：先看未压缩字节数，超大媒体只计入数量、不解码
+      const rawSize = mf._data?.uncompressedSize || mf._data?.compressedSize || 0
+      if (rawSize > MAX_IMAGE_BYTES) continue
       const ext = (mediaPath.match(/\.([a-z0-9]+)$/i) || [])[1]?.toLowerCase() || ''
       const mime = MIME_BY_EXT[ext]
       if (!mime) continue
