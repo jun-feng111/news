@@ -79,6 +79,15 @@ function shapeParagraphs(xml = '') {
   return out
 }
 
+/** 表格单元格专用：保留纯数字等短文本，不套用占位符过滤 */
+function cellText(xml = '') {
+  let text = ''
+  for (const tm of String(xml).matchAll(/<a:t>([\s\S]*?)<\/a:t>|<a:br\s*\/?>/g)) {
+    text += tm[0].startsWith('<a:br') ? ' ' : decodeXml(tm[1])
+  }
+  return text.replace(/\s+/g, ' ').trim()
+}
+
 function shapeTitle(xml = '') {
   const shapes = [...String(xml).matchAll(/<p:sp>[\s\S]*?<\/p:sp>/g)].map((m) => m[0])
   // 优先使用真正的标题占位符
@@ -110,7 +119,7 @@ function tablesInSlide(xml = '', slideNo = 1) {
     for (const rm of tm[0].matchAll(/<a:tr(?:\s[^>]*)?>([\s\S]*?)<\/a:tr>/g)) {
       const cells = []
       for (const cm of rm[1].matchAll(/<a:tc(?:\s[^>]*)?>([\s\S]*?)<\/a:tc>/g)) {
-        cells.push(shapeParagraphs(cm[1]).map((p) => p.text).join(' ').trim())
+        cells.push(cellText(cm[1]))
       }
       if (cells.some(Boolean)) rows.push(cells)
     }
