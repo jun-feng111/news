@@ -1,0 +1,7 @@
+{
+  "id": "26b956dbe31d",
+  "title": "综述的筛选规则，应该写成可执行的判定条件 - 键盘敲冒烟",
+  "url": "https://www.cnblogs.com/ai-research-notes/p/24055995",
+  "contentZh": "",
+  "contentFull": "做项目的都知道，需求写成 quot;系统要稳定 quot;没法落地，得写成 quot;连续运行 72 小时无中断 quot;。写综述的筛选标准是同一个道理。  quot;高质量的文献 quot; quot;相关的研究 quot;这类描述，本质上和 quot;系统要稳定 quot;一样——听起来对，但无法执行，也无法复核。 把筛选规则当判定函数来写，需要三个要素：输入、条件、输出。 输入是检索到的候"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "b842690596b5",
+  "title": "为什么越来越多人用 Rerank？ - 苏三说技术",
+  "url": "https://www.cnblogs.com/12lisu/p/24057648",
+  "contentZh": "",
+  "contentFull": "前言 最近这段时间，研究 AI 应用的小伙伴应该经常听到一个词：Rerank。 尤其是在做 RAG（检索增强生成）项目时，越来越多的开发者开始关注 Rerank。 以前我们做知识库问答，通常只需要考虑几个问题： 如何把文档转换成向量？ 如何选择 Embedding 模型？ 如何使用 Milvus、Q"
+}
