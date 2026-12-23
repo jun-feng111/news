@@ -9,7 +9,7 @@
       "category": "AI",
       "published": "2026-12-22T21:13:30.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "category": "AI",
       "published": "2026-12-22T20:43:51.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -71,7 +71,7 @@
       "category": "科技",
       "published": "2026-12-22T20:30:12.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-11.45.42-AM.png?w=477",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -161,6 +161,18 @@
       "tags": []
     },
     {
+      "id": "51bf8c06277a",
+      "title": "AI时代 高校艺术人才培养的破题路径",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752215.shtml",
+      "summary": "AI漫剧、AI短剧等新形态不断涌现，人工智能正在改变影视内容的生产方式，也给高校影视传媒类专业的人才培养带来了全新的课题：面对快速迭代的技术工具和不断变化的行业热点，学校应该教学生什么。如何让学生具备",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-21T01:46:04.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
+    {
       "id": "672381779e0f",
       "title": "可屏蔽安检？多家电商平台销售“藏手机神器”",
       "url": "https://www.chinanews.com.cn/edu/2026/12-20/10751936.shtml",
@@ -171,21 +183,45 @@
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
-    },
-    {
-      "id": "c19271c70f30",
-      "title": "从“别麻烦人”到“我需要你”：大学生如何建立友谊网",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751565.shtml",
-      "summary": "晚上11点，宿舍的床帘一拉，热闹的四人间变成一个个独立的小格子。文学系大一学生陈晓微想约一位刚认识的同学周末吃饭，字打了又删",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-19T06:06:13.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
     }
   ],
   "开发": [
+    {
+      "id": "02fe393c0e53",
+      "title": "对话上海海思：从服务大客户到走进开发者｜C位面对面",
+      "url": "https://www.infoq.cn/video/JZHpJGt1PIAdTmZx4bBt?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-23T12:01:39.000Z",
+      "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
+    },
+    {
+      "id": "c60d7af6dab4",
+      "title": "PayPal MCP 网关处理近 200 台服务器 360 万次工具调用",
+      "url": "https://www.infoq.cn/article/fshmOql2DkBuL9uUdLdV?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-23T12:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/33/fe/33dbafaf5f539a7396cc6471f3d06cfe.jpg"
+    },
+    {
+      "id": "9a3b357085c7",
+      "title": "Uber 如何验证智能体技能能否提升效果",
+      "url": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-23T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/cc/94/ccfde04394834a9c10b39357ac0f0d94.png"
+    },
+    {
+      "id": "de4c46472ef3",
+      "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+      "url": "https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-23T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/d1/4e/d1965ccd52e5596fdeca015886c4ce4e.jpg"
+    },
     {
       "id": "394dcf6af116",
       "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
@@ -194,88 +230,52 @@
       "category": "开发",
       "published": "2026-12-22T18:41:25.000Z",
       "image": "https://static001.infoq.cn/resource/image/a1/17/a172344dd3277ac115e68b7c40944317.png"
-    },
-    {
-      "id": "d2ddbcab4cb9",
-      "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-      "url": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-22T18:11:08.000Z",
-      "image": "https://static001.infoq.cn/resource/image/94/0e/94ddd36c51eb871c42a30b39fe661d0e.jpeg"
-    },
-    {
-      "id": "aeec608bfc3a",
-      "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
-      "url": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-22T17:08:11.000Z",
-      "image": "https://static001.infoq.cn/resource/image/54/29/54aab602dc6dc96ca4bc6b559ff3ce29.png"
-    },
-    {
-      "id": "d85b688e4ac3",
-      "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
-      "url": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-22T16:40:06.000Z",
-      "image": "https://static001.infoq.cn/resource/image/ec/c7/ec7504fa0838c2489yyf3ca8a2790dc7.png"
-    },
-    {
-      "id": "938f4d571262",
-      "title": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
-      "url": "https://www.infoq.cn/video/3D4rgRwbbQNTYJ7B0iGQ?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-22T16:39:37.000Z",
-      "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
     }
   ],
   "财经": [
     {
-      "id": "82347165242e",
-      "title": "探寻中国好物的“出海密码”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753227.shtml",
+      "id": "9d088f803675",
+      "title": "A股午评：超4500只个股飘绿，三大指数集体下跌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753396.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-22T22:20:20.000Z",
+      "published": "2026-12-23T03:56:42.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "57aaf249dd78",
-      "title": "纷纷上调中国经济增速预期 国际机构缘何看好中国经济？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753226.shtml",
+      "id": "77cabd06e016",
+      "title": "以全面绿色转型培育绿色贸易发展新动能——解读《中国绿色贸易发展实践》",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753390.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-22T22:15:10.000Z",
+      "published": "2026-12-23T03:40:55.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "7db000894290",
-      "title": "2000亿件，中国快递跑量又提质",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753225.shtml",
+      "id": "03e12ff38a4c",
+      "title": "“宜居如天堂，创业胜天堂” 超7万名留学回国人员选择苏州创新创业",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753361.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-22T22:08:17.000Z",
+      "published": "2026-12-23T03:06:37.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "8f71efc33827",
-      "title": "治沟兴城补短板 强县富民增后劲——延安市城乡建设展现新面貌",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753219.shtml",
+      "id": "5942d790e56e",
+      "title": "安徽探索“保银供收”模式 农民凭一张保单“无忧种粮”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753362.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-22T16:06:35.000Z",
+      "published": "2026-12-23T03:05:42.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "ae7f912a40fb",
-      "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
+      "id": "5568666088fc",
+      "title": "A股开盘：超3200只个股飘绿，三大指数涨跌不一",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753367.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-22T15:36:33.000Z",
+      "published": "2026-12-23T03:01:10.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
