@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T06:26:10.711Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T06:35:33.976Z",
   "total": 25,
   "regionCounts": {
-    "国内": 8,
-    "国际": 17
+    "国内": 7,
+    "国际": 18
   },
   "groups": {
-    "医疗与医院": 8,
-    "机器人与人工智能": 18,
-    "环卫与低速无人车": 0,
-    "广东地方": 0,
+    "医疗与医院": 9,
+    "机器人与人工智能": 16,
+    "环卫与低速无人车": 2,
+    "广东地方": 2,
     "国家级": 3
   },
   "tagCounts": {
-    "医疗与医院": 8,
-    "机器人与人工智能": 18,
-    "环卫与低速无人车": 0,
-    "广东地方": 0,
+    "医疗与医院": 9,
+    "机器人与人工智能": 16,
+    "环卫与低速无人车": 2,
+    "广东地方": 2,
     "国家级": 3
   },
   "sources": [
@@ -32,8 +32,8 @@
       "region": "国内"
     },
     {
-      "name": "工业和信息化部 · 科技司文件发布",
-      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/index.html",
+      "name": "惠州市人民政府 · 部门规范性文件",
+      "url": "https://www.huizhou.gov.cn/zwgk/fggw/bmgfxwj/index.html",
       "region": "国内"
     },
     {
@@ -74,26 +74,57 @@
   ],
   "items": [
     {
-      "id": "policy-hclctj",
-      "title": "工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知",
-      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html",
-      "source": "工业和信息化部 · 科技司文件发布",
+      "id": "policy-m1zus6",
+      "title": "惠州市人工智能和机器人发展局等4部门关于印发《惠州市功能型无人车道路测试与示范应用管理实施细则（试行）》的通知",
+      "url": "http://www.huizhou.gov.cn/zwgk/fggw/bmgfxwj/content/post_5835149.html",
+      "source": "惠州市人民政府 · 部门规范性文件",
       "region": "国内",
-      "area": "全国",
-      "sourceType": "官方文件",
-      "published": "2026-12-18",
+      "area": "惠州",
+      "sourceType": "地方政府",
+      "published": "2026-08-19",
       "tags": [
-        "机器人与人工智能"
+        "机器人与人工智能",
+        "环卫与低速无人车",
+        "广东地方"
       ],
       "relevance": "重点相关",
       "topics": [
+        "道路测试/自动驾驶",
         "机器人产业",
-        "标准/认证/法规"
+        "人工智能+",
+        "政府采购/示范/补贴"
       ],
       "keywords": [
-        "机器人"
+        "人工智能",
+        "机器人",
+        "道路测试"
       ],
-      "note": "机器人产业政策，可作为行业趋势与公司定位背书。 标准 / 法规进展，可用于标书资质与合规材料引用。",
+      "note": "涉及自动驾驶 / 道路测试与智能网联，适合环卫线合规与牌照说明。 机器人产业政策，可作为行业趋势与公司定位背书。",
+      "summary": ""
+    },
+    {
+      "id": "policy-k1s9zq",
+      "title": "惠州市工业和信息化局 惠州市公安局 惠州市交通运输局关于印发《惠州市智能网联汽车道路测试与示范应用管理实施细则（试行）》的通知",
+      "url": "http://www.huizhou.gov.cn/zwgk/fggw/bmgfxwj/content/post_5827009.html",
+      "source": "惠州市人民政府 · 部门规范性文件",
+      "region": "国内",
+      "area": "惠州",
+      "sourceType": "地方政府",
+      "published": "2026-08-06",
+      "tags": [
+        "环卫与低速无人车",
+        "广东地方"
+      ],
+      "relevance": "重点相关",
+      "topics": [
+        "道路测试/自动驾驶",
+        "政府采购/示范/补贴"
+      ],
+      "keywords": [
+        "智能网联",
+        "道路测试"
+      ],
+      "note": "涉及自动驾驶 / 道路测试与智能网联，适合环卫线合规与牌照说明。 涉及采购 / 试点 / 补贴导向，适合区域售前跟进与商机判断。",
       "summary": ""
     },
     {
@@ -136,49 +167,6 @@
         "卫生"
       ],
       "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。",
-      "summary": ""
-    },
-    {
-      "id": "policy-3lig6v",
-      "title": "疾控“十五五”规划这样共绘健康蓝图",
-      "url": "https://www.gov.cn/zhengce/202611/content_7087246.htm",
-      "source": "中国政府网 · 政策解读",
-      "region": "国内",
-      "area": "全国",
-      "sourceType": "官方解读",
-      "published": "2026-11-24",
-      "tags": [
-        "医疗与医院"
-      ],
-      "relevance": "行业相关",
-      "topics": [],
-      "keywords": [
-        "疾控",
-        "健康"
-      ],
-      "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。",
-      "summary": ""
-    },
-    {
-      "id": "policy-bppu64",
-      "title": "工业和信息化部办公厅关于开展人工智能应用服务商培育专项行动的通知",
-      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_331b6f1d28ad410aa9df711acf42dbfe.html",
-      "source": "工业和信息化部 · 科技司文件发布",
-      "region": "国内",
-      "area": "全国",
-      "sourceType": "官方文件",
-      "published": "2026-08-31",
-      "tags": [
-        "机器人与人工智能"
-      ],
-      "relevance": "行业相关",
-      "topics": [
-        "人工智能+"
-      ],
-      "keywords": [
-        "人工智能"
-      ],
-      "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
       "summary": ""
     },
     {
@@ -240,6 +228,29 @@
       "keywords": [],
       "note": "宏观政策，可作为方案政策背景储备。",
       "summary": ""
+    },
+    {
+      "id": "policy-nbxd4d",
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure",
+      "source": "美国联邦公报 · Federal Register",
+      "region": "国际",
+      "area": "美国",
+      "sourceType": "官方文件",
+      "published": "2026-12-23",
+      "tags": [
+        "医疗与医院"
+      ],
+      "relevance": "重点相关",
+      "topics": [
+        "智能医疗装备/器械"
+      ],
+      "keywords": [
+        "Medical",
+        "FDA"
+      ],
+      "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
+      "summary": "The Food and Drug Administration (FDA) is classifying the anal fistula closure device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of "
     },
     {
       "id": "policy-yaqq4s",
@@ -338,28 +349,6 @@
       ],
       "note": "机器人产业政策，可作为行业趋势与公司定位背书。",
       "summary": "The Trade Remedies Authority has initiated a dumping investigation of <mark>robot</mark> lawn mower imports from China."
-    },
-    {
-      "id": "policy-d0w0q0",
-      "title": "Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States",
-      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united",
-      "source": "美国联邦公报 · Federal Register",
-      "region": "国际",
-      "area": "美国",
-      "sourceType": "官方文件",
-      "published": "2026-11-02",
-      "tags": [
-        "机器人与人工智能"
-      ],
-      "relevance": "重点相关",
-      "topics": [
-        "机器人产业"
-      ],
-      "keywords": [
-        "Robot"
-      ],
-      "note": "机器人产业政策，可作为行业趋势与公司定位背书。",
-      "summary": ""
     },
     {
       "id": "policy-yifups",
@@ -632,6 +621,29 @@
       ],
       "note": "人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
       "summary": "Major package to unlock the opportunities of AI in every postcode, scale up home grown AI firms, and keep UK safe from threats announced by the Chancellor."
+    },
+    {
+      "id": "policy-iqm26h",
+      "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+      "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+      "source": "世界卫生组织 · 新闻",
+      "region": "国际",
+      "area": "国际组织",
+      "sourceType": "国际官方",
+      "published": "2026-10-10",
+      "tags": [
+        "医疗与医院"
+      ],
+      "relevance": "行业相关",
+      "topics": [
+        "数字健康/信息化"
+      ],
+      "keywords": [
+        "WHO",
+        "health"
+      ],
+      "note": "数字健康与医院信息化方向，关注接口集成与数据安全要求。",
+      "summary": "<h3><em></em></h3><p>Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving acc"
     }
   ]
 }
