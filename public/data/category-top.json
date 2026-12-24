@@ -9,7 +9,7 @@
       "category": "AI",
       "published": "2026-12-23T18:51:10.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -21,19 +21,7 @@
       "category": "AI",
       "published": "2026-12-23T18:12:10.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "624ad9a827db",
-      "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federa",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-23T22:19:38.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-      "score": 70,
+      "score": 75,
       "tags": []
     },
     {
@@ -59,6 +47,18 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
       "score": 70,
       "tags": []
+    },
+    {
+      "id": "624ad9a827db",
+      "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federa",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-23T22:19:38.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+      "score": 65,
+      "tags": []
     }
   ],
   "科技": [
@@ -71,7 +71,7 @@
       "category": "科技",
       "published": "2026-12-23T19:27:01.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -170,13 +170,13 @@
       "tags": []
     },
     {
-      "id": "7e65a43dcb20",
-      "title": "多地推出延迟到校、取消统一早读 家长喜忧交织",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752663.shtml",
-      "summary": "多地推出延迟到校、取消统一早读，对此，家长喜忧交织——",
+      "id": "5c61f0d90214",
+      "title": "增强风险意识 防范AI误用滥用",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752735.shtml",
+      "summary": "风险防范融入中小学人工智能素养培育全过程",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-21T22:42:49.000Z",
+      "published": "2026-12-22T01:57:13.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
@@ -184,95 +184,95 @@
   ],
   "开发": [
     {
-      "id": "3fff97aa4e13",
-      "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
-      "url": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&amp;utm_medium=article",
+      "id": "97ee5a80e2e4",
+      "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
+      "url": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-23T19:00:00.000Z",
+      "published": "2026-12-24T13:00:00.000Z",
       "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
     },
     {
-      "id": "185d7f1d0756",
-      "title": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
-      "url": "https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV?utm_source=rss&amp;utm_medium=article",
+      "id": "9eaa2369a682",
+      "title": "AI 开发中的伦理与监管差异",
+      "url": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-23T18:00:00.000Z",
+      "published": "2026-12-24T13:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/e5/77/e5ee8a653d09c94fa8909a8fc6962b77.png"
+    },
+    {
+      "id": "079db2eb795e",
+      "title": "re:Invent｜《 2026 · Quick 新发布》",
+      "url": "https://www.infoq.cn/video/zQZpduY2xkpAlXVqxCeO?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-24T12:03:50.000Z",
+      "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
+    },
+    {
+      "id": "7f9f63ef308b",
+      "title": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+      "url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-24T12:00:00.000Z",
       "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
     },
     {
-      "id": "c28b77359bbe",
-      "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
-      "url": "https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&amp;utm_medium=article",
+      "id": "e716c992cfef",
+      "title": "乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+      "url": "https://www.infoq.cn/article/2uias3zoHNgK1eXlm9OB?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-23T17:54:26.000Z",
-      "image": "https://static001.infoq.cn/resource/image/yy/86/yyc5d1deb260677ac398b4edc1963586.jpg"
-    },
-    {
-      "id": "1233449ab089",
-      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
-      "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-23T16:24:07.000Z",
-      "image": "https://static001.infoq.cn/resource/image/05/9b/05b6f582d423a00213373c600c6dae9b.png"
-    },
-    {
-      "id": "c2d507afab42",
-      "title": "七成新车搭载 L2，辅助驾驶的下一轮技术升级在哪里",
-      "url": "https://www.infoq.cn/article/Jk20Zwf0ETt503yoF8jO?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-23T16:05:17.000Z",
-      "image": "https://static001.infoq.cn/resource/image/61/49/6117629603e686e9eb1bfbe78a414e49.png"
+      "published": "2026-12-24T12:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/94/22/940880f262b5d6c9d3b7972f48141122.jpg"
     }
   ],
   "财经": [
     {
-      "id": "5d8c870659c0",
-      "title": "全国公物仓应用服务平台累计盘活资产64.6万件次",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753865.shtml",
+      "id": "173354a4ac47",
+      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754040.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-23T23:45:47.000Z",
+      "published": "2026-12-24T05:29:20.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "0ba2ea78ea8c",
-      "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
+      "id": "aa06d5357067",
+      "title": "（年终特稿）2600万个充电枪算出中国能源安全账",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754038.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-23T22:46:35.000Z",
+      "published": "2026-12-24T05:21:00.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b1016ee1e33f",
-      "title": "新能源汽车出海，这些城市是“隐性搭子”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml",
+      "id": "7dd885d9b7c4",
+      "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754037.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-23T22:32:22.000Z",
+      "published": "2026-12-24T05:05:23.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "a8d7318c502c",
-      "title": "“AI+消费”多点开花，打开市场增长新空间",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml",
+      "id": "12bc176011fd",
+      "title": "1.6万亿增量市场来了 这6个城市先行落地",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-23T22:25:28.000Z",
+      "published": "2026-12-24T03:56:38.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b139b448a7a3",
-      "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753852.shtml",
+      "id": "d24fb797b7e0",
+      "title": "广西平陆运河通航百日货运量突破500万吨",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754016.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-23T22:17:01.000Z",
+      "published": "2026-12-24T03:40:53.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
