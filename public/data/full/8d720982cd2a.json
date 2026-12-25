@@ -1,0 +1,7 @@
+{
+  "id": "8d720982cd2a",
+  "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+  "url": "https://www.infoq.cn/article/xLfHDakU44Cfo2aMoBeN?utm_source=rss&amp;utm_medium=article",
+  "contentZh": "",
+  "contentFull": "亚马逊云科技推出了 Amazon Aurora PostgreSQL 与 Amazon S3 Tables 的全托管集成，目前处于预览阶段。该集成采用开放的 Apache Iceberg 格式，持续将数据从 Aurora PostgreSQL 复制到 S3 Tables，开发者无须自行构建和维护数据流水线。借助这项集成，你和你的 AI 智能体可以在业务数据发生变更后的几分钟内，将其与数据湖中的其他数据一并分析。例如，你可以使用几分钟前的数据生成仪表盘和报表。复制可按数据库、模式或表配置，并可选择排除个人身份信息等敏感数据。初始同步完成后，该集成使用变更数据捕获（CDC）持续捕获并复制插入、更新和删除操作。该集成支持自动模式演进，可将模式变更自动同步到 S3 Tables，包括添加、删除或重命名列，以及新增表。数据复制到 S3 Tables 后，可以使用 Amazon Athena、Amazon Redshift、Amazon EMR、Aurora 或任何兼容 Apache Iceberg 的引擎进行查询，从而支持联机分析处理（OLAP）。负责该项目的亚马逊云科技软件开发经理 Dweep Sharma 在 LinkedIn 上强调，这项集成为开发者提供了开箱即用的解决方案，免去自行构建 ETL 流水线的工作，同时尽量减少对主数据库的影响。据亚马逊云科技介绍，事务提交后，只需几分钟就能在目标端看到复制的数据。在一项独立测试中，Suzuky Ryo 报告称，集成创建后约 5 分钟便已启用。此后，INSERT、UPDATE、DELETE 操作以及新增无默认值列的变更，都能在不到两分钟内通过 Athena 查询看到。亚马逊云科技的集成可能是将 PostgreSQL 数据复制到 Amazon S3 Tables 最简单的方式，而 streambed 是一款提供类似功能的开源替代方案。它基于 Apache Iceberg、DuckDB 和 Parquet 构建，并支持 Postgres 线协议。由于采用开源方式发布，用户可以查看、替换或自行托管该技术栈中的任何组件。联机分析处理是指对大量历史数据或汇总数据执行复杂的多维查询，用于报表和商业智能分析，例如按地区、产品和时间段分析销售额。OLAP 工作负载通常需要扫描和聚合大型数据集，主要要求是避免拖慢正在运行的应用。此类工作负载通常依赖 Parquet 等列式存储格式，以及 Amazon Iceberg 等表格式。原文链接：https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/"
+}

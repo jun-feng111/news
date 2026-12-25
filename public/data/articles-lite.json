@@ -8,7 +8,7 @@
     "category": "AI",
     "published": "2026-12-24T22:32:42.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-    "score": 80,
+    "score": 75,
     "tags": []
   },
   {
@@ -546,6 +546,105 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg"
   },
   {
+    "id": "aaf1575d98ec",
+    "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+    "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T12:00:00.000Z",
+    "image": "https://static001.infoq.cn/resource/image/06/2a/06e0307a9014e38ee207081189b2f22a.jpg"
+  },
+  {
+    "id": "dc45621dbf2a",
+    "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+    "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T12:00:00.000Z",
+    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+  },
+  {
+    "id": "fb7513a2012d",
+    "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+    "url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T11:44:37.000Z",
+    "image": "https://static001.infoq.cn/resource/image/dy/e0/dyyca71157cyyf6a252275197c38bce0.jpeg"
+  },
+  {
+    "id": "8d720982cd2a",
+    "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+    "url": "https://www.infoq.cn/article/xLfHDakU44Cfo2aMoBeN?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T11:00:00.000Z",
+    "image": "https://static001.infoq.cn/resource/image/92/56/924f37f63bb49dac0b521869d6439256.jpg"
+  },
+  {
+    "id": "33cee34a5f08",
+    "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+    "url": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T11:00:00.000Z",
+    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+  },
+  {
+    "id": "c0d9cf5410a4",
+    "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
+    "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T10:10:44.000Z",
+    "image": "https://static001.infoq.cn/resource/image/7y/3b/7yya361e31e1984bc29740b0682e853b.png"
+  },
+  {
+    "id": "4ec018a0b2aa",
+    "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+    "url": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T10:00:00.000Z",
+    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+  },
+  {
+    "id": "68519f707d61",
+    "title": "每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计",
+    "url": "https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T10:00:00.000Z",
+    "image": "https://static001.infoq.cn/resource/image/ab/d8/abe586fecd93d63d0a076c5e1ca5d1d8.jpg"
+  },
+  {
+    "id": "bef330c8452e",
+    "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
+    "url": "https://www.infoq.cn/article/81jLoriXYVDL4Z8ICdoP?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T09:19:49.000Z",
+    "image": "https://static001.infoq.cn/resource/image/73/7d/73899yyd88e7159bff978e4cc4a7377d.jpg"
+  },
+  {
+    "id": "04a33311ed51",
+    "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
+    "url": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T09:00:00.000Z",
+    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+  },
+  {
+    "id": "4e1f7d300fed",
+    "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+    "url": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&amp;utm_medium=article",
+    "source": "InfoQ中文",
+    "category": "开发",
+    "published": "2026-12-25T08:00:00.000Z",
+    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+  },
+  {
     "id": "2e94b7a49877",
     "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
     "url": "https://www.infoq.cn/article/pivjDEOI7Md80TJMqav0?utm_source=rss&amp;utm_medium=article",
@@ -627,103 +726,112 @@
     "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
   },
   {
-    "id": "7eef230eb2d5",
-    "title": "极客邦科技参编国标《数字化转型 数字人才技术能力和培养要求》 ：把“数字人才”这件事说清楚了",
-    "url": "https://www.infoq.cn/article/rADmzZSNGgcxChBfemXA?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "3c4cb96af3db",
+    "title": "一张打印了五个名字的纸：换库后排序复盘 - 满小满m",
+    "url": "https://www.cnblogs.com/xiaoman618/p/24075064",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T14:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+    "published": "2026-12-25T03:05:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/3862937/202612/3862937-20261225110452405-1718083146.png"
   },
   {
-    "id": "317eb1335fee",
-    "title": "Netflix 发布预览版 ja：面向 Java 模块、Maven 与 Gradle 的终端开发环境",
-    "url": "https://www.infoq.cn/article/YpdVdvToxUXdKFwryJb0?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "24cc5c3ebfa8",
+    "title": "【高阶语法篇13-并发与异步编程】告别阻塞：Python async/await 协程底层原理与事件循环 - JasonCode编程",
+    "url": "https://www.cnblogs.com/yinjia/p/24044363",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T14:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/4b/43/4bc5acbc8b95c2820a399fa7f7433d43.jpg"
+    "published": "2026-12-25T02:41:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/948571/202612/948571-20261222112404307-353025772.png"
   },
   {
-    "id": "97ee5a80e2e4",
-    "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
-    "url": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "cea6b1c66659",
+    "title": "吹 GPT-6.3 的那批人，把 AI 吹成了神，却连一张六代机的图纸都变不出来 - 探长78",
+    "url": "https://www.cnblogs.com/tangzhangjia/p/24074747/gpt-63-cant-build-a-6th-gen-fighter",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T13:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+    "published": "2026-12-25T02:41:00.000Z",
+    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
   },
   {
-    "id": "9eaa2369a682",
-    "title": "AI 开发中的伦理与监管差异",
-    "url": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "61eb8192fcb3",
+    "title": "张高兴的大模型开发实战：（九）使用 Deep Agents 让智能体自己做计划、派任务 - 张高兴",
+    "url": "https://www.cnblogs.com/zhanggaoxing/p/24074666",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T13:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/e5/77/e5ee8a653d09c94fa8909a8fc6962b77.png"
+    "published": "2026-12-25T02:40:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/1085877/202612/1085877-20261225103427579-944889280.png"
   },
   {
-    "id": "079db2eb795e",
-    "title": "re:Invent｜《 2026 · Quick 新发布》",
-    "url": "https://www.infoq.cn/video/zQZpduY2xkpAlXVqxCeO?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "e33a0d7af160",
+    "title": "Langchain简单快速上手教程（十四）—— 核心组件之检索器 - _梦影",
+    "url": "https://www.cnblogs.com/mengyingblog/p/24060140",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T12:03:50.000Z",
-    "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
+    "published": "2026-12-25T01:57:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/3677342/202609/3677342-20260907100127333-1231407438.png"
   },
   {
-    "id": "7f9f63ef308b",
-    "title": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
-    "url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "be3f5aeca13d",
+    "title": "华为openEuler系统部署DeepSeek大模型指南 - Johny_Zhao",
+    "url": "https://www.cnblogs.com/Johny-zhao/p/24074086",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T12:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+    "published": "2026-12-25T01:57:00.000Z",
+    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
   },
   {
-    "id": "e716c992cfef",
-    "title": "乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
-    "url": "https://www.infoq.cn/article/2uias3zoHNgK1eXlm9OB?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "5cd890aa9218",
+    "title": "CogniviumDB 语义与治理层深度解析：证据优先、代际化、失败关闭的可审计知识引擎 - doiito",
+    "url": "https://www.cnblogs.com/doiito/p/24073514",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T12:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/94/22/940880f262b5d6c9d3b7972f48141122.jpg"
+    "published": "2026-12-25T01:19:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/3807434/202612/3807434-20261225091920933-1667511344.png"
   },
   {
-    "id": "6c9d7add3c0b",
-    "title": "2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
-    "url": "https://www.infoq.cn/article/hljjhlVhYxQSfgjU95Gl?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "693017397da3",
+    "title": "从 GL 迁到 JSAPI 4.0，apiVersion 和 uiVersion 各管什么 - beyondma",
+    "url": "https://www.cnblogs.com/beyondma/p/24073449",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T11:28:12.000Z",
-    "image": "https://static001.infoq.cn/resource/image/98/7c/9877e4785774f2a5ce34f39f09caa27c.jpg"
+    "published": "2026-12-25T01:12:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/3731855/202612/3731855-20261225091149256-1860304880.jpg"
   },
   {
-    "id": "7bc2ca2b7805",
-    "title": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
-    "url": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "498090f08914",
+    "title": "echarts 图表标线 markLine的详细讲解 - 南风晚来晚相识",
+    "url": "https://www.cnblogs.com/IwishIcould/p/24049840",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T11:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/a7/5d/a748799e890c82be9fc3a06ea2b0875d.png"
+    "published": "2026-12-25T01:04:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/1425695/202612/1425695-20261222222003395-881769020.png"
   },
   {
-    "id": "a39417436282",
-    "title": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
-    "url": "https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "e8eac333ce97",
+    "title": "给用户开放正则后，10 秒超时为什么救不了场 - 新*",
+    "url": "https://www.cnblogs.com/yellow3gold/p/24073242",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T11:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+    "published": "2026-12-25T00:53:00.000Z",
+    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
   },
   {
-    "id": "ef8b834b97d9",
-    "title": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
-    "url": "https://www.infoq.cn/article/DfofolV2FLrIJRLGOqW8?utm_source=rss&amp;utm_medium=article",
-    "source": "InfoQ中文",
+    "id": "03d952337c3d",
+    "title": "从零构建 MAUI 通用 H5 壳 (十三)  整理 H5 SDK 和演示页面 - AlexChow",
+    "url": "https://www.cnblogs.com/densen2014/p/23922076",
+    "source": "博客园",
     "category": "开发",
-    "published": "2026-12-24T10:00:00.000Z",
-    "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg"
+    "published": "2026-12-25T00:42:00.000Z",
+    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
+  },
+  {
+    "id": "5c380f5e167d",
+    "title": "Conflua 开发历程之二：不劫持终端，聊天室怎么和本地 Agent 双向对话 - leoninew",
+    "url": "https://www.cnblogs.com/leoninew/p/24065426",
+    "source": "博客园",
+    "category": "开发",
+    "published": "2026-12-25T00:08:00.000Z",
+    "image": "https://img2024.cnblogs.com/blog/1800602/202612/1800602-20261222231913059-179977265.png"
   },
   {
     "id": "ac7fd6ae3173",
@@ -751,15 +859,6 @@
     "category": "开发",
     "published": "2026-12-24T14:33:00.000Z",
     "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
-  },
-  {
-    "id": "3537a4bcfdea",
-    "title": "【高阶语法篇11-面向对象与魔法方法】动态属性拦截：`__getattr__` 与 `__setattr__` 的巧妙应用 - JasonCode编程",
-    "url": "https://www.cnblogs.com/yinjia/p/24026799",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T14:13:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/948571/202612/948571-20261220105746818-294012037.png"
   },
   {
     "id": "6d8599ee455d",
@@ -807,372 +906,309 @@
     "image": "https://img2024.cnblogs.com/blog/510/202612/510-20261224204301583-1375439204.png"
   },
   {
-    "id": "fc46bcd81244",
-    "title": "【Azure 服务】什么是 Azure Bicep？ - 编码者卢布",
-    "url": "https://www.cnblogs.com/lulight/p/24070368",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T12:48:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/2127802/202612/2127802-20261224204112705-1242928214.png"
-  },
-  {
-    "id": "ea07af68c844",
-    "title": "老旧办公电脑安装Linux系统（3）——安装错误排查与更新仓库设置笔记 - zwj365589",
-    "url": "https://www.cnblogs.com/zwj365589/p/24070112",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T11:39:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/816998/202612/816998-20261224190526675-994567782.png"
-  },
-  {
-    "id": "2a804c709555",
-    "title": "写代码快 100 倍，项目为什么只快 1.66 倍？ - leikooo",
-    "url": "https://www.cnblogs.com/leikooo/p/24069938",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T10:56:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/3674726/202612/3674726-20261224185318204-1470692988.png"
-  },
-  {
-    "id": "56c6b6c93b9e",
-    "title": "AICon 大会实录｜宿度：从 Demo 到规模化交付——Agent 时代的 AI 基础设施演进 - 小七-七牛开发者",
-    "url": "https://www.cnblogs.com/Qiniu-developer/p/24069787",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T10:29:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/3796273/202612/3796273-20261224182610629-1053722357.jpg"
-  },
-  {
-    "id": "e4dfe5c8745a",
-    "title": "张高兴的 Raspberry Pi AI 开发指南：（四）使用 YOLO 和视觉语言模型识别图像 - 张高兴",
-    "url": "https://www.cnblogs.com/zhanggaoxing/p/24069378",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T09:51:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/1085877/202612/1085877-20261224174749513-1720126665.png"
-  },
-  {
-    "id": "29a6244c6e82",
-    "title": "26软件技术基础/第四次作业/12.24/廖原、沈叙含 - 廖原",
-    "url": "https://www.cnblogs.com/KomeijiMu/p/24069162",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T09:29:00.000Z",
-    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
-  },
-  {
-    "id": "f8817adcdf16",
-    "title": "在 Windows 上使用 WSL2 安装 Ubuntu 24.04 完整教程 - 老丁的自我修养",
-    "url": "https://www.cnblogs.com/lddzwxy/p/24068224",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T08:22:00.000Z",
-    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
-  },
-  {
-    "id": "7644d9631ebc",
-    "title": "11:10 那条对账 SQL：计划里多出来的 SubPlan 是怎么删掉的 - 数据库急诊室_阿哲",
-    "url": "https://www.cnblogs.com/azhe921/p/24068128",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T08:10:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/3863146/202612/3863146-20261224160857433-1668149797.png"
-  },
-  {
-    "id": "6f679e8c2fd1",
-    "title": "client-go的Indexer三部曲之二：性能测试 - 程序员欣宸",
-    "url": "https://www.cnblogs.com/bolingcavalry/p/24060383",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T07:57:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/485422/202612/485422-20261224155627842-54158604.png"
-  },
-  {
-    "id": "92742ff522a2",
-    "title": "给 ijkplayer 续命 4 年后独立演进！开源播放器内核 FSPlayer v1.1.5 发布 - 我是牧码人",
-    "url": "https://www.cnblogs.com/debugly/p/24066607",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T06:18:00.000Z",
-    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
-  },
-  {
-    "id": "344c5ce7446f",
-    "title": "AI 智能体开发从零到企业实战（第 08 篇）：大语言模型的微调与模型适配：如何让通用 AI 变成企业专属 AI？ - 佛祖让我来巡山",
-    "url": "https://www.cnblogs.com/sun-10387834/p/24022737",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-24T05:51:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/1465907/202612/1465907-20261220110447705-1967667868.png"
-  },
-  {
-    "id": "eb4299c8b183",
-    "title": "岁末年初 安全生产再提醒",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754490.shtml",
+    "id": "aa59bf631c12",
+    "title": "冷如三九四九！北方气温将大范围创新低 南方多地也将遭遇冰冻",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754674.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T23:42:03.000Z",
+    "published": "2026-12-25T04:11:04.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "243e0e0a2d77",
-    "title": "寒潮预警：6省市部分地区降温超10℃ 局地降幅可达14℃以上",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754488.shtml",
+    "id": "a5db98a6deb1",
+    "title": "南珠高铁玉林北至岑溪东段12月26日开通运营",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754668.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T23:38:17.000Z",
+    "published": "2026-12-25T03:49:20.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "00e773a669ae",
-    "title": "“前额叶训练”视频刷屏，到底练什么？专家解读",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754487.shtml",
+    "id": "eb87a66438d2",
+    "title": "就业服务有温度，更要有后劲",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754663.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T23:36:43.000Z",
+    "published": "2026-12-25T03:46:38.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "55ea72ea0b5c",
-    "title": "大风蓝色预警：十余省区市有大风 局地阵风可达10级以上",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754486.shtml",
+    "id": "df72d77b7da1",
+    "title": "看风景养身心，给生活添点“闲”（推动消费扩容提质）",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754652.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T23:36:20.000Z",
+    "published": "2026-12-25T03:44:12.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "5fc23b53ed6d",
-    "title": "北京今明天将全天冰冻最低气温-11℃ 北风劲吹阵风可达七级",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754483.shtml",
+    "id": "2a2d0f94855f",
+    "title": "“一码通办”，关键在做好“通”的文章",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754646.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T23:31:24.000Z",
+    "published": "2026-12-25T03:40:24.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "bbba1ea8d9de",
-    "title": "先合规再上路，骑手用车如何兼顾速度与安全？",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754477.shtml",
+    "id": "f988ba13e018",
+    "title": "好生态长出致富茶（美丽中国行·探访武夷山国家公园）",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754636.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T22:25:40.000Z",
+    "published": "2026-12-25T03:26:43.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "f87bddd2697a",
-    "title": "热雪新疆e起来·冰雪丝路向未来丨冰天雪地里的这座博物馆，藏有700多种高寒药材展品",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754470.shtml",
+    "id": "732ff77d7853",
+    "title": "【真抓实干·一线见闻】“六张网”建设向集约高效迈进",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754645.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T15:40:31.000Z",
+    "published": "2026-12-25T03:24:15.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "c5a9e5799db0",
-    "title": "我是家乡代言人丨一城藏山海 一眼越千年",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754464.shtml",
+    "id": "8467fc42ed3c",
+    "title": "山东菏泽鲁西新区：暖“新”服务让奔忙者有归属",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754642.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T15:24:08.000Z",
+    "published": "2026-12-25T03:19:45.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "c5dc712baf19",
-    "title": "人这一辈子，一定要在冬天看一场“吉林雾凇”！",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754459.shtml",
+    "id": "70cf1bc14720",
+    "title": "广东：到2030年新增普通高中学位100万个",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754639.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:53:28.000Z",
+    "published": "2026-12-25T03:17:56.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "0860444c42f6",
-    "title": "四川应急管理“十五五”期间将着眼“防”字做文章",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754396.shtml",
+    "id": "66383faa1a09",
+    "title": "元旦假期机票预订进入冲刺阶段 这些热门航线仍有“捡漏”机会",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754630.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:21:58.000Z",
+    "published": "2026-12-25T03:06:02.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "4f3fd0c953fe",
-    "title": "花好月圆逢佳期 各地新人赴鼓浪屿领取“甜蜜证婚书”",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754405.shtml",
+    "id": "83a841888a00",
+    "title": "十个关键词，回望会宁 5.8 级地震震后十日",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754608.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:21:02.000Z",
+    "published": "2026-12-25T03:02:03.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "549fd91d758f",
-    "title": "湖南冷水滩农技服务进田间 护航冬季果蔬稳产保收",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754416.shtml",
+    "id": "77f6b2821b90",
+    "title": "抽卡、刮奖、三无玩具扎堆 校门口“乱象一条街”亟待整治",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754624.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:20:42.000Z",
+    "published": "2026-12-25T02:54:47.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "78f4b15c4a0b",
-    "title": "宁夏举办先进典型集中学习宣传活动 凡人微光闪耀塞上大地",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754392.shtml",
+    "id": "5f46a428aa38",
+    "title": "长三角铁路元旦假期预计发送旅客超1650万人次",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754596.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:17:29.000Z",
+    "published": "2026-12-25T02:32:48.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "c88822250c46",
-    "title": "广台高速开台段全面开工 将打通广州至台山“断头路”",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754385.shtml",
+    "id": "6042817d55b6",
+    "title": "天津西青探索“受助—自助—助人”治理新模式",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754586.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:13:43.000Z",
+    "published": "2026-12-25T02:31:13.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "0ae3cfa5b6bf",
-    "title": "黑龙江宝清县：公益金“浇红”黑土地 密营烽火照亮振兴路",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754423.shtml",
+    "id": "a3f3880cd662",
+    "title": "武汉大众冰雪季将启 双城联动掀起全民冰雪热潮",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754566.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:13:41.000Z",
+    "published": "2026-12-25T02:02:18.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "5388051b85a5",
-    "title": "乌蒙好物进羊城 贵州威宁特色物产形象亮相广州",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754441.shtml",
+    "id": "4d4787199d18",
+    "title": "慢一点，也挺好：成都“慢咖啡”里的特殊学生实训课",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754576.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:12:53.000Z",
+    "published": "2026-12-25T02:01:24.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "a42edd551620",
-    "title": "50台机器人“入职”重庆解放碑商场",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754387.shtml",
+    "id": "a780df98d827",
+    "title": "湖北宜昌：一笼花馍的“花样”之路",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754574.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:04:59.000Z",
+    "published": "2026-12-25T01:57:29.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "ff98d200e407",
-    "title": "广州当前“入冬失败” 气象学上仍然是秋季",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754383.shtml",
+    "id": "771ef5367cc4",
+    "title": "公安部环境资源和食品药品犯罪侦查局下发通知要求 依法严打元旦春节期间食品领域突出犯罪",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754579.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:04:49.000Z",
+    "published": "2026-12-25T01:57:13.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "3ccc057f4dc0",
-    "title": "海南“六水共治”五年收官：劣Ⅴ类断面清零，城市黑臭水体消除",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754382.shtml",
+    "id": "9d04fc5b8382",
+    "title": "北方出现大风降温天气 寒潮继续影响中东部地区",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754554.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:04:45.000Z",
+    "published": "2026-12-25T01:46:59.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "1ccfa2726973",
-    "title": "一桥连陆海 大连长海大桥建设加速",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754391.shtml",
+    "id": "791ad63239e8",
+    "title": "打造“冰雪+森林”文旅新场景 伊春·林都冰雪秘境开园",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754545.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:01:40.000Z",
+    "published": "2026-12-25T01:43:16.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "1622a4e65003",
-    "title": "北京地铁22号线周六通车",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754445.shtml",
+    "id": "b925abdfc869",
+    "title": "长租车位能不能安装充电桩？法院：无需经业主共同讨论通过",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754557.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:01:14.000Z",
+    "published": "2026-12-25T01:38:50.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "b4cf14e552f3",
-    "title": "一口鱼鲜尝尽兴安风味 伊春丰林烹饪大赛点燃冬季文旅",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754425.shtml",
+    "id": "89474b070760",
+    "title": "马绍尔群岛籍邮轮“娜蒂卡”号首访三亚",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754525.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T14:00:46.000Z",
+    "published": "2026-12-25T01:26:39.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "b8429f40955f",
-    "title": "广西开展水库河湖安全专项执法行动",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754395.shtml",
+    "id": "5b4fec612910",
+    "title": "春节出境游预订连续9周上涨 正月初二到初六的机票最划算",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754528.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T13:56:44.000Z",
+    "published": "2026-12-25T01:21:37.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "31eb5565cdbc",
-    "title": "从养老到“身后事” 甘肃“十五五”民政清单暖民心",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754394.shtml",
+    "id": "fedc3ae92e6f",
+    "title": "江西高安：丁某某已被免职 正在依规依纪依法处置中",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754521.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T13:56:22.000Z",
+    "published": "2026-12-25T01:20:17.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "64364170d38d",
-    "title": "吉林推十项便利措施为长春大冬会提供出入境服务保障",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754360.shtml",
+    "id": "bd12fde36591",
+    "title": "智能驾驶有了专属保险",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754508.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T13:51:10.000Z",
+    "published": "2026-12-25T00:27:04.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "86591fa3c2a3",
-    "title": "“上海蛋饼摊”成外国人来沪“第一站”",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754401.shtml",
+    "id": "3aaef0079c63",
+    "title": "年末寒潮最冷时段到来！冰冻线将直抵华南 大部地区雨雪稀少",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754506.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T13:40:15.000Z",
+    "published": "2026-12-25T00:24:02.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "248df7a58667",
-    "title": "2026年以来青海省入境游客同比增长1.5倍",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754399.shtml",
+    "id": "89c48cd93a0a",
+    "title": "AI跑得快，就业影响评估不能慢",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754502.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T13:33:09.000Z",
+    "published": "2026-12-25T00:16:21.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "77ebb8ab5ede",
-    "title": "从 “看冰雪” 到 “入大戏” 沈阳棋盘山打造沉浸式冰雪跨年狂欢季",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754397.shtml",
+    "id": "b7eca3bd213e",
+    "title": "寒潮继续影响中东部地区 中东部及近海海区有大风",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754493.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T13:32:25.000Z",
+    "published": "2026-12-24T23:54:30.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "af602360432c",
-    "title": "西藏帕孜水利枢纽下闸蓄水 设计灌溉面积4.28万亩",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754366.shtml",
+    "id": "e2b25bff19f8",
+    "title": "不因应用AI减员降薪！湖北一企业在涨薪同时缩短工时",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754495.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T13:30:42.000Z",
+    "published": "2026-12-24T23:54:04.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "50b2507ab9e1",
-    "title": "高速上一辆运载新能源汽车的半挂货车轮胎起火，4名“00后”大学生教科书式救火：“喊我们一声爷们！”",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754412.shtml",
+    "id": "0b68ea78a368",
+    "title": "事关36个月及以下婴幼儿服装 新国标将于明年12月实施",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754492.shtml",
     "source": "中新网社会",
     "category": "社会",
-    "published": "2026-12-24T13:29:06.000Z",
+    "published": "2026-12-24T23:49:41.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "152fff8cac39",
+    "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
+    "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754585.shtml",
+    "source": "中新网教育",
+    "category": "社会",
+    "published": "2026-12-25T02:23:55.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "eb473feb7681",
+    "title": "五问五答详解《“学位+急需高层次人才培养专项”管理办法（试行）》",
+    "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754590.shtml",
+    "source": "中新网教育",
+    "category": "社会",
+    "published": "2026-12-25T02:20:05.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "1605e9ba19d4",
+    "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
+    "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754560.shtml",
+    "source": "中新网教育",
+    "category": "社会",
+    "published": "2026-12-25T01:40:00.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "f361875b4631",
+    "title": "大学生用AI给AI生成论文降AI率？教授各出奇招引导规范使用AI",
+    "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754555.shtml",
+    "source": "中新网教育",
+    "category": "社会",
+    "published": "2026-12-25T01:38:26.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
@@ -1275,6 +1311,186 @@
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
+    "id": "f3957cb28230",
+    "title": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754670.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T03:53:51.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "47c49432a115",
+    "title": "在转型升级中“强筋壮骨”",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754631.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T03:28:37.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "b409f4b4005b",
+    "title": "从一辆重卡的“运营账”看商用车竞争之变",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754644.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T03:18:26.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "cb6208cf69fb",
+    "title": "长三角铁路2027年元旦假期预计发送旅客超1650万人次",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754621.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T03:15:52.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "b2932bf11c98",
+    "title": "农业银行成功向特定对象发行A股股票",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754633.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T03:13:00.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "c422b84847b4",
+    "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754616.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T02:49:51.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "12a062f5e139",
+    "title": "降价了！部分机票价格，低至1折→",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754529.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T02:46:10.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "16064651442c",
+    "title": "销量或飙升500%！年夜饭“新宠”，是它→",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754527.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T02:37:20.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "3d412611cd7c",
+    "title": "太火爆！一天能挣上千元！这一职业，人才紧缺→",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754523.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T02:34:54.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "2d3df7d74e8a",
+    "title": "万亿风口下的新职业！女子给机器人当老师，却担心被它淘汰",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754578.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T02:24:15.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "a00d1fa5e725",
+    "title": "A股三大指数集体火速翻红，超3400只个股下跌",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:50:15.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "5ef24fa03ed4",
+    "title": "销量暴涨80%！今年“黑五”，中国造在海外卖爆了",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754549.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:50:11.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "2530691dcb7c",
+    "title": "A股开盘：超2700只个股飘绿，三大指数集体低开",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754565.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:43:43.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "1c3addbedfb6",
+    "title": "京冀首条跨省域城市轨道交通22号线12月26日首班车起开通试运营",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754532.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:40:44.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "1fd4a5683d96",
+    "title": "12月25日央行开展180亿元隔夜逆回购操作",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754548.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:39:32.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "b307b6f661ab",
+    "title": "第二批农村物流高质量发展典型案例公布",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754531.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:35:22.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "92be60d03db3",
+    "title": "12月25日人民币对美元中间价报6.7004 上调36个基点",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754537.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:31:22.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "5d79ac818265",
+    "title": "一边热卖一边赶工：羊年文创带旺年货消费",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754534.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:27:31.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "ef4c2889c404",
+    "title": "天津数据产业集团揭牌成立 聚力激活数据要素潜能",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754530.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:27:07.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "d1d8adaceafb",
+    "title": "微短剧治理举措落地 短剧需要重新定义“爽感”",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754518.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T01:08:00.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
     "id": "fa35a6f8b407",
     "title": "当电力装备遇上算力浪潮 如何把传统优势转化为“新动能”",
     "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754485.shtml",
@@ -1353,195 +1569,6 @@
     "source": "中新网财经",
     "category": "财经",
     "published": "2026-12-24T14:24:14.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "ffd0634f5b38",
-    "title": "广东争取到2028年底能效基准水平以下产能基本清零",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:22:14.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "73c945e24ee8",
-    "title": "40亿元投资落户 重庆巴南招商工作实现“季季有签约”",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754415.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:21:56.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "c3b24106068f",
-    "title": "中欧班列牵手保税仓储 沈阳国际陆港保税物流中心（B 型）通过验收",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:20:00.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "4de007384e1a",
-    "title": "“广货”优化升级 瞄准美好生活对接市场需求",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754413.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:19:58.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "2ea5bab784de",
-    "title": "绿色转型“新信号”：中国电碳融合指数项目启动",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754443.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:17:43.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "0700ce034eb9",
-    "title": "重庆巴南21个重点项目集中开竣工 总投资超47亿元",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754417.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:17:29.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "e799baafb8be",
-    "title": "以切实举措共同推动中美经贸关系稳定发展",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754386.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:15:39.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "5ca551f30e61",
-    "title": "从“小散乱”到领跑全省 绥芬河跨境电商实现跨越发展",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754419.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:14:35.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "7f09fdf92d59",
-    "title": "东北亚绿色船燃供应链联盟成员稳步扩容  持续深化绿色船燃全链条协同",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754384.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:13:29.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "a05913747ad8",
-    "title": "北京多区推出系列促消费活动迎新年",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754389.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:09:53.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "5a58fa2814f5",
-    "title": "从一片林到一条链 湖南祁阳擦亮“中国油茶之乡”名片",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754403.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:05:37.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "66292ae7a5d3",
-    "title": "天津加快打造国家种业自主创新策源地 多类优势种源辐射全国",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754378.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:03:45.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "05b923b32c75",
-    "title": "我国首部循环金融认定标准在穗发布",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754434.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:03:05.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "7378a9070832",
-    "title": "成都天府国际空港综合保税区“区港一体化”通关投运",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754426.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:02:59.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "8a49c4258055",
-    "title": "自贸试验区如何改革？专家建言内陆与沿边差异化探索",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754377.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:02:57.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "4df69ad730ee",
-    "title": "上交所进一步优化不动产投资信托基金发行交易机制",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754376.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:02:17.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "cb2daeffe46e",
-    "title": "浙江力争“十五五”期间林业年总产值超1万亿元",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754375.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T14:00:42.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "f2fd11652c2e",
-    "title": "第二艘国产大型邮轮首个无目的地海上游航次发布",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754431.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T13:59:04.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "000f06f1140d",
-    "title": "潮头之上——中国经济向新而行的“园区”答卷",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754440.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T13:58:20.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "0982e1566373",
-    "title": "到2030年湖南国土空间格局更加优化 自然资源现代化治理体系基本建成",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754371.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T13:54:10.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "33ae6b9c0570",
-    "title": "商业航天新技术亮相长沙 湖南造“筷子”计划2028年前后首次“夹”火箭",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754368.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-24T13:34:03.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   }
 ]
