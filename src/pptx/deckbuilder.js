@@ -54,8 +54,8 @@ export function deriveValues(analysis = {}) {
     model: meta.model || '',
     domainLabel: meta.domainLabel || '',
     date: meta.date || todayLabel(),
-    company: '广州赛特智能科技有限公司',
-    author: '售前解决方案工程师',
+    company: meta.company || '广州赛特智能科技有限公司',
+    author: meta.author || '售前解决方案工程师',
     ...paramMap,
   }
 }

@@ -118,9 +118,9 @@ async function parseDocx(file) {
     } catch {
       // 忽略单张图片读取失败
     }
-    if (images.length >= 12) break
+    if (images.length >= 30) break
   }
-  return { text, images, warnings: images.length >= 12 ? ['文档内图片较多，仅提取了前 12 张。'] : [] }
+  return { text, images, warnings: images.length >= 30 ? ['文档内图片较多，仅提取了前 30 张。'] : [] }
 }
 
 function decodeTextBuffer(buf) {
@@ -167,8 +167,9 @@ export async function parseDocumentFile(file) {
     const res = await parsePptxContent(file, name)
     return res
   }
-  if (ext === 'pdf') {
-    throw new Error('暂不支持直接解析 PDF，请复制 PDF 文字粘贴到文本框，或将 Word 源文件另存为 .docx 上传。')
+  if (ext === 'pdf' || (!ext && /pdf/.test(file.type || ''))) {
+    const { parsePdfFile } = await import('./pdfparse.js')
+    return await parsePdfFile(file, name)
   }
   throw new Error(`不支持的文件类型：.${ext}，请上传 .docx / .txt / .md 文档、.xlsx / .csv 表格或 .pptx 演示文稿`)
 }

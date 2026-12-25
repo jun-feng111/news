@@ -1,5 +1,6 @@
 <template>
   <div class="doc-studio">
+    <input ref="docInput" type="file" accept=".docx,.docm,.txt,.md,.markdown,.xlsx,.xlsm,.xls,.csv,.pptx,.pptm,.pdf" multiple class="hidden" @change="onDocPick" />
     <!-- ============ AI 助手状态与设置 ============ -->
     <div class="ai-bar card-base px-5 py-4 mb-6">
       <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
@@ -77,12 +78,19 @@
     </div>
 
     <!-- ============ 1. 导入资料 ============ -->
-    <div class="mb-3">
-      <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">1. 导入客户资料</h2>
-      <p class="text-xs" style="color: var(--text-secondary)">
-        上传 Word（.docx）、Excel（.xlsx / .csv）、PPT（.pptx）、文本（.txt / .md），或直接粘贴需求文字；表格与 PPT 会按页/按表提取为可分析文本，PPT 的备注、图表与图片一并整理。本地解析在浏览器完成；开启 AI 辅助时，文字会发送至腾讯云 TokenHub，图片不上传
-      </p>
+    <div class="mb-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+      <div class="min-w-0 flex-1">
+        <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">1. 导入甲方资料与参考模板</h2>
+        <p class="text-xs" style="color: var(--text-secondary)">
+          一次可拖入多份招标书、需求表、报价单、现场照片与 PPT 模板：Word / PDF / Excel / PPT / 文本自动逐份解析并合并分析，地点、数字与点位全部可追溯。本地解析在浏览器完成；开启 AI 辅助时仅发送文字
+        </p>
+      </div>
+      <button class="ghost-btn small" @click="jumpToTemplate">
+        {{ pptStyle.loaded ? `📚 已选模板：${pptStyle.fileName.slice(0, 18)} · 更换` : '📚 上传 PPT 模板（结构 · 逻辑 · 风格）' }}
+      </button>
     </div>
+
+    <div ref="templateAnchor"><PptStyleBar /></div>
 
     <div v-if="!plan" class="card-base p-6 mb-8">
       <div
@@ -94,12 +102,25 @@
         @drop.prevent="onDrop"
       >
         <div class="text-3xl mb-2">📥</div>
-        <div class="text-sm font-semibold" style="color: var(--text-primary)">点击选择或把文件拖到这里</div>
-        <div class="text-xs mt-1" style="color: var(--text-muted)">支持 .docx / .txt / .md 文档、.xlsx / .csv 表格与 .pptx 演示文稿（单文件最大 500MB）；PPT 会按页提取标题、正文、表格、备注、图表与图片。也可以同时拖入现场照片、产品图、地图截图</div>
-        <input ref="docInput" type="file" accept=".docx,.docm,.txt,.md,.markdown,.xlsx,.xlsm,.csv,.pptx,.pptm" class="hidden" @change="onDocPick" />
+        <div class="text-sm font-semibold" style="color: var(--text-primary)">点击选择，或把甲方给的全部资料一起拖到这里</div>
+        <div class="text-xs mt-1" style="color: var(--text-muted)">支持 .docx / .pdf / .txt / .md、.xlsx / .xlsm / .csv 表格、.pptx / .pptm 演示文稿与图片（单文件最大 500MB，数量不限）；已导入后可随时继续追加</div>
       </div>
-      <p v-if="parsing" class="text-xs mt-3" style="color: var(--accent-blue)">正在解析文档并梳理需求逻辑…</p>
+      <p v-if="parsing" class="text-xs mt-3" style="color: var(--accent-blue)">{{ parseProgress || '正在解析文档并梳理需求逻辑…' }}</p>
       <p v-if="error" class="text-xs mt-3 status-error">{{ error }}</p>
+
+      <div v-if="sourceFiles.length" class="source-basket mt-4">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="text-xs font-semibold" style="color: var(--text-primary)">已导入资料（{{ sourceFiles.length }} 份）</span>
+          <button class="ghost-btn small" :disabled="parsing" @click="docInput?.click()">+ 追加资料</button>
+          <span class="text-xs" style="color: var(--text-muted)">可再拖入文件自动合并，或移除单份重新分析</span>
+        </div>
+        <div v-for="f in sourceFiles" :key="f.id" class="source-item">
+          <span class="source-ext">{{ extTag(f.name) }}</span>
+          <span class="text-xs font-semibold truncate min-w-0 flex-1" style="color: var(--text-primary)">{{ f.name }}</span>
+          <span class="text-xs shrink-0" style="color: var(--text-muted)">{{ (f.text || '').length }} 字<template v-if="f.slides?.length"> · {{ f.slides.length }} 页 PPT</template><template v-if="f.tables?.length"> · {{ f.tables.length }} 表</template></span>
+          <button class="icon-btn" title="移除这份资料" @click="removeSourceFile(f.id)">✕</button>
+        </div>
+      </div>
 
       <div class="flex items-center gap-3 my-5">
         <span class="flex-1 h-px" style="background: var(--border)"></span>
@@ -149,12 +170,15 @@
       <div class="card-base px-5 py-4 mb-6 flex flex-wrap items-center gap-3">
         <span class="tpl-badge">已解析</span>
         <span v-if="aiAnalysisUsed" class="tpl-badge ai">AI 已梳理</span>
+        <span v-if="sourceFiles.length > 1" class="tpl-badge">{{ sourceFiles.length }} 份资料已合并</span>
         <span class="text-sm font-semibold min-w-0 truncate" style="color: var(--text-primary)">{{ sourceName || '粘贴文本' }}</span>
         <span class="text-xs" style="color: var(--text-muted)">
           {{ plan.coverage.chars }} 字 · {{ plan.coverage.sections }} 个章节 · {{ plan.coverage.requirements }} 条需求 · {{ plan.coverage.params }} 项参数
         </span>
         <span v-if="aiBusy === 'analyze'" class="text-xs" style="color: var(--accent-blue)">AI 正在梳理需求逻辑…</span>
+        <span v-if="parsing" class="text-xs" style="color: var(--accent-blue)">{{ parseProgress }}</span>
         <span class="flex-1"></span>
+        <button class="ghost-btn small" :disabled="parsing || !!aiBusy" @click="docInput?.click()">+ 追加资料</button>
         <button v-if="aiAnalysisUsed && aiLocalBackup" class="ghost-btn small" :disabled="!!aiBusy" @click="restoreLocalAnalysis">恢复本地规则</button>
         <button class="ghost-btn small" :disabled="!!aiBusy" @click="resetAll">重新导入</button>
       </div>
@@ -172,7 +196,7 @@
             class="ghost-btn small"
             :class="{ active: activeSlide === s.no - 1 }"
             @click="activeSlide = s.no - 1"
-          >第 {{ s.no }} 页</button>
+          >{{ sourceFiles.length > 1 && s.fileName ? `${shortFileName(s.fileName)} · ` : '' }}第 {{ s.no }} 页</button>
         </div>
         <div v-if="currentSlide" class="ppt-slide-detail mt-3">
           <div class="text-sm font-semibold mb-2" style="color: var(--text-primary)">{{ currentSlide.title || '（本页未识别到标题）' }}</div>
@@ -201,7 +225,7 @@
             class="ghost-btn small"
             :class="{ active: activeSheet === i }"
             @click="activeSheet = i"
-          >{{ t.sheet }}（{{ t.rowCount }} 行）</button>
+          >{{ sourceFiles.length > 1 && t.fileName ? `${shortFileName(t.fileName)} · ` : '' }}{{ t.sheet }}（{{ t.rowCount }} 行）</button>
         </div>
         <div v-if="activeTable" class="table-preview-wrap">
           <table class="table-preview">
@@ -265,17 +289,25 @@
             <span class="field-label">汇报日期</span>
             <input v-model="plan.meta.date" class="field-input" />
           </label>
+          <label class="field">
+            <span class="field-label">提案单位 / 公司名（封面与页脚）</span>
+            <input v-model="plan.meta.company" class="field-input" placeholder="例如：广州赛特智能科技有限公司" />
+          </label>
+          <label class="field">
+            <span class="field-label">汇报人 / 署名</span>
+            <input v-model="plan.meta.author" class="field-input" placeholder="例如：售前解决方案工程师" />
+          </label>
         </div>
 
         <div v-if="plan.params.length || plan.extras.length" class="mb-5">
           <div class="field-group-title">关键参数（文档提取，可修改数值）</div>
           <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
             <label v-for="p in plan.params" :key="p.key" class="field">
-              <span class="field-label">{{ p.label }}<span class="src-tip" :title="p.source"> 来源</span></span>
+              <span class="field-label">{{ p.label }}<span v-if="p.source" class="src-inline" :title="p.source"> · {{ String(p.source).slice(0, 16) }}</span></span>
               <input v-model="p.value" class="field-input" />
             </label>
             <label v-for="e in plan.extras" :key="e.key" class="field">
-              <span class="field-label">{{ e.label }}</span>
+              <span class="field-label">{{ e.label }}<span v-if="e.source" class="src-inline" :title="e.source"> · {{ String(e.source).slice(0, 12) }}</span></span>
               <input v-model="e.value" class="field-input" />
             </label>
           </div>
@@ -298,6 +330,7 @@
           </div>
           <input v-model="r.title" class="field-input mb-2" placeholder="需求要点（用于表格标题）" />
           <textarea v-model="r.desc" class="field-input" rows="2" placeholder="需求原文 / 详细描述"></textarea>
+          <div v-if="r.source" class="req-source" :title="r.source">来源：{{ r.source }}</div>
         </div>
         <button class="ghost-btn small mt-2" @click="addRequirement">+ 添加需求要点</button>
 
@@ -326,8 +359,8 @@
         <!-- 图片 -->
         <div class="xl:col-span-7 card-base p-6">
           <div class="flex items-center justify-between mb-4">
-            <div class="field-group-title !mb-0">图片素材（{{ assets.length }}/10）</div>
-            <button class="ghost-btn small" :disabled="assets.length >= 10" @click="imgInput?.click()">+ 上传图片</button>
+            <div class="field-group-title !mb-0">图片素材（{{ assets.length }}/{{ MAX_ASSETS }}）</div>
+            <button class="ghost-btn small" :disabled="assets.length >= MAX_ASSETS" @click="imgInput?.click()">+ 上传图片</button>
             <input ref="imgInput" type="file" accept="image/*" multiple class="hidden" @change="onImgPick" />
           </div>
           <p v-if="!assets.length" class="text-xs leading-relaxed" style="color: var(--text-muted)">
@@ -413,8 +446,13 @@
           <template v-else-if="aiOutline">
             <span class="tpl-badge ai">AI 大纲 · {{ aiOutlineInfo.sections }} 章 / {{ aiOutlineInfo.bodyPages }} 页正文</span>
             <button class="ghost-btn small" @click="clearAiOutline">改用本地模板大纲</button>
-            <span v-if="outlineStale" class="outline-stale">分析内容已修改，点「用 AI 重新生成大纲」同步</span>
+            <span v-if="outlineStale" class="outline-stale">分析内容已修改，<button class="link-btn" @click="rerunAiOutline">按新内容重排</button></span>
           </template>
+          <button v-if="templateChanged && aiReady" class="ai-btn small" :disabled="!!aiBusy" @click="applyNewTemplateLogic">✨ 按新模板逻辑重排</button>
+          <span v-if="editedPages" class="tpl-badge">已手工微调</span>
+          <span class="flex-1"></span>
+          <button class="ghost-btn small" @click="toggleOutlineEdit">{{ outlineEditing ? '✓ 完成微调' : '✏️ 微调逐页内容与顺序' }}</button>
+          <button v-if="editedPages" class="ghost-btn small" @click="discardOutlineEdits">恢复生成结果</button>
           <span v-else-if="aiChecking" class="text-xs" style="color: var(--text-muted)">正在检测 AI 服务…</span>
           <span v-else-if="aiReady" class="text-xs" style="color: var(--text-muted)">AI 已就绪：可用上方按钮按当前分析结果生成逐页大纲（本地模板大纲仍可随时使用）</span>
           <span v-else class="text-xs" style="color: var(--text-muted)">
@@ -423,7 +461,26 @@
           <span v-if="!pptStyle.loaded" class="text-xs" style="color: var(--text-muted)">🎨 想套用自己的 PPT 模板？在页面底部「PPT 模板风格」上传 .pptx</span>
         </div>
 
-        <div class="outline-list">
+        <div v-if="outlineEditing" class="outline-list edit-mode">
+          <div v-for="(p, i) in editablePages" :key="i" class="outline-item" :class="{ section: p.layout === 'section' }">
+            <div class="outline-no">{{ String(i + 1).padStart(2, '0') }}</div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2 mb-1 flex-wrap">
+                <span class="layout-tag">{{ LAYOUT_LABELS[p.layout] || p.layout }}</span>
+                <input v-model="p.title" class="field-input outline-edit-title" placeholder="页面标题" />
+              </div>
+              <input v-if="p.layout === 'section'" v-model="p.subtitle" class="field-input outline-edit-sub" placeholder="章节导语" />
+              <input v-else v-model="p.lead" class="field-input outline-edit-sub" placeholder="页面导语" />
+              <textarea v-model="p.speakerNotes" class="field-input outline-edit-notes" rows="2" placeholder="演讲口播稿（写入导出 PPT 的备注）"></textarea>
+            </div>
+            <div class="outline-actions">
+              <button class="icon-btn" title="上移" :disabled="!canMovePage(i, -1)" @click="movePage(i, -1)">↑</button>
+              <button class="icon-btn" title="下移" :disabled="!canMovePage(i, 1)" @click="movePage(i, 1)">↓</button>
+              <button v-if="isBodyPage(p)" class="icon-btn" title="删除该页" @click="removePage(i)">✕</button>
+            </div>
+          </div>
+        </div>
+        <div v-else class="outline-list">
           <div v-for="p in outline" :key="p.no" class="outline-item" :class="{ section: p.isSection }">
             <div class="outline-no">{{ String(p.no).padStart(2, '0') }}</div>
             <div class="min-w-0 flex-1">
@@ -449,8 +506,6 @@
       </div>
     </template>
 
-    <!-- ============ PPT 模板风格（可选） ============ -->
-    <PptStyleBar />
   </div>
 </template>
 
@@ -467,6 +522,7 @@ import PptStyleBar from './PptStyleBar.vue'
 import { pptStyle, pptStyleOptions, pptStyleTemplateOutline, pptCloneOptions, pptBlueprint } from '../pptx/template-style.js'
 import { listHistory, saveHistory, removeHistory, clearHistory } from '../pptx/history.js'
 
+const MAX_ASSETS = 30
 const TAG_OPTIONS = [...Object.keys(SOLUTION_BY_TAG).filter((t) => t !== '综合要求'), '综合要求']
 
 const SAMPLE_DOC = `XX街道全域无人化环卫保洁项目需求说明
@@ -510,10 +566,12 @@ const SAMPLE_DOC = `XX街道全域无人化环卫保洁项目需求说明
 
 const rawText = ref('')
 const parsing = ref(false)
+const parseProgress = ref('')
 const dragging = ref(false)
 const error = ref('')
 const plan = ref(null)
 const sourceName = ref('')
+const sourceFiles = ref([])
 const assets = ref([])
 const mapMode = ref('auto')
 const mapPointsText = ref('')
@@ -562,6 +620,10 @@ const aiAnalysisUsed = ref(false)
 const aiLocalBackup = ref(null)
 const aiOutline = ref(null)
 const outlineBasis = ref('')
+const editedPages = ref(null)
+const outlineEditing = ref(false)
+const templateChanged = ref(false)
+const templateAnchor = ref(null)
 let aiRunToken = 0
 
 const aiModelName = computed(() => aiModels.value.find((m) => m.id === aiModel.value)?.name || aiModel.value)
@@ -583,7 +645,13 @@ const imgInput = ref(null)
 const mapInput = ref(null)
 
 let uidSeed = 0
+let fileSeed = 0
 const nextUid = () => `im_${Date.now()}_${++uidSeed}`
+const nextFileId = () => `f_${Date.now()}_${++fileSeed}`
+const isImageFile = (f) => /^image\//.test(f?.type || '') || /\.(png|jpe?g|webp|gif|bmp)$/i.test(f?.name || '')
+const shortFileName = (name = '') => String(name).replace(/\.[a-z0-9]+$/i, '').slice(0, 10)
+const extTag = (name = '') => (String(name).split('.').pop() || 'DOC').toUpperCase().slice(0, 5)
+const jumpToTemplate = () => templateAnchor.value?.scrollIntoView?.({ behavior: 'smooth', block: 'center' })
 
 function firstClause(s, max = 20) {
   const parts = String(s || '').split(/[，,；;：:]/).map((x) => x.trim()).filter(Boolean)
@@ -619,7 +687,7 @@ function regenMap() {
     title: `${meta.clientName || meta.projectName || '项目'} · 点位与作业路线示意`,
     subtitle: `${meta.domainLabel || '智慧作业'} · 方案阶段点位示意`,
     points: mapPoints().length ? mapPoints() : plan.value.points || [],
-    company: '广州赛特智能科技有限公司',
+    company: plan.value?.meta?.company || '广州赛特智能科技有限公司',
   })
 }
 
@@ -627,6 +695,7 @@ function setMapMode(mode) {
   mapMode.value = mode
   if (mode === 'auto') regenMap()
   else if (hasMapImageAsset.value) useMapAsset()
+  syncEditedMap()
 }
 
 function useMapAsset() {
@@ -634,6 +703,7 @@ function useMapAsset() {
   if (im) {
     mapMode.value = 'upload'
     mapUploadDataUrl.value = im.dataUrl
+    syncEditedMap()
   }
 }
 
@@ -647,7 +717,7 @@ function onDomainChange() {
 }
 
 function addAssetRecord(dataUrl, name, tag) {
-  if (assets.value.length >= 10) return false
+  if (assets.value.length >= MAX_ASSETS) return false
   assets.value.push({
     uid: nextUid(),
     name,
@@ -661,8 +731,8 @@ function addAssetRecord(dataUrl, name, tag) {
 async function addImageFiles(files) {
   for (const f of files) {
     if (!/^image\//.test(f.type || '') && !/\.(png|jpe?g|webp|gif|bmp)$/i.test(f.name || '')) continue
-    if (assets.value.length >= 10) {
-      error.value = '最多支持 10 张图片，多余的已忽略。'
+    if (assets.value.length >= MAX_ASSETS) {
+      error.value = `最多支持 ${MAX_ASSETS} 张图片，多余的已忽略。`
       break
     }
     try {
@@ -679,6 +749,11 @@ function resetAll() {
   plan.value = null
   rawText.value = ''
   sourceName.value = ''
+  sourceFiles.value = []
+  parseProgress.value = ''
+  editedPages.value = null
+  outlineEditing.value = false
+  templateChanged.value = false
   lastDocText.value = ''
   parsedTables.value = []
   activeSheet.value = 0
@@ -736,6 +811,7 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
       const { analysis } = await aiAnalyzeDocument(text, {
         model: aiModel.value,
         fileName: sourceName.value,
+        base: plan.value ? clonePlan(plan.value) : undefined,
         proxyBase: aiProxyBase.value,
         faithful: faithful.value,
       })
@@ -744,6 +820,8 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
       aiAnalysisUsed.value = true
       aiOutline.value = null
       outlineBasis.value = ''
+      editedPages.value = null
+      outlineEditing.value = false
     } catch (e) {
       if (token !== aiRunToken) return
       aiError.value = `AI 梳理失败，已保留本地规则结果：${e?.message || e}`
@@ -772,6 +850,9 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
     if (token !== aiRunToken) return
     aiOutline.value = outline
     outlineBasis.value = JSON.stringify(plan.value)
+    templateChanged.value = false
+    editedPages.value = null
+    outlineEditing.value = false
   } catch (e) {
     if (token !== aiRunToken) return
     aiError.value = `AI 大纲生成失败，已使用本地模板大纲：${e?.message || e}`
@@ -794,6 +875,8 @@ function clearAiOutline() {
   aiOutline.value = null
   outlineBasis.value = ''
   aiError.value = ''
+  editedPages.value = null
+  outlineEditing.value = false
 }
 
 function restoreLocalAnalysis() {
@@ -805,6 +888,15 @@ function restoreLocalAnalysis() {
   aiOutline.value = null
   outlineBasis.value = ''
   aiError.value = ''
+  editedPages.value = null
+  outlineEditing.value = false
+}
+
+function applyNewTemplateLogic() {
+  templateChanged.value = false
+  editedPages.value = null
+  outlineEditing.value = false
+  rerunAiOutline()
 }
 
 function onModelChange() {
@@ -843,6 +935,9 @@ function restoreHistory(id) {
   sourceName.value = h.sourceName || '历史方案'
   rawText.value = h.rawText || ''
   lastDocText.value = h.rawText || ''
+  sourceFiles.value = h.rawText
+    ? [{ id: nextFileId(), name: h.sourceName || '历史资料', size: 0, text: h.rawText, analyzeText: h.rawText, tables: [], slides: [], charts: [], images: [], warnings: [] }]
+    : []
   applyPlanToUi(clonePlan(h.plan))
   if (h.outline) {
     aiOutline.value = h.outline
@@ -919,12 +1014,16 @@ async function initAi() {
 
 onMounted(initAi)
 
-// 模板或写作思路变化时，旧大纲失效，避免继续沿用前一套论证逻辑
+// 模板或写作思路变化时，旧大纲失效，提供一键按新逻辑重排
 watch(() => pptStyle.blueprint?.outlineGuide, (guide, prev) => {
-  if (guide && guide !== prev && aiOutline.value) {
+  if (guide && guide !== prev) {
+    const hadOutline = !!aiOutline.value
     aiOutline.value = null
     outlineBasis.value = ''
-    status.value = '模板写作思路已更新，请点击「用 AI 重新生成大纲」按新逻辑套写。'
+    editedPages.value = null
+    outlineEditing.value = false
+    templateChanged.value = true
+    if (hadOutline) status.value = '模板写作思路已更新，可点击「按新模板逻辑重排」按新逻辑套写。'
   }
 })
 
@@ -934,12 +1033,17 @@ function runAnalysis(text, name, fullText = '') {
   try {
     const res = analyzeDocument(text, { fileName: name || '' })
     plan.value = JSON.parse(JSON.stringify(res))
+    if (!plan.value.meta.company) plan.value.meta.company = '广州赛特智能科技有限公司'
+    if (!plan.value.meta.author) plan.value.meta.author = '售前解决方案工程师'
     sourceName.value = name || ''
     lastDocText.value = docText
     aiAnalysisUsed.value = false
     aiLocalBackup.value = null
     aiOutline.value = null
     outlineBasis.value = ''
+    editedPages.value = null
+    outlineEditing.value = false
+    templateChanged.value = false
     aiError.value = ''
     parsedTables.value = []
     parsedSlides.value = []
@@ -974,57 +1078,115 @@ function useSample() {
   runAnalysis(SAMPLE_DOC, '示例：XX街道无人化环卫需求说明')
 }
 
-async function handleDocFile(file) {
-  parsing.value = true
-  error.value = ''
-  try {
-    if (file.size > 500 * 1024 * 1024) throw new Error('文档超过 500MB，请精简后再上传')
-    if (file.size > 80 * 1024 * 1024) status.value = `文件较大（${(file.size / 1024 / 1024).toFixed(0)}MB），正在本地解析，请稍候…`
-    const res = await parseDocumentFile(file)
-    if (!res.text || res.text.trim().length < 20) throw new Error('文档中没有读取到足够的文字内容，请检查文件是否为空或为扫描件')
-    // 文档内嵌图片自动收入素材库
-    for (const im of res.images || []) {
-      if (assets.value.length >= 10) break
-      try {
-        const dataUrl = await compressImage(im.dataUrl, { maxSide: 1280, quality: 0.82 })
-        addAssetRecord(dataUrl, im.name, null)
-      } catch {
-        // 单张失败忽略
-      }
+async function parseOneDoc(file) {
+  if (file.size > 500 * 1024 * 1024) throw new Error('文档超过 500MB，请精简后再上传')
+  if (file.size > 80 * 1024 * 1024) status.value = `文件较大（${(file.size / 1024 / 1024).toFixed(0)}MB），正在本地解析，请稍候…`
+  const res = await parseDocumentFile(file)
+  if (!res.text || res.text.trim().length < 20) throw new Error('文档中没有读取到足够的文字内容，请检查文件是否为空或为扫描件')
+  // 文档内嵌图片自动收入素材库
+  for (const im of res.images || []) {
+    if (assets.value.length >= MAX_ASSETS) break
+    try {
+      const dataUrl = await compressImage(im.dataUrl, { maxSide: 1280, quality: 0.82 })
+      addAssetRecord(dataUrl, im.name, null)
+    } catch {
+      // 单张失败忽略
     }
-    rawText.value = res.text
-    runAnalysis(res.analyzeText || res.text, file.name, res.text)
-    parsedTables.value = res.tables || []
-    activeSheet.value = 0
-    parsedSlides.value = res.slides || []
-    parsedCharts.value = res.charts || []
-    activeSlide.value = 0
-    if (res.warnings?.length) error.value = res.warnings.join(' ')
-  } catch (e) {
-    error.value = e?.message || String(e)
-  } finally {
-    parsing.value = false
+  }
+  return {
+    id: nextFileId(),
+    name: file.name || '未命名资料',
+    size: file.size,
+    text: res.text,
+    analyzeText: res.analyzeText || res.text,
+    tables: res.tables || [],
+    slides: res.slides || [],
+    charts: res.charts || [],
+    images: res.images || [],
+    warnings: res.warnings || [],
   }
 }
 
+function mergeSourceFiles() {
+  const docs = sourceFiles.value
+  const tag = (f) => `【资料：${f.name}】`
+  const text = docs.map((f) => `${tag(f)}\n${f.text}`).join('\n\n')
+  const analyzeText = docs.map((f) => `${tag(f)}\n${f.analyzeText || f.text}`).join('\n\n')
+  return {
+    text,
+    analyzeText,
+    tables: docs.flatMap((f) => (f.tables || []).map((t) => ({ ...t, fileName: f.name }))),
+    slides: docs.flatMap((f) => (f.slides || []).map((s) => ({ ...s, fileName: f.name }))),
+    charts: docs.flatMap((f) => (f.charts || []).map((c) => ({ ...c, fileName: f.name }))),
+    warnings: docs.flatMap((f) => (f.warnings || []).map((w) => `${f.name}：${w}`)),
+  }
+}
+
+function sourceDisplayName() {
+  const n = sourceFiles.value.length
+  if (n <= 1) return sourceFiles.value[0]?.name || ''
+  const names = sourceFiles.value.slice(0, 3).map((f) => f.name).join('、')
+  return `共 ${n} 份资料（${names}${n > 3 ? ' 等' : ''}）`
+}
+
+function applyMergedSources() {
+  if (!sourceFiles.value.length) {
+    resetAll()
+    return
+  }
+  const merged = mergeSourceFiles()
+  rawText.value = merged.text
+  sourceName.value = sourceDisplayName()
+  runAnalysis(merged.analyzeText, sourceName.value, merged.text)
+  parsedTables.value = merged.tables
+  activeSheet.value = 0
+  parsedSlides.value = merged.slides
+  parsedCharts.value = merged.charts
+  activeSlide.value = 0
+  if (merged.warnings.length) error.value = merged.warnings.join(' ')
+}
+
+async function handleDocFiles(files) {
+  if (!files.length) return
+  parsing.value = true
+  error.value = ''
+  const errs = []
+  for (let i = 0; i < files.length; i += 1) {
+    const f = files[i]
+    parseProgress.value = `正在解析 ${i + 1}/${files.length}：${f.name}`
+    try {
+      const rec = await parseOneDoc(f)
+      sourceFiles.value.push(rec)
+    } catch (e) {
+      errs.push(`${f.name}：${e?.message || e}`)
+    }
+  }
+  parseProgress.value = ''
+  parsing.value = false
+  if (sourceFiles.value.length) applyMergedSources()
+  if (errs.length) error.value = [error.value, ...errs].filter(Boolean).join(' ')
+}
+
+function removeSourceFile(id) {
+  sourceFiles.value = sourceFiles.value.filter((f) => f.id !== id)
+  error.value = ''
+  applyMergedSources()
+}
+
 async function onDocPick(e) {
-  const f = e.target.files?.[0]
+  const files = [...(e.target.files || [])]
   e.target.value = ''
-  if (f) await handleDocFile(f)
+  await handleDocFiles(files)
 }
 
 async function onDrop(e) {
   dragging.value = false
   const files = [...(e.dataTransfer?.files || [])]
   if (!files.length) return
-  const imgs = files.filter((f) => /^image\//.test(f.type || '') || /\.(png|jpe?g|webp|gif|bmp)$/i.test(f.name || ''))
+  const imgs = files.filter(isImageFile)
   const docs = files.filter((f) => !imgs.includes(f))
   if (imgs.length) await addImageFiles(imgs)
-  if (plan.value && docs.length) {
-    error.value = '已分析过文档，如需更换请先点击“重新导入”。图片已加入素材库。'
-    return
-  }
-  if (docs.length) await handleDocFile(docs[0])
+  if (docs.length) await handleDocFiles(docs)
 }
 
 async function onImgPick(e) {
@@ -1042,6 +1204,7 @@ async function onMapPick(e) {
     error.value = ''
     const raw = await fileToDataUrl(f)
     mapUploadDataUrl.value = await compressImage(raw, { maxSide: 1600, quality: 0.86 })
+    syncEditedMap()
   } catch (err) {
     error.value = `地图图片处理失败：${err?.message || err}`
   }
@@ -1076,6 +1239,9 @@ const deckOptions = computed(() => ({
       name: a.name,
       tag: a.tag,
     })),
+  company: plan.value?.meta?.company || '广州赛特智能科技有限公司',
+  author: plan.value?.meta?.author || '售前解决方案工程师',
+  date: plan.value?.meta?.date || '',
   map: {
     dataUrl: mapUsed.value,
     points: mapPoints(),
@@ -1084,7 +1250,7 @@ const deckOptions = computed(() => ({
   },
 }))
 
-const deck = computed(() => {
+const baseDeck = computed(() => {
   if (!plan.value) return null
   const opts = deckOptions.value
   if (aiOutline.value) {
@@ -1096,6 +1262,50 @@ const deck = computed(() => {
   }
   return buildDeck(plan.value, opts)
 })
+
+const editablePages = computed(() => editedPages.value || baseDeck.value?.pages || [])
+const deck = computed(() => {
+  if (!baseDeck.value) return null
+  return editedPages.value ? { ...baseDeck.value, pages: editedPages.value } : baseDeck.value
+})
+
+const FRAME_LAYOUTS = new Set(['cover', 'toc', 'section', 'closing'])
+const isBodyPage = (p) => p && !FRAME_LAYOUTS.has(p.layout)
+const canMovePage = (i, dir) => {
+  const pages = editablePages.value
+  const j = i + dir
+  return j >= 0 && j < pages.length && isBodyPage(pages[i]) && isBodyPage(pages[j])
+}
+function movePage(i, dir) {
+  if (!editedPages.value || !canMovePage(i, dir)) return
+  const j = i + dir
+  ;[editedPages.value[i], editedPages.value[j]] = [editedPages.value[j], editedPages.value[i]]
+}
+function removePage(i) {
+  if (!editedPages.value || !isBodyPage(editedPages.value[i])) return
+  editedPages.value.splice(i, 1)
+}
+function toggleOutlineEdit() {
+  if (outlineEditing.value) {
+    outlineEditing.value = false
+    return
+  }
+  if (!editedPages.value && deck.value) editedPages.value = clonePlan(deck.value.pages)
+  outlineEditing.value = true
+}
+function discardOutlineEdits() {
+  editedPages.value = null
+  outlineEditing.value = false
+}
+function syncEditedMap() {
+  if (!editedPages.value) return
+  for (const p of editedPages.value) {
+    if (p.layout === 'map') {
+      p.image = mapUsed.value
+      p.caption = mapCaption.value
+    }
+  }
+}
 
 const outline = computed(() => {
   if (!deck.value) return []
@@ -1116,16 +1326,9 @@ async function onExport() {
   statusError.value = false
   try {
     if (mapMode.value === 'auto' && mapPoints().length) regenMap()
+    syncEditedMap()
     const { exportPptx } = await import('../pptx/build.js')
-    let tpl = null
-    if (aiOutline.value) {
-      try {
-        tpl = buildAiDeck(plan.value, deckOptions.value, aiOutline.value)
-      } catch (e) {
-        console.warn('[doc-studio] AI 大纲组装失败，导出时改用本地模板', e)
-      }
-    }
-    if (!tpl) tpl = buildDeck(plan.value, deckOptions.value)
+    const tpl = deck.value
 
     const cloneOpts = pptCloneOptions()
     let res
@@ -1250,6 +1453,84 @@ async function onExport() {
 }
 .ai-btn:disabled {
   opacity: 0.55;
+  cursor: not-allowed;
+}
+.ai-btn.small {
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+.source-basket {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-hover);
+}
+.source-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--bg-card, transparent);
+  margin-top: 6px;
+}
+.source-ext {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 5px;
+  border-radius: 4px;
+  color: var(--accent-blue);
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+}
+.src-inline {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-weight: 400;
+  cursor: help;
+}
+.req-source {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--text-muted);
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.outline-edit-title {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  padding: 5px 8px !important;
+}
+.outline-edit-sub {
+  font-size: 12px !important;
+  padding: 5px 8px !important;
+}
+.outline-edit-notes {
+  font-size: 11.5px !important;
+  padding: 5px 8px !important;
+  margin-top: 5px;
+}
+.outline-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.outline-actions .icon-btn {
+  width: 26px;
+  height: 26px;
+  color: var(--text-secondary);
+}
+.outline-actions .icon-btn:hover:not(:disabled) {
+  color: var(--accent-blue);
+  border-color: var(--border-strong);
+}
+.outline-actions .icon-btn:disabled {
+  opacity: 0.3;
   cursor: not-allowed;
 }
 .status-warn {

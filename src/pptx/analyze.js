@@ -706,6 +706,23 @@ export function tableAnalysisLines(text = '') {
  * @param {string} rawText 文档纯文本（可含 Markdown 表格，来自 .docx 或导入的 .xlsx/.csv）
  * @param {{ fileName?: string, imageCount?: number }} opts
  */
+/** 根据资料/页码标记定位一条需求的出处 */
+function sourceBefore(text = '', needle = '') {
+  const s = String(text || '')
+  const key = String(needle || '').slice(0, 16)
+  const pos = key ? s.indexOf(key) : -1
+  const head = pos >= 0 ? s.slice(0, pos) : s
+  let fileName = ''
+  let page = ''
+  for (const m of head.matchAll(/【资料：([^】]+)】|【PDF 第\s*(\d+)\s*页】|（PPT 第\s*(\d+)\s*页）/g)) {
+    if (m[1]) { fileName = m[1]; page = '' }
+    else if (m[2]) page = `PDF 第 ${m[2]} 页`
+    else if (m[3]) page = `PPT 第 ${m[3]} 页`
+  }
+  if (pos < 0) page = ''
+  return [fileName, page].filter(Boolean).join(' · ')
+}
+
 export function analyzeDocument(rawText, opts = {}) {
   const text = normalizeText(rawText)
   if (text.length < 20) throw new Error('文档内容过短，至少需要 20 个字才能分析')
@@ -735,6 +752,19 @@ export function analyzeDocument(rawText, opts = {}) {
   if (paramMap.hoursPerDay) stats.push({ value: paramMap.hoursPerDay, label: '每日作业时长', desc: '错峰安排', key: 'hoursPerDay' })
   if (paramMap.staffCount) stats.push({ value: paramMap.staffCount, label: '现有人工', desc: '现状数据', key: 'staffCount' })
   if (paramMap.budget) stats.push({ value: paramMap.budget, label: '预算金额', desc: '来自需求文档', key: 'budget' })
+
+  for (const p of params) {
+    const src = sourceBefore(text, p.source || p.value)
+    if (src) p.source = [src, String(p.source || '').slice(0, 16)].filter(Boolean).join(' · ')
+  }
+  for (const e of extras) {
+    const src = sourceBefore(text, e.value)
+    if (src) e.source = src
+  }
+  for (const r of requirements) {
+    const src = sourceBefore(text, r.desc || r.title)
+    if (src) r.source = src
+  }
 
   const warnings = []
   if (!sections.length) warnings.push('未识别到明显的章节标题，已按段落与语句进行抽取；建议在文档中使用“一、二、三”或“1. 2.”等标题。')

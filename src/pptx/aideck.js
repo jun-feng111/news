@@ -141,7 +141,7 @@ export function normalizeAiAnalysis(raw = {}, base = {}, opts = {}) {
     const value = str(p.value, 24)
     if (!value) continue
     usedKeys.add(key)
-    params.push({ key, label: PARAM_KEYS[key], value, source: str(p.source, 48) || 'AI 从文档提取' })
+    params.push({ key, label: PARAM_KEYS[key], value, source: str(p.source, 60) || 'AI 从文档提取' })
   }
   const finalParams = params.length ? params : base.params || []
 
@@ -153,7 +153,7 @@ export function normalizeAiAnalysis(raw = {}, base = {}, opts = {}) {
     const value = str(e.value, 30)
     if (!label || !value || extraSeen.has(label)) continue
     extraSeen.add(label)
-    extras.push({ key: `extra_${extras.length + 1}`, label, value, source: 'AI 从文档提取' })
+    extras.push({ key: `extra_${extras.length + 1}`, label, value, source: str(e.source, 48) || 'AI 从文档提取' })
     if (extras.length >= 10) break
   }
   const finalExtras = extras.length ? extras : base.extras || []
@@ -182,7 +182,7 @@ export function normalizeAiAnalysis(raw = {}, base = {}, opts = {}) {
     reqSeen.add(key)
     const tag = TAGS.includes(r.tag) && r.tag !== '综合要求' ? r.tag : TAGS.includes(r.tag) ? r.tag : classifyTag(desc || title)
     const priority = PRIORITIES.has(r.priority) ? r.priority : '中'
-    requirements.push({ title, desc, tag, priority })
+    requirements.push({ title, desc, tag, priority, ...(r.source ? { source: str(r.source, 60) } : {}) })
     if (requirements.length >= 16) break
   }
   const finalReqs = requirements.length ? requirements : base.requirements || []
@@ -431,7 +431,10 @@ function makeCover(analysis, outline, options = {}) {
     seen.add(s.label)
     highlights.push({ value: s.value, label: s.label })
   }
-  const { projectName, clientName, location, model, company, author, date } = values
+  const { projectName, clientName, location, model } = values
+  const company = options.company || values.company
+  const author = options.author || values.author
+  const date = options.date || values.date
   const fallbackSub = [clientName, model ? `以 ${model} 为核心` : '需求理解与方案建议'].filter(Boolean).join(' · ')
   return {
     layout: 'cover',
