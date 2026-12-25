@@ -395,10 +395,12 @@
       <div class="mb-3">
         <h2 class="text-xl font-bold mb-1" style="color: var(--text-primary)">4. 预览大纲并导出</h2>
         <p class="text-xs" style="color: var(--text-secondary)">
-          {{ aiOutline ? 'AI 已按售前汇报逻辑生成逐页大纲，并自动合并点位地图与图片素材' : '系统已按「需求理解 → 总体方案 → 实施与保障」重组页序与版式' }}，共 {{ deck.pages.length }} 页（16:9）
+          {{ aiOutline && pptStyle.useBlueprint && pptStyle.blueprint
+            ? 'AI 已按模板写作思路逐页套写新方案，并自动合并点位地图与图片素材'
+            : aiOutline ? 'AI 已按售前汇报逻辑生成逐页大纲，并自动合并点位地图与图片素材' : '系统已按「需求理解 → 总体方案 → 实施与保障」重组页序与版式' }}，共 {{ deck.pages.length }} 页（16:9）
         </p>
         <p v-if="pptStyle.loaded" class="text-xs mt-1" style="color: var(--accent-blue)">
-          已套用上传模板风格：{{ pptStyle.fileName }}（{{ styleAppliedText }}）
+          已套用上传模板：{{ pptStyle.fileName }}（{{ styleAppliedText }}）
         </p>
       </div>
 
@@ -453,7 +455,7 @@
 </template>
 
 <script setup>
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import { parseDocumentFile } from '../pptx/docparse.js'
 import { analyzeDocument, DOMAINS, SOLUTION_BY_TAG } from '../pptx/analyze.js'
 import { fileToDataUrl, compressImage, autoTagImage, IMAGE_TAGS, buildSchematicMap } from '../pptx/assets.js'
@@ -462,7 +464,7 @@ import { LAYOUT_LABELS, pageSummary } from '../pptx/template.js'
 import { checkAiStatus, fetchAiModels, getAiConfig, saveAiConfig, DEFAULT_AI_MODELS } from '../pptx/ai.js'
 import { aiAnalyzeDocument, aiGenerateOutline, buildAiDeck, outlineStats } from '../pptx/aideck.js'
 import PptStyleBar from './PptStyleBar.vue'
-import { pptStyle, pptStyleOptions, pptStyleTemplateOutline, pptCloneOptions } from '../pptx/template-style.js'
+import { pptStyle, pptStyleOptions, pptStyleTemplateOutline, pptCloneOptions, pptBlueprint } from '../pptx/template-style.js'
 import { listHistory, saveHistory, removeHistory, clearHistory } from '../pptx/history.js'
 
 const TAG_OPTIONS = [...Object.keys(SOLUTION_BY_TAG).filter((t) => t !== '综合要求'), '综合要求']
@@ -567,8 +569,12 @@ const aiOutlineInfo = computed(() => outlineStats(aiOutline.value))
 const outlineStale = computed(() => !!aiOutline.value && outlineBasis.value !== '' && outlineBasis.value !== JSON.stringify(plan.value))
 const styleAppliedText = computed(() => {
   const parts = []
-  if (pptStyle.useTheme) parts.push('配色与字体')
-  if (pptStyle.useCover && (pptStyle.coverBg || pptStyle.coverColor)) parts.push('封面底图')
+  if (pptStyle.useBlueprint && pptStyle.blueprint) parts.push('写作思路套写')
+  if (pptStyle.fullReuse) parts.push('完整复用结构版式')
+  else {
+    if (pptStyle.useTheme) parts.push('配色与字体')
+    if (pptStyle.useCover && (pptStyle.coverBg || pptStyle.coverColor)) parts.push('封面底图')
+  }
   return parts.length ? parts.join(' + ') : '未套用（已取消勾选）'
 })
 
@@ -757,6 +763,7 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
       images: buildImageInfoForAi(),
       proxyBase: aiProxyBase.value,
       templateOutline: pptStyleTemplateOutline(),
+      blueprint: pptBlueprint(),
       faithful: faithful.value,
       targetPages: targetPages.value,
       audience: audience.value,
@@ -911,6 +918,15 @@ async function initAi() {
 }
 
 onMounted(initAi)
+
+// 模板或写作思路变化时，旧大纲失效，避免继续沿用前一套论证逻辑
+watch(() => pptStyle.blueprint?.outlineGuide, (guide, prev) => {
+  if (guide && guide !== prev && aiOutline.value) {
+    aiOutline.value = null
+    outlineBasis.value = ''
+    status.value = '模板写作思路已更新，请点击「用 AI 重新生成大纲」按新逻辑套写。'
+  }
+})
 
 function runAnalysis(text, name, fullText = '') {
   error.value = ''
@@ -1120,6 +1136,7 @@ async function onExport() {
       const cloneResult = await cloneTemplateToPptx(cloneOpts.template, tpl.pages || [], tpl.values || {}, {
         onProgress: (msg) => { status.value = msg },
         withNotes: true,
+        blueprint: pptBlueprint(),
       })
       const client = String(tpl.values?.clientName || '').trim()
       const project = String(tpl.values?.projectName || '售前方案').trim()
@@ -1147,7 +1164,10 @@ async function onExport() {
       },
     })
     historyList.value = listHistory()
-    const modeTag = cloneOpts ? ' · 完整复用模板结构' : pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : ''
+    const modeTag = [
+      pptStyle.useBlueprint && pptStyle.blueprint ? ' · 按模板写作思路套写' : '',
+      cloneOpts ? ' · 完整复用模板结构' : pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : '',
+    ].join('')
     status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}${modeTag}${saved.ok ? ' · 已存入历史' : ''}），请查看浏览器下载。`
   } catch (e) {
     console.error('[doc-studio] export failed', e)

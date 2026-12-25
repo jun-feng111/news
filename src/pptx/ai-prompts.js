@@ -108,8 +108,22 @@ export function buildOutlineMessages(analysis, opts = {}) {
     ? `已上传图片 ${images.length} 张（按上传顺序，系统会自动排入 gallery/imageText 页面）：\n${imgLines}`
     : '未上传图片。'
   const tplOutline = (opts.templateOutline || []).filter(Boolean).slice(0, 12)
-  const tplInfo = tplOutline.length
-    ? `\n【用户模板页序参考】${tplOutline.join(' → ')}\n（仅借鉴其章节组织与叙事节奏，正文内容必须按本次客户需求重新组织，不要照抄模板标题）`
+  const blueprintGuide = typeof opts.blueprint === 'string'
+    ? opts.blueprint.trim()
+    : (opts.blueprint?.outlineGuide || '').trim()
+  const roleSequence = Array.isArray(opts.blueprint?.roleSequence) ? opts.blueprint.roleSequence : []
+  const usingBlueprint = blueprintGuide.length > 0
+  const tplInfo = usingBlueprint
+    ? `\n【模板写作思路（本次套写的核心骨架，必须严格遵循）】\n${blueprintGuide.slice(0, 6000)}\n（以上为从用户模板拆解出的论证逻辑、行文套路与重点权重。新方案必须按这套逻辑逐页套写：角色对应、论证顺序对应、行文方式对应；但所有项目名、客户名、数字、点位、产品与结论全部来自下方「项目分析」，严禁照抄模板原文或旧项目信息。）`
+    : tplOutline.length
+      ? `\n【用户模板页序参考】${tplOutline.join(' → ')}\n（仅借鉴其章节组织与叙事节奏，正文内容必须按本次客户需求重新组织，不要照抄模板标题）`
+      : ''
+
+  const chapterRule = usingBlueprint
+    ? '1. 严格按「模板写作思路」里的章节推进与各章论证顺序组织章节与页面，章节数与章节定位与模板一致，不要退回通用的「需求理解 → 总体方案 → 实施与保障」套路；章节标题应套用模板的命名口吻并结合本次项目专业化改写。'
+    : '1. 章节 3-4 个，遵循「需求理解 → 总体方案 → 实施与保障」的售前逻辑；章节标题可结合项目特点专业化命名（如“需求理解与建设目标”“总体方案设计”“实施计划与服务保障”）。'
+  const blueprintRoleRule = usingBlueprint && roleSequence.length
+    ? `\n3.2 逐页角色对齐：模板正文共有 ${roleSequence.length} 个写作角色，依次为 ${roleSequence.join(' → ')}。新方案正文页应按此角色序列一一对应产出（页数需伸缩时保持角色顺序与比例，不颠倒论证先后）；每一页都要复刻对应模板页的写作功能与行文方式，例如模板用「问题→对策」就先讲现状症结再给方案，模板用「数据先行」就先摆核心指标，模板用「清单枚举」就用表格逐条响应。`
     : ''
 
   const user = `请为以下项目设计 PPT 正文大纲 JSON，结构：
@@ -121,10 +135,10 @@ ${JSON.stringify(compactAnalysis(analysis), null, 1)}
 ${imgInfo}
 点位地图：系统自动生成，共 ${(analysis.points || []).length || 0} 个点位：${(analysis.points || []).join('、') || '项目片区'}${tplInfo}
 【全局要求】
-1. 章节 3-4 个，遵循「需求理解 → 总体方案 → 实施与保障」的售前逻辑；章节标题可结合项目特点专业化命名（如“需求理解与建设目标”“总体方案设计”“实施计划与服务保障”）。
-2. 正文页总数${targetPages ? `约 ${targetPages} 页（允许 ±2 页）` : '15-18 页'}，各章节页数均衡，不要重复或凑页。${audience ? `\n   汇报受众：${audience}。` : ''}${tone ? `\n   表达详略：${tone}。` : ''}
+${chapterRule}
+2. 正文页总数${targetPages ? `约 ${targetPages} 页（允许 ±2 页）` : usingBlueprint && roleSequence.length ? `与模板正文角色数相当（约 ${Math.max(10, Math.min(22, roleSequence.length))} 页，允许 ±2 页）` : '15-18 页'}，各章节页数均衡，不要重复或凑页。${audience ? `\n   汇报受众：${audience}。` : ''}${tone ? `\n   表达详略：${tone}。` : ''}
 3. 所有数字、面积、里程、台数、期限、点位必须来自项目分析；可引用公司实力：450+ 核心知识产权、2 项标准起草、15+ 软件著作权、100+ 落地城市。不编造具体客户案例、报价、承诺指标。${faithful ? '\n   【忠实原文模式已开启】所有数字、单位、客户名称、项目名称、点位名称与型号必须逐字保留，禁止润色、概括、改写或补充。' : ''}
-3.1 每个页面对象都要带 "speakerNotes" 字段：60-120 字的现场口播讲稿，用自然口语，讲清本页要传达的核心结论和一句过渡语；不要写“这一页介绍了”等机械句式，不要复述标题。
+3.1 每个页面对象都要带 "speakerNotes" 字段：60-120 字的现场口播讲稿，用自然口语，讲清本页要传达的核心结论和一句过渡语；不要写“这一页介绍了”等机械句式，不要复述标题。${blueprintRoleRule}
 4. 标题不超过18字，lead 导语不超过38字，各 desc 不超过52字，表格单元格不超过20字，note 不超过45字。不要出现“待补充”“待完善”等占位词，不要写“本文”“如下”。
 5. 只从以下 layout 中选择，并严格遵守字段与数量：
    - "bullets"：{layout, title, lead, items:[{title, desc}]}，4-5 项。适合项目背景、服务范围、核心价值等。

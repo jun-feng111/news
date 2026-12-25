@@ -4,6 +4,127 @@
 // 浏览器与 Node 均可运行；全程不把媒体解码为 base64，适合大文件。
 
 import JSZip from 'jszip'
+import { classifyPageRole } from './ppt-blueprint.js'
+
+const ROLE_GROUPS = {
+  cover: 'frame', toc: 'frame', section: 'frame', closing: 'frame',
+  background: 'need', pain: 'need', goal: 'need',
+  overview: 'solution', product: 'solution', compare: 'solution',
+  data: 'evidence', cases: 'evidence',
+  plan: 'delivery', service: 'delivery',
+  other: 'other',
+}
+
+const FRAME_ROLES = new Set(['cover', 'toc', 'section', 'closing'])
+const roleScore = (a, b) => {
+  if (a === b) return 5
+  // 正文内容不应填进封面/目录/章节过渡/结尾这类结构页，避免把多要点塞进只有两三行字的版式
+  if (FRAME_ROLES.has(a) !== FRAME_ROLES.has(b)) return -8
+  if (FRAME_ROLES.has(a) && FRAME_ROLES.has(b)) return 0
+  return ROLE_GROUPS[a] === ROLE_GROUPS[b] ? 2 : 0
+}
+
+/** 从单页 slide XML 提取用于角色判定的轻量摘要（不读媒体） */
+function slideSummaryFromXml(xml = '') {
+  const slots = parseTextSlots(xml)
+  const titleSlot = slots.find((s) => s.isTitlePh && !s.isNumber) || slots.find((s) => s.sz >= 20 && !s.isNumber)
+  const texts = slots.filter((s) => s.text && s.text.trim().length > 1).map((s) => s.text.trim())
+  return {
+    title: titleSlot ? titleSlot.text.trim() : (texts[0] || ''),
+    paragraphs: texts.slice(0, 12).map((text) => ({ text })),
+    tables: (xml.match(/<a:tbl>/g) || []).length,
+    charts: 0,
+    images: (xml.match(/<p:pic>/g) || []).length,
+  }
+}
+
+/** 推断生成页的写作角色（可由 blueprint 显式标注） */
+export function inferPageRole(page = {}, index = 0, total = 1) {
+  if (page.blueprintRole) return page.blueprintRole
+  switch (page.layout) {
+    case 'cover': return 'cover'
+    case 'toc': return 'toc'
+    case 'section': return 'section'
+    case 'closing': return 'closing'
+    case 'timeline': return 'plan'
+    case 'compare': return 'compare'
+    case 'stats': return /公司实力|企业实力|案例|资质/.test(page.title || '') ? 'cases' : 'data'
+    case 'table': return 'data'
+    case 'map': return 'overview'
+    case 'gallery': case 'imageText': case 'imageLeft': return 'product'
+    default:
+      return classifyPageRole({
+        title: page.title || '',
+        paragraphs: [...(page.items || []), ...(page.steps || [])].map((x) => ({ text: `${x?.title || ''} ${x?.desc || ''}` })),
+      }, index, total)
+  }
+}
+
+/** 保序角色对齐：给每个生成页分配一个模板页索引，保证论证先后不被打乱 */
+export function alignPagesToTemplate(templateRoles = [], pages = []) {
+  const m = templateRoles.length
+  const n = pages.length
+  if (!m || !n) return []
+  const roles = pages.map((p, i) => inferPageRole(p, i, n))
+  const order = new Array(n).fill(-1)
+  const fixed = new Map()
+  if (roles[0] === 'cover') {
+    const c = templateRoles.indexOf('cover')
+    if (c >= 0) fixed.set(0, c)
+  }
+  if (roles[n - 1] === 'closing') {
+    for (let j = m - 1; j >= 0; j -= 1) {
+      if (templateRoles[j] === 'closing') { fixed.set(n - 1, j); break }
+    }
+  }
+  // 对未固定的连续区间做单调 DP：只允许跳过模板页，不允许打乱生成页顺序
+  let segStart = 0
+  while (segStart < n) {
+    if (fixed.has(segStart)) { order[segStart] = fixed.get(segStart); segStart += 1; continue }
+    let segEnd = segStart
+    while (segEnd < n && !fixed.has(segEnd)) segEnd += 1
+    const lo = segStart === 0 ? 0 : order[segStart - 1] + 1
+    const hi = segEnd === n ? m : fixed.get(segEnd)
+    const len = segEnd - segStart
+    if (hi - lo < len) {
+      // 模板可用页不足：按序取满，后续由调用方克隆原型页补足
+      for (let i = 0; i < len; i += 1) order[segStart + i] = Math.min(lo + i, m - 1)
+      segStart = segEnd
+      continue
+    }
+    const dp = Array.from({ length: len + 1 }, () => new Array(hi + 1).fill(-1e9))
+    const back = Array.from({ length: len + 1 }, () => new Array(hi + 1).fill(''))
+    for (let j = lo; j <= hi; j += 1) dp[0][j] = 0
+    for (let i = 1; i <= len; i += 1) {
+      const r = roles[segStart + i - 1]
+      for (let j = lo + i; j <= hi - (len - i); j += 1) {
+        const skip = dp[i][j - 1]
+        const take = dp[i - 1][j - 1] + roleScore(r, templateRoles[j - 1])
+        if (take >= skip) { dp[i][j] = take; back[i][j] = 'take' }
+        else { dp[i][j] = skip; back[i][j] = 'skip' }
+      }
+    }
+    let bestJ = hi
+    let bestVal = -1e9
+    for (let j = lo + len - 1; j <= hi; j += 1) {
+      if (dp[len][j] > bestVal) { bestVal = dp[len][j]; bestJ = j }
+    }
+    let j = bestJ
+    for (let i = len; i >= 1;) {
+      if (back[i][j] === 'take') { order[segStart + i - 1] = j - 1; i -= 1; j -= 1 }
+      else if (back[i][j] === 'skip') j -= 1
+      else { order[segStart + i - 1] = Math.max(lo, j - 1); i -= 1; j -= 1 }
+    }
+    segStart = segEnd
+  }
+  // 兜底：保证单调且合法
+  let last = 0
+  for (let i = 0; i < n; i += 1) {
+    if (order[i] < 0 || order[i] < last) order[i] = last
+    last = Math.min(order[i], m - 1)
+  }
+  return order
+}
 
 const decodeXml = (s) =>
   String(s || '')
@@ -354,42 +475,76 @@ export async function cloneTemplateToPptx(templateInput, pages = [], vars = {}, 
   const buf = toBuffer(templateInput)
   const zip = await JSZip.loadAsync(buf)
   const onProgress = typeof opts.onProgress === 'function' ? opts.onProgress : () => {}
-  let paths = await orderedSlidePaths(zip)
+  const paths = await orderedSlidePaths(zip)
   if (!paths.length) throw new Error('模板中没有可用的幻灯片')
 
+  // 预读模板每页的 XML 与 rels（仅文本，不解码媒体），用于按写作角色对齐
+  const sources = []
+  for (const p of paths) {
+    const f = zip.file(p)
+    const relsPath = `ppt/slides/_rels/${p.split('/').pop()}.rels`
+    const rf = zip.file(relsPath)
+    sources.push({
+      path: p,
+      xml: f ? await f.async('string') : '',
+      rels: rf ? await rf.async('string') : '',
+    })
+  }
+  const bpRoles = opts.blueprint?.pageRoles || []
+  const templateRoles = sources.map((s, i) =>
+    bpRoles.length === sources.length && bpRoles[i]?.role ? bpRoles[i].role : classifyPageRole(slideSummaryFromXml(s.xml), i, sources.length),
+  )
   const total = Math.max(1, pages.length)
-  // 页数对齐：不足则克隆模板中「正文原型页」，多余则移除尾部页
-  const prototype = paths.find((p, i) => i > 0) || paths[0]
-  while (paths.length < total) {
-    const maxNo = Math.max(0, ...Object.keys(zip.files).map((p) => Number((p.match(/ppt\/slides\/slide(\d+)\.xml$/) || [])[1] || 0)))
-    const newPath = await cloneSlideZip(zip, prototype, maxNo + 1)
-    if (!newPath) break
-    await registerSlide(zip, newPath)
-    paths.push(newPath)
-    onProgress(`已扩展模板页 ${paths.length}/${total}`)
+  // 若写作思路给出了正文角色序列，优先按该序列标注生成页，使套写逻辑与版式对齐
+  const seq = opts.blueprint?.roleSequence || []
+  const bodyIdxs = pages.map((p, i) => (['cover', 'toc', 'section', 'closing'].includes(inferPageRole(p, i, total)) ? -1 : i)).filter((i) => i >= 0)
+  const annotatedPages = pages.map((p, i) => ({ ...p }))
+  if (seq.length === bodyIdxs.length) {
+    bodyIdxs.forEach((pageIdx, k) => { annotatedPages[pageIdx].blueprintRole = seq[k] })
   }
-  const removed = paths.length > total ? paths.slice(total) : []
-  paths = paths.slice(0, total)
+  let order = Array.isArray(opts.slideOrder) && opts.slideOrder.length === total
+    ? opts.slideOrder.map((v) => Math.max(0, Math.min(sources.length - 1, Number(v) || 0)))
+    : opts.alignByRole === false
+      ? annotatedPages.map((_, i) => Math.min(i, sources.length - 1))
+      : alignPagesToTemplate(templateRoles, annotatedPages)
+  if (!order.length) order = annotatedPages.map(() => 0)
+  const prototypeIdx = Math.max(0, templateRoles.findIndex((r) => r === 'other' || r === 'background' || r === 'overview'))
+  let maxNo = Math.max(0, ...Object.keys(zip.files).map((p) => Number((p.match(/ppt\/slides\/slide(\d+)\.xml$/) || [])[1] || 0)))
+  const noteBase = Math.max(0, ...Object.keys(zip.files).map((p) => Number((p.match(/notesSlide(\d+)\.xml$/) || [])[1] || 0)))
 
-  for (let i = 0; i < paths.length; i += 1) {
-    const path = paths[i]
-    const f = zip.file(path)
-    if (!f) continue
-    let xml = await f.async('string')
-    const slots = parseTextSlots(xml)
-    const assigned = assignTexts(slots, pages[i] || {}, vars)
-    xml = replaceTexts(xml, slots, assigned)
-    zip.file(path, xml)
-    if (opts.withNotes !== false && pages[i]?.speakerNotes) {
-      try { await writeNotes(zip, path, pages[i].speakerNotes, i) } catch { /* 备注写入失败不影响正文 */ }
+  // 按对齐顺序构建输出页：首次使用取原页，重复或不足时克隆原型页并注册到 presentation
+  const claimed = new Set()
+  const finalPaths = []
+  for (let i = 0; i < total; i += 1) {
+    const srcIdx = order[i] ?? prototypeIdx
+    const src = sources[srcIdx] || sources[prototypeIdx] || sources[0]
+    let targetPath = src.path
+    let relsXml = src.rels
+    if (claimed.has(targetPath)) {
+      maxNo += 1
+      targetPath = `ppt/slides/slide${maxNo}.xml`
+      zip.file(targetPath, src.xml)
+      // 复制关系但不沿用备注关系，避免多页共用同一个 notesSlide 文件
+      relsXml = relsXml.replace(/<Relationship\s+[^>]*notesSlide[^>]*\/?>/g, '')
+      if (relsXml) zip.file(`ppt/slides/_rels/slide${maxNo}.xml.rels`, relsXml)
+      await registerSlide(zip, targetPath)
     }
-    onProgress(`已填充第 ${i + 1}/${paths.length} 页`)
+    claimed.add(targetPath)
+    const slots = parseTextSlots(src.xml)
+    const assigned = assignTexts(slots, pages[i] || {}, vars)
+    zip.file(targetPath, replaceTexts(src.xml, slots, assigned))
+    if (opts.withNotes !== false && pages[i]?.speakerNotes) {
+      try { await writeNotes(zip, targetPath, pages[i].speakerNotes, noteBase + i) } catch { /* 备注写入失败不影响正文 */ }
+    }
+    finalPaths.push(targetPath)
+    onProgress(`已按模板逻辑填充第 ${i + 1}/${total} 页`)
   }
+  const removed = paths.filter((p) => !claimed.has(p))
   await unregisterSlides(zip, removed)
 
   onProgress('正在打包 PPT…')
   const blob = await zip.generateAsync({ type: 'blob', compression: 'DEFLATE', compressionOptions: { level: 4 } })
-  return { blob, slideCount: paths.length }
+  return { blob, slideCount: total, slideOrder: order, templateRoles }
 }
 
 /** 供 UI 预览：读取模板每页文字槽位数量，判断复用可行性 */

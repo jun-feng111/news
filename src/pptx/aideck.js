@@ -639,6 +639,7 @@ export async function aiGenerateOutline(analysis, opts = {}) {
     images,
     hasMap: true,
     templateOutline: opts.templateOutline || [],
+    blueprint: opts.blueprint || null,
     faithful: opts.faithful,
     targetPages: opts.targetPages,
     audience: opts.audience,

@@ -2,6 +2,7 @@
 // 纯 JS 实现（jszip + 正则解析 OOXML），浏览器与 Node 均可运行；只读取模板，不修改模板内容
 
 import JSZip from 'jszip'
+import { parsePptxContent } from './pptparse.js'
 
 const EMU_PER_INCH = 914400
 const LATIN_ONLY_FONT = /^(calibri|calibri light|arial|aptos|aptos display|segoe ui|helvetica|helvetica neue|times new roman|georgia|cambria|cambria math|verdana|tahoma|trebuchet ms|inter|roboto|montserrat|poppins|lato|open sans|consolas|courier new|franklin gothic|gill sans|century gothic)$/i
@@ -360,15 +361,9 @@ export async function analyzePptxTemplate(input, fileName = '模板.pptx') {
     .filter((p) => /^ppt\/slides\/slide\d+\.xml$/.test(p))
     .sort((a, b) => Number((a.match(/slide(\d+)\.xml$/) || [])[1] || 0) - Number((b.match(/slide(\d+)\.xml$/) || [])[1] || 0))
 
-  const slides = []
-  for (let i = 0; i < Math.min(slidePaths.length, 40); i++) {
-    try {
-      const xml = await zip.file(slidePaths[i]).async('string')
-      slides.push({ no: i + 1, title: extractSlideTitle(xml) })
-    } catch {
-      slides.push({ no: i + 1, title: '' })
-    }
-  }
+  // 复用已加载的 zip，按页序抽取标题/正文/表格/图表/备注，供「写作思路」拆解使用；不解码大图
+  const content = await parsePptxContent(buf, fileName, { zip, noImages: true, maxSlides: 40 })
+  const slides = content.slides
 
   let coverBg = ''
   let coverColor = ''
