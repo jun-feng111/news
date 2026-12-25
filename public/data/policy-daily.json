@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T06:35:33.976Z",
-  "total": 25,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T06:47:57.797Z",
+  "total": 32,
   "regionCounts": {
-    "国内": 7,
-    "国际": 18
+    "国内": 15,
+    "国际": 17
   },
   "groups": {
-    "医疗与医院": 9,
-    "机器人与人工智能": 16,
+    "医疗与医院": 10,
+    "机器人与人工智能": 18,
     "环卫与低速无人车": 2,
-    "广东地方": 2,
-    "国家级": 3
+    "广东地方": 4,
+    "国家级": 4
   },
   "tagCounts": {
-    "医疗与医院": 9,
-    "机器人与人工智能": 16,
+    "医疗与医院": 10,
+    "机器人与人工智能": 18,
     "环卫与低速无人车": 2,
-    "广东地方": 2,
-    "国家级": 3
+    "广东地方": 4,
+    "国家级": 4
   },
   "sources": [
     {
@@ -32,8 +32,13 @@
       "region": "国内"
     },
     {
-      "name": "惠州市人民政府 · 部门规范性文件",
-      "url": "https://www.huizhou.gov.cn/zwgk/fggw/bmgfxwj/index.html",
+      "name": "工业和信息化部 · 装备工业发展中心政策文件",
+      "url": "https://www.miit-eidc.org.cn/col/col1730/index.html",
+      "region": "国内"
+    },
+    {
+      "name": "广东省工业和信息化厅 · 通知公告",
+      "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/index.html",
       "region": "国内"
     },
     {
@@ -74,57 +79,207 @@
   ],
   "items": [
     {
-      "id": "policy-m1zus6",
-      "title": "惠州市人工智能和机器人发展局等4部门关于印发《惠州市功能型无人车道路测试与示范应用管理实施细则（试行）》的通知",
-      "url": "http://www.huizhou.gov.cn/zwgk/fggw/bmgfxwj/content/post_5835149.html",
-      "source": "惠州市人民政府 · 部门规范性文件",
+      "id": "policy-8a34zn",
+      "title": "广东省工业和信息化厅关于《广东省首台（套）重大技术装备推广应用指导目录（2026年版）》（征求意见稿）听证会参加人员名单的公示",
+      "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_5008711.html",
+      "source": "广东省工业和信息化厅 · 通知公告",
       "region": "国内",
-      "area": "惠州",
+      "area": "广东",
       "sourceType": "地方政府",
-      "published": "2026-08-19",
+      "published": "2026-12-23",
       "tags": [
-        "机器人与人工智能",
-        "环卫与低速无人车",
         "广东地方"
       ],
       "relevance": "重点相关",
       "topics": [
-        "道路测试/自动驾驶",
+        "智能医疗装备/器械"
+      ],
+      "keywords": [
+        "广东"
+      ],
+      "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
+      "summary": ""
+    },
+    {
+      "id": "policy-vyjmkt",
+      "title": "广东省工业和信息化厅关于2026年人工智能与机器人领域专精特新“小巨人“企业额外奖补资金安排计划的公示",
+      "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_5007808.html",
+      "source": "广东省工业和信息化厅 · 通知公告",
+      "region": "国内",
+      "area": "广东",
+      "sourceType": "地方政府",
+      "published": "2026-12-21",
+      "tags": [
+        "机器人与人工智能",
+        "广东地方"
+      ],
+      "relevance": "重点相关",
+      "topics": [
         "机器人产业",
-        "人工智能+",
-        "政府采购/示范/补贴"
+        "人工智能+"
       ],
       "keywords": [
         "人工智能",
         "机器人",
-        "道路测试"
+        "广东"
       ],
-      "note": "涉及自动驾驶 / 道路测试与智能网联，适合环卫线合规与牌照说明。 机器人产业政策，可作为行业趋势与公司定位背书。",
+      "note": "机器人产业政策，可作为行业趋势与公司定位背书。 人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
       "summary": ""
     },
     {
-      "id": "policy-k1s9zq",
-      "title": "惠州市工业和信息化局 惠州市公安局 惠州市交通运输局关于印发《惠州市智能网联汽车道路测试与示范应用管理实施细则（试行）》的通知",
-      "url": "http://www.huizhou.gov.cn/zwgk/fggw/bmgfxwj/content/post_5827009.html",
-      "source": "惠州市人民政府 · 部门规范性文件",
+      "id": "policy-ff398j",
+      "title": "广东省工业和信息化厅关于2027年省级首台（套）重大技术装备研制与推广应用专项资金安排计划的公示",
+      "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_4995258.html",
+      "source": "广东省工业和信息化厅 · 通知公告",
       "region": "国内",
-      "area": "惠州",
+      "area": "广东",
       "sourceType": "地方政府",
-      "published": "2026-08-06",
+      "published": "2026-12-17",
       "tags": [
-        "环卫与低速无人车",
         "广东地方"
       ],
       "relevance": "重点相关",
       "topics": [
-        "道路测试/自动驾驶",
-        "政府采购/示范/补贴"
+        "智能医疗装备/器械"
       ],
       "keywords": [
-        "智能网联",
-        "道路测试"
+        "广东"
       ],
-      "note": "涉及自动驾驶 / 道路测试与智能网联，适合环卫线合规与牌照说明。 涉及采购 / 试点 / 补贴导向，适合区域售前跟进与商机判断。",
+      "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
+      "summary": ""
+    },
+    {
+      "id": "policy-utkey8",
+      "title": "关于发送GB 47955—2026《智能网联汽车 组合驾驶辅助系统安全要求》强制性国家标准应用指南的通知",
+      "url": "https://www.miit-eidc.org.cn/art/2026/12/7/art_1730_13018.html",
+      "source": "工业和信息化部 · 装备工业发展中心政策文件",
+      "region": "国内",
+      "area": "全国",
+      "sourceType": "官方文件",
+      "published": "2026-12-07",
+      "tags": [
+        "环卫与低速无人车"
+      ],
+      "relevance": "重点相关",
+      "topics": [
+        "道路测试/自动驾驶",
+        "标准/认证/法规"
+      ],
+      "keywords": [
+        "智能网联"
+      ],
+      "note": "涉及自动驾驶 / 道路测试与智能网联，适合环卫线合规与牌照说明。 标准 / 法规进展，可用于标书资质与合规材料引用。",
+      "summary": ""
+    },
+    {
+      "id": "policy-7zr5qv",
+      "title": "工业和信息化部办公厅 农业农村部办公厅关于公布农业领域机器人典型应用场景的通知",
+      "url": "https://www.miit-eidc.org.cn/art/2026/11/20/art_1730_12948.html",
+      "source": "工业和信息化部 · 装备工业发展中心政策文件",
+      "region": "国内",
+      "area": "全国",
+      "sourceType": "官方文件",
+      "published": "2026-11-20",
+      "tags": [
+        "机器人与人工智能"
+      ],
+      "relevance": "重点相关",
+      "topics": [
+        "机器人产业"
+      ],
+      "keywords": [
+        "机器人"
+      ],
+      "note": "机器人产业政策，可作为行业趋势与公司定位背书。",
+      "summary": ""
+    },
+    {
+      "id": "policy-t0azwu",
+      "title": "关于公开征求《机器人产品标识码管理暂行办法（征求意见稿）》意见的公示",
+      "url": "https://www.miit-eidc.org.cn/art/2026/11/6/art_1730_12897.html",
+      "source": "工业和信息化部 · 装备工业发展中心政策文件",
+      "region": "国内",
+      "area": "全国",
+      "sourceType": "官方文件",
+      "published": "2026-11-06",
+      "tags": [
+        "机器人与人工智能"
+      ],
+      "relevance": "重点相关",
+      "topics": [
+        "机器人产业"
+      ],
+      "keywords": [
+        "机器人"
+      ],
+      "note": "机器人产业政策，可作为行业趋势与公司定位背书。",
+      "summary": ""
+    },
+    {
+      "id": "policy-a6qjd3",
+      "title": "工业和信息化部等九部门关于印发《智能网联新能源汽车产业发展“十五五”规划》的通知",
+      "url": "https://www.miit-eidc.org.cn/art/2026/9/11/art_1730_12736.html",
+      "source": "工业和信息化部 · 装备工业发展中心政策文件",
+      "region": "国内",
+      "area": "全国",
+      "sourceType": "官方文件",
+      "published": "2026-09-11",
+      "tags": [
+        "环卫与低速无人车"
+      ],
+      "relevance": "重点相关",
+      "topics": [
+        "道路测试/自动驾驶"
+      ],
+      "keywords": [
+        "智能网联"
+      ],
+      "note": "涉及自动驾驶 / 道路测试与智能网联，适合环卫线合规与牌照说明。",
+      "summary": ""
+    },
+    {
+      "id": "policy-e5m55z",
+      "title": "工业和信息化部办公厅 国家卫生健康委办公厅 国家药监局综合和规划财务司关于开展2026年高端医疗装备推广应用项目申报工作的通知",
+      "url": "https://www.miit-eidc.org.cn/art/2026/9/10/art_1730_12735.html",
+      "source": "工业和信息化部 · 装备工业发展中心政策文件",
+      "region": "国内",
+      "area": "全国",
+      "sourceType": "官方文件",
+      "published": "2026-09-10",
+      "tags": [
+        "医疗与医院"
+      ],
+      "relevance": "重点相关",
+      "topics": [
+        "智能医疗装备/器械"
+      ],
+      "keywords": [
+        "卫生",
+        "健康"
+      ],
+      "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
+      "summary": ""
+    },
+    {
+      "id": "policy-ubmbr",
+      "title": "广东省工业和信息化厅关于2027年省级产业基础再造资金（生物医药领域）安排计划的公示",
+      "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_5008979.html",
+      "source": "广东省工业和信息化厅 · 通知公告",
+      "region": "国内",
+      "area": "广东",
+      "sourceType": "地方政府",
+      "published": "2026-12-23",
+      "tags": [
+        "医疗与医院",
+        "广东地方"
+      ],
+      "relevance": "行业相关",
+      "topics": [],
+      "keywords": [
+        "医药",
+        "广东"
+      ],
+      "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。 属地政策，适合广东区域售前跟进与商机判断。",
       "summary": ""
     },
     {
@@ -167,6 +322,24 @@
         "卫生"
       ],
       "note": "卫生健康领域政策，可作行业背景；重点关注医院管理、信息化与医疗装备相关表述。",
+      "summary": ""
+    },
+    {
+      "id": "policy-iky05g",
+      "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+      "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+      "source": "中国政府网 · 最新政策",
+      "region": "国内",
+      "area": "全国",
+      "sourceType": "官方文件",
+      "published": "2026-12-24",
+      "tags": [
+        "国家级"
+      ],
+      "relevance": "宏观政策",
+      "topics": [],
+      "keywords": [],
+      "note": "宏观政策，可作为方案政策背景储备。",
       "summary": ""
     },
     {
@@ -278,29 +451,6 @@
       ],
       "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。 人工智能应用政策，用于高层汇报的趋势页与技术路线说明。",
       "summary": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Radiological Devices Panel of the Medical Devices Advisory Committee (the Committee). The general function of the Co"
-    },
-    {
-      "id": "policy-9emwfi",
-      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
-      "source": "美国联邦公报 · Federal Register",
-      "region": "国际",
-      "area": "美国",
-      "sourceType": "官方文件",
-      "published": "2026-12-21",
-      "tags": [
-        "医疗与医院"
-      ],
-      "relevance": "重点相关",
-      "topics": [
-        "智能医疗装备/器械"
-      ],
-      "keywords": [
-        "Medical",
-        "FDA"
-      ],
-      "note": "涉及医疗装备与首台（套）政策，可支撑设备选型与采购依据。",
-      "summary": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special contro"
     },
     {
       "id": "policy-lur50y",
