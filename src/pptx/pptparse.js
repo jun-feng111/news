@@ -205,20 +205,24 @@ async function orderedSlidePaths(zip) {
  * 解析上传的 .pptx 资料，返回 { slides, tables, charts, images, text, warnings }
  * @param {ArrayBuffer|Uint8Array|Blob|File} input
  * @param {string} fileName
+ * @param {{ zip?: object, noImages?: boolean, maxSlides?: number }} opts 可复用已加载的 zip，跳过大图解码
  */
-export async function parsePptxContent(input, fileName = '资料.pptx') {
-  const buf = await toBuffer(input)
-  let zip
-  try {
-    zip = await JSZip.loadAsync(buf)
-  } catch {
-    throw new Error('无法解析该文件，请确认上传的是有效的 .pptx 文件')
+export async function parsePptxContent(input, fileName = '资料.pptx', opts = {}) {
+  let zip = opts.zip
+  if (!zip) {
+    const buf = await toBuffer(input)
+    try {
+      zip = await JSZip.loadAsync(buf)
+    } catch {
+      throw new Error('无法解析该文件，请确认上传的是有效的 .pptx 文件')
+    }
   }
   if (!zip.file('ppt/presentation.xml')) throw new Error('该文件不是有效的 PowerPoint（.pptx）资料')
 
   const allPaths = await orderedSlidePaths(zip)
   if (!allPaths.length) throw new Error('PPT 中没有读取到任何幻灯片')
-  const paths = allPaths.slice(0, MAX_SLIDES)
+  const maxSlides = Math.max(1, Math.min(200, Number(opts.maxSlides) || MAX_SLIDES))
+  const paths = allPaths.slice(0, maxSlides)
 
   const slides = []
   const tables = []
@@ -296,7 +300,7 @@ export async function parsePptxContent(input, fileName = '资料.pptx') {
       try {
         const b64 = await mf.async('base64')
         if (b64.length < 2048) continue
-        if (images.length < MAX_IMAGES) {
+        if (!opts.noImages && images.length < MAX_IMAGES) {
           images.push({
             name: mediaPath.split('/').pop(),
             dataUrl: `data:${mime};base64,${b64}`,

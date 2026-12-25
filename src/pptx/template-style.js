@@ -2,6 +2,7 @@
 import { reactive } from 'vue'
 import { analyzePptxTemplate, hexLum } from './ppttpl.js'
 import { compressImage } from './assets.js'
+import { decomposeTemplateBlueprint } from './ppt-blueprint.js'
 
 export const pptStyle = reactive({
   loaded: false,
@@ -22,9 +23,37 @@ export const pptStyle = reactive({
   // 完整复用模式：保留模板结构/图片/母版，只替换文字
   fullReuse: true,
   rawTemplate: null,
+  // 写作思路：拆解模板的章节推进、每页论证功能、重点与行文口径
+  blueprint: null,
+  blueprintLoading: false,
+  blueprintError: '',
+  useBlueprint: true,
 })
 
-export async function loadPptStyle(file) {
+/** 拆解当前模板的写作思路（AI 可用时深度拆解，失败回退本地规则） */
+export async function rebuildBlueprint(opts = {}) {
+  if (!pptStyle.loaded || !pptStyle.slides?.length) return null
+  pptStyle.blueprintLoading = true
+  pptStyle.blueprintError = ''
+  try {
+    const parsed = { name: pptStyle.fileName, slides: pptStyle.slides }
+    const bp = await decomposeTemplateBlueprint(parsed, {
+      fileName: pptStyle.fileName,
+      useAi: opts.useAi !== false,
+      model: opts.model,
+      proxyBase: opts.proxyBase,
+    })
+    pptStyle.blueprint = bp
+    return bp
+  } catch (e) {
+    pptStyle.blueprintError = e?.message || String(e)
+    return null
+  } finally {
+    pptStyle.blueprintLoading = false
+  }
+}
+
+export async function loadPptStyle(file, opts = {}) {
   if (!file) return
   const name = file.name || '模板.pptx'
   if (!/\.pptx$/i.test(name)) {
@@ -66,7 +95,10 @@ export async function loadPptStyle(file) {
       useTheme: true,
       useCover: !!coverBg || !!(res.coverColor && hexLum(res.coverColor) < 0.4),
       fullReuse: true,
+      blueprint: null,
+      useBlueprint: true,
     })
+    await rebuildBlueprint(opts)
   } catch (e) {
     pptStyle.error = e?.message || String(e)
   } finally {
@@ -93,7 +125,17 @@ export function clearPptStyle() {
     useCover: true,
     fullReuse: true,
     rawTemplate: null,
+    blueprint: null,
+    blueprintLoading: false,
+    blueprintError: '',
+    useBlueprint: true,
   })
+}
+
+/** 当前生效的写作思路（关闭套写开关时返回 null） */
+export function pptBlueprint() {
+  if (!pptStyle.loaded || !pptStyle.useBlueprint || !pptStyle.blueprint) return null
+  return pptStyle.blueprint
 }
 
 /** 传给 buildDeck / buildAiDeck / buildPresentation / exportPptx 的风格参数 */
