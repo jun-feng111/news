@@ -8,7 +8,7 @@
     "category": "AI",
     "published": "2026-12-24T22:32:42.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-    "score": 75,
+    "score": 70,
     "tags": []
   },
   {
@@ -32,18 +32,6 @@
     "category": "AI",
     "published": "2026-12-24T15:00:00.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
-    "score": 70,
-    "tags": []
-  },
-  {
-    "id": "e50e1488e889",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "summary": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "source": "TechCrunch",
-    "category": "AI",
-    "published": "2026-12-23T18:51:10.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
     "score": 70,
     "tags": []
   },
@@ -84,14 +72,38 @@
     "tags": []
   },
   {
-    "id": "893fb4c72122",
-    "title": "Tesla delivers its first Cybercab to a private customer",
-    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-    "summary": "Tesla delivers its first Cybercab to a private customer",
-    "source": "TechCrunch",
+    "id": "0f0833252060",
+    "title": "Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs",
+    "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+    "summary": "Underdogs]]>",
+    "source": "Ars Technica",
     "category": "科技",
-    "published": "2026-12-23T19:27:01.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
+    "published": "2026-12-24T18:44:38.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+    "score": 65,
+    "tags": []
+  },
+  {
+    "id": "bfbf1264a573",
+    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+    "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+    "summary": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+    "source": "Ars Technica",
+    "category": "科技",
+    "published": "2026-12-24T15:00:23.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+    "score": 65,
+    "tags": []
+  },
+  {
+    "id": "3e707991a01f",
+    "title": "The best tech of 2026 wasn&#039;t the stuff companies wanted me to buy",
+    "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+    "summary": "The best tech of 2026 wasn&#039;t the stuff companies wanted me to buy",
+    "source": "Ars Technica",
+    "category": "科技",
+    "published": "2026-12-24T13:00:41.000Z",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
     "score": 65,
     "tags": []
   },
@@ -105,18 +117,6 @@
     "published": "2026-12-23T08:14:32.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
     "score": 65,
-    "tags": []
-  },
-  {
-    "id": "624ad9a827db",
-    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "summary": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federa",
-    "source": "TechCrunch",
-    "category": "AI",
-    "published": "2026-12-23T22:19:38.000Z",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-    "score": 60,
     "tags": []
   },
   {
@@ -348,6 +348,33 @@
     "tags": []
   },
   {
+    "id": "624ad9a827db",
+    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-23T22:19:38.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
+  },
+  {
+    "id": "893fb4c72122",
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-23T19:27:01.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856"
+  },
+  {
+    "id": "e50e1488e889",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch",
+    "category": "科技",
+    "published": "2026-12-23T18:51:10.000Z",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+  },
+  {
     "id": "800bb5dd8a5e",
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
@@ -445,33 +472,6 @@
     "category": "科技",
     "published": "2026-12-22T15:00:00.000Z",
     "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800"
-  },
-  {
-    "id": "0f0833252060",
-    "title": "Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs",
-    "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-24T18:44:38.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg"
-  },
-  {
-    "id": "bfbf1264a573",
-    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-    "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-24T15:00:23.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg"
-  },
-  {
-    "id": "3e707991a01f",
-    "title": "The best tech of 2026 wasn&#039;t the stuff companies wanted me to buy",
-    "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-    "source": "Ars Technica",
-    "category": "科技",
-    "published": "2026-12-24T13:00:41.000Z",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg"
   },
   {
     "id": "04db437ce71d",
@@ -834,6 +834,15 @@
     "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
   },
   {
+    "id": "184a735ba90e",
+    "title": "单ISO双证书可启动镜像制作原理和规范 - 吕了了",
+    "url": "https://www.cnblogs.com/swodni/p/24080364",
+    "source": "博客园",
+    "category": "开发",
+    "published": "2026-12-25T14:29:00.000Z",
+    "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
+  },
+  {
     "id": "f67dd8401b12",
     "title": "sailflow 工作流引擎 · 功能解析及 API 设计 - sleveen",
     "url": "https://www.cnblogs.com/sleveen/p/24080268",
@@ -969,13 +978,22 @@
     "image": "https://assets.cnblogs.com/images/wechat-share.jpg"
   },
   {
-    "id": "5cd890aa9218",
-    "title": "CogniviumDB 语义与治理层深度解析：证据优先、代际化、失败关闭的可审计知识引擎 - doiito",
-    "url": "https://www.cnblogs.com/doiito/p/24073514",
-    "source": "博客园",
-    "category": "开发",
-    "published": "2026-12-25T01:19:00.000Z",
-    "image": "https://img2024.cnblogs.com/blog/3807434/202612/3807434-20261225091920933-1667511344.png"
+    "id": "08784eee60ac",
+    "title": "“AI数学家”袭来，人类数学家何为",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
+    "source": "中新网社会",
+    "category": "社会",
+    "published": "2026-12-25T22:22:41.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "0865a045722a",
+    "title": "一票难求！APEC盛会主会场开放预约",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
+    "source": "中新网社会",
+    "category": "社会",
+    "published": "2026-12-25T22:17:55.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
     "id": "6e7dd1db99c8",
@@ -1230,24 +1248,6 @@
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
-    "id": "b314d7aa821f",
-    "title": "上海国际邮轮港启用出入境办证服务站 “海上游”旅客登船当天可应急办证",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754867.shtml",
-    "source": "中新网社会",
-    "category": "社会",
-    "published": "2026-12-25T10:46:37.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "7f985854e57b",
-    "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
-    "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754889.shtml",
-    "source": "中新网社会",
-    "category": "社会",
-    "published": "2026-12-25T10:36:53.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
     "id": "1f60cdda3e7c",
     "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
     "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
@@ -1344,6 +1344,33 @@
     "source": "中新网教育",
     "category": "社会",
     "published": "2026-12-24T01:54:55.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "34dfc9835dac",
+    "title": "中国人民银行：推动货币政策操作框架改革完善",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T22:38:16.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "df56265c1010",
+    "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T22:26:29.000Z",
+    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+  },
+  {
+    "id": "e92a6a2ba4bb",
+    "title": "金价今年跌超16% 明年或将怎么走？",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+    "source": "中新网财经",
+    "category": "财经",
+    "published": "2026-12-25T22:07:40.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   },
   {
@@ -1587,33 +1614,6 @@
     "source": "中新网财经",
     "category": "财经",
     "published": "2026-12-25T13:56:13.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "248be06d2abf",
-    "title": "广西融安金桔装上“智慧大脑” 助力特色果业提质增效",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755041.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-25T13:53:55.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "fc217b97148f",
-    "title": "《大道之行：我们的“十五五”》第十集｜一度绿电，怎样点亮“算力之城”？",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755007.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-25T13:47:53.000Z",
-    "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-  },
-  {
-    "id": "d0c99ca8f2bc",
-    "title": "报告建议将AI赋能食品安全治理作为公共设施统筹建设、依法共享",
-    "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755064.shtml",
-    "source": "中新网财经",
-    "category": "财经",
-    "published": "2026-12-25T13:44:26.000Z",
     "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
   }
 ]
