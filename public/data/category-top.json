@@ -9,7 +9,7 @@
       "category": "AI",
       "published": "2026-12-25T23:25:29.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -59,18 +59,6 @@
       "category": "科技",
       "published": "2026-12-25T23:45:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "5bbc57179271",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "summary": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "source": "Ars Technica",
-      "category": "科技",
-      "published": "2026-12-25T11:00:28.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
       "score": 70,
       "tags": []
     },
@@ -95,6 +83,18 @@
       "category": "科技",
       "published": "2026-12-24T15:40:17.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
+      "score": 65,
+      "tags": []
+    },
+    {
+      "id": "5bbc57179271",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "summary": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-25T11:00:28.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
       "score": 65,
       "tags": []
     },
@@ -175,6 +175,24 @@
   ],
   "开发": [
     {
+      "id": "53dcd30f87db",
+      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T17:54:43.000Z",
+      "image": "https://static001.infoq.cn/resource/image/99/28/99c2c3e82f6dfb2c7facedfd050cc028.png"
+    },
+    {
+      "id": "96e66fc311de",
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T15:42:31.000Z",
+      "image": "https://static001.infoq.cn/resource/image/e0/15/e0f899f59ec647aa49217f480f684e15.png"
+    },
+    {
       "id": "c0f9337b3e65",
       "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
       "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article",
@@ -200,70 +218,52 @@
       "category": "开发",
       "published": "2026-12-26T10:00:00.000Z",
       "image": "https://static001.infoq.cn/resource/image/c3/97/c3de0a5838b3bbacb137f80f7a495097.jpg"
-    },
-    {
-      "id": "30a7e5e29f26",
-      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-25T18:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f4/4f/f4536c024da700e244542f5227d76c4f.jpg"
-    },
-    {
-      "id": "20a93ff8ac94",
-      "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
-      "url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-25T17:53:17.000Z",
-      "image": "https://static001.infoq.cn/resource/image/ec/65/ec62380c8527d62a1b07e0d09e9e7e65.jpeg"
     }
   ],
   "财经": [
     {
-      "id": "251fbeaea412",
-      "title": "十项行动看发展丨滨海新区：强化支撑引领 向新而行开新局",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755170.shtml",
+      "id": "fe50ffd534ea",
+      "title": "云南省级重大项目年度计划投资完成率超100%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755318.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-26T04:08:23.000Z",
+      "published": "2026-12-26T10:25:09.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "d745459971a9",
-      "title": "北京地铁22号线打通跨城通勤廊道 激活京津冀协同新动能",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755152.shtml",
+      "id": "303acc96cd6c",
+      "title": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-26T04:06:19.000Z",
+      "published": "2026-12-26T10:23:38.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "f532d9cacf2b",
-      "title": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755161.shtml",
+      "id": "291851f49164",
+      "title": "（走进中国乡村）“一人公司”进村 安徽“00后”村庄长出创客新生态",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-26T03:53:22.000Z",
+      "published": "2026-12-26T10:22:30.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "0246043f88cf",
-      "title": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755165.shtml",
+      "id": "2b4ce2af547d",
+      "title": "中国华南地区最长公路隧道建成通车",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755324.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-26T03:49:50.000Z",
+      "published": "2026-12-26T10:19:00.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "523d0bcbe987",
-      "title": "北京地铁22号线最高时速可达160公里 满载可容乘客2600余人",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755148.shtml",
+      "id": "fc63225623a0",
+      "title": "新成昆铁路全线开通运营4年 四川段发送旅客超8500万人次",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755270.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-26T03:43:01.000Z",
+      "published": "2026-12-26T09:37:56.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
