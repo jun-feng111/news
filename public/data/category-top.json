@@ -1,58 +1,17 @@
 {
-  "开发": [
+  "AI": [
     {
-      "id": "53dcd30f87db",
-      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/2OXBHwpRX0p9QPiGV1Te",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T17:54:43.000Z",
-      "image": "https://static001.infoq.cn/resource/image/99/28/99c2c3e82f6dfb2c7facedfd050cc028.png",
+      "id": "a31adae3e0f5",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-26T18:25:12.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
       "score": 80,
       "tags": []
     },
-    {
-      "id": "c0f9337b3e65",
-      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
-      "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/ULVwZZPfiRdGxxHRyAru",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/87/38/87231b28e925ccc642ee881aaed57638.jpg",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "5b55c3b9c8e4",
-      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T10:01:14.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f0/0c/f0b47280cfe735ayy898ca1590d4a90c.jpg"
-    },
-    {
-      "id": "18939a1d6960",
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/c3/97/c3de0a5838b3bbacb137f80f7a495097.jpg"
-    },
-    {
-      "id": "30a7e5e29f26",
-      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-25T18:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f4/4f/f4536c024da700e244542f5227d76c4f.jpg"
-    }
-  ],
-  "AI": [
     {
       "id": "96e66fc311de",
       "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
@@ -90,7 +49,69 @@
       "tags": []
     }
   ],
+  "开发": [
+    {
+      "id": "53dcd30f87db",
+      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/2OXBHwpRX0p9QPiGV1Te",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T17:54:43.000Z",
+      "image": "https://static001.infoq.cn/resource/image/99/28/99c2c3e82f6dfb2c7facedfd050cc028.png",
+      "score": 80,
+      "tags": []
+    },
+    {
+      "id": "c0f9337b3e65",
+      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/87/38/87231b28e925ccc642ee881aaed57638.jpg"
+    },
+    {
+      "id": "5b55c3b9c8e4",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T10:01:14.000Z",
+      "image": "https://static001.infoq.cn/resource/image/f0/0c/f0b47280cfe735ayy898ca1590d4a90c.jpg"
+    },
+    {
+      "id": "18939a1d6960",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/c3/97/c3de0a5838b3bbacb137f80f7a495097.jpg"
+    },
+    {
+      "id": "30a7e5e29f26",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-25T18:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/f4/4f/f4536c024da700e244542f5227d76c4f.jpg"
+    }
+  ],
   "科技": [
+    {
+      "id": "707131b048db",
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "summary": "It’s a tough time for influencers",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-26T20:56:38.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "a10fc8b41701",
       "title": "A look back at the European unicorns of 2026",
@@ -116,18 +137,6 @@
       "tags": []
     },
     {
-      "id": "5d13cb699708",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "summary": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-26T15:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "score": 65,
-      "tags": []
-    },
-    {
       "id": "5bbc57179271",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
       "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
@@ -140,15 +149,15 @@
       "tags": []
     },
     {
-      "id": "0f0833252060",
-      "title": "Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "summary": "Underdogs]]>",
-      "source": "Ars Technica",
+      "id": "5d13cb699708",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "summary": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "source": "TechCrunch",
       "category": "科技",
-      "published": "2026-12-24T18:44:38.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
-      "score": 65,
+      "published": "2026-12-26T15:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "score": 60,
       "tags": []
     }
   ],
