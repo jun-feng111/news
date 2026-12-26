@@ -1,6 +1,18 @@
 {
   "AI": [
     {
+      "id": "14e346f60a47",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-25T23:25:29.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "score": 80,
+      "tags": []
+    },
+    {
       "id": "f723da147028",
       "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -38,6 +50,18 @@
     }
   ],
   "科技": [
+    {
+      "id": "a10fc8b41701",
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "summary": "A look back at the European unicorns of 2026",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-25T23:45:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "5bbc57179271",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -83,18 +107,6 @@
       "category": "科技",
       "published": "2026-12-24T18:44:38.000Z",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "bfbf1264a573",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "summary": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "source": "Ars Technica",
-      "category": "科技",
-      "published": "2026-12-24T15:00:23.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
       "score": 65,
       "tags": []
     }
@@ -163,6 +175,33 @@
   ],
   "开发": [
     {
+      "id": "c0f9337b3e65",
+      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/87/38/87231b28e925ccc642ee881aaed57638.jpg"
+    },
+    {
+      "id": "5b55c3b9c8e4",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T10:01:14.000Z",
+      "image": "https://static001.infoq.cn/resource/image/f0/0c/f0b47280cfe735ayy898ca1590d4a90c.jpg"
+    },
+    {
+      "id": "18939a1d6960",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-26T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/c3/97/c3de0a5838b3bbacb137f80f7a495097.jpg"
+    },
+    {
       "id": "30a7e5e29f26",
       "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
       "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article",
@@ -179,79 +218,52 @@
       "category": "开发",
       "published": "2026-12-25T17:53:17.000Z",
       "image": "https://static001.infoq.cn/resource/image/ec/65/ec62380c8527d62a1b07e0d09e9e7e65.jpeg"
-    },
-    {
-      "id": "2ae2221ec560",
-      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
-      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-25T17:24:47.000Z",
-      "image": "https://static001.infoq.cn/resource/image/31/00/31965fc655af31bdbayydeb2ef00dc00.jpg"
-    },
-    {
-      "id": "944287ae9086",
-      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
-      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-25T17:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f4/4f/f4536c024da700e244542f5227d76c4f.jpg"
-    },
-    {
-      "id": "c99545607466",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-25T16:46:57.000Z",
-      "image": "https://static001.infoq.cn/resource/image/85/3a/85564d253abfc76e927ce7bccf7be83a.jpg"
     }
   ],
   "财经": [
     {
-      "id": "34dfc9835dac",
-      "title": "中国人民银行：推动货币政策操作框架改革完善",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+      "id": "251fbeaea412",
+      "title": "十项行动看发展丨滨海新区：强化支撑引领 向新而行开新局",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755170.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-25T22:38:16.000Z",
+      "published": "2026-12-26T04:08:23.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "df56265c1010",
-      "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
+      "id": "d745459971a9",
+      "title": "北京地铁22号线打通跨城通勤廊道 激活京津冀协同新动能",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755152.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-25T22:26:29.000Z",
+      "published": "2026-12-26T04:06:19.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "e92a6a2ba4bb",
-      "title": "金价今年跌超16% 明年或将怎么走？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+      "id": "f532d9cacf2b",
+      "title": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755161.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-25T22:07:40.000Z",
+      "published": "2026-12-26T03:53:22.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "3090b66f608c",
-      "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
+      "id": "0246043f88cf",
+      "title": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755165.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-25T15:38:02.000Z",
+      "published": "2026-12-26T03:49:50.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "4b9b582eb75a",
-      "title": "财经老王丨明年，国家的钱要怎么花？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
+      "id": "523d0bcbe987",
+      "title": "北京地铁22号线最高时速可达160公里 满载可容乘客2600余人",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755148.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-25T15:28:31.000Z",
+      "published": "2026-12-26T03:43:01.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
