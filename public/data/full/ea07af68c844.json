@@ -1,0 +1,7 @@
+{
+  "id": "ea07af68c844",
+  "title": "老旧办公电脑安装Linux系统（3）——安装错误排查与更新仓库设置笔记 - zwj365589",
+  "url": "https://www.cnblogs.com/zwj365589/p/24070112",
+  "contentZh": "",
+  "contentFull": "\n一、安装错误\n在深入分析部分发行版，如麒麟系、深度系安装过程中出现错误；安装后，莫名其妙不能进系统等问题。总结发现，主要是主板引导设置和磁盘分区设置的问题。\n\n \n \n\n严格控制主板引导设置和磁盘分区格式，大多数系统都能顺利安装。对应关系如下：\n\n 部分可能用到的代码笔记：\n\n#手动修复安装引导程序，注意替换对应的分区\nsudo mount /dev/sdb4 /mnt\nsudo mount /dev/sdbX /mnt/boot       for d in dev proc sys run; do sudo mount --bind /$d /mnt/$d; done\nsudo chroot /mnt grub-install --target=i386-pc /dev/sdb\nsudo chroot /mnt update-grub\nsudo reboot\n\n\n#手动引导，注意替换分区，如(hd0,gpt3)，/dev/sdb4等 set root=(hd0,gpt3) linux /vmlinuz root=/dev/sdb4 ro quiet splash initrd /initrd.img boot\n\n\n#命令行乱码\nexport LANG=en_US.UTF-8\nexport LC_ALL=en_US.UTF-8\n\n部分发行版定制成熟度有待提高，碰到一个ISO，始终没有调试成功，最终换了一个同时期的发行版，好了。\n二、更新设置\n经过测试多个发行版，发现很多国内仓库都比较友好，保留了很多旧版本的仓库。只要禁用 \n/etc/apt/sources.list文件\n/etc/apt/sources.list.d/目录下的所有文件\n中特别指定的更新仓库，仅保留国内主流镜像的仓库地址即可。\n\n\n"
+}
