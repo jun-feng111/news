@@ -96,8 +96,49 @@ async function main() {
     totalSteps: results.length,
     failedSteps: results.filter(r => !r.ok).map(r => r.script),
   }
+
+  // 采集与索引完成后自动做一份 SQLite 一致性备份（失败不影响采集成功状态，但会写入 backup 字段告警）
+  if (process.env.RUN_DB_BACKUP !== '0') {
+    const b = await runStep('backup-db.mjs', 240000)
+    let info = null
+    try {
+      const m = b.tail.match(/\{"ok":true,"file":[^\n]+\}/)
+      if (m) info = JSON.parse(m[0])
+    } catch {}
+    status.backup = {
+      ok: b.ok,
+      ms: b.ms,
+      sizeMB: info?.sizeMB || 0,
+      file: info?.name || '',
+      error: b.ok ? '' : (b.tail || '数据库备份失败').slice(-200),
+    }
+  }
+
+  status.finishedAt = new Date().toISOString()
   fs.writeFileSync(statusFile, JSON.stringify(status, null, 2))
   console.log('[pipeline] 汇总:', JSON.stringify(status))
+
+  // 可选 n8n 消息推送钩子：在 /etc/news.env 中配置 N8N_WEBHOOK_URL 后自动推送每日运行摘要（失败静默不阻塞）
+  const webhook = String(process.env.N8N_WEBHOOK_URL || '').trim()
+  if (/^https?:\/\//i.test(webhook)) {
+    try {
+      const resp = await fetch(webhook, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          event: 'news.daily_pipeline',
+          source: 'news-aliyun',
+          ...status,
+          pipelineUrl: 'http://47.119.140.253/',
+          n8nUrl: 'http://47.119.140.253/n8n/',
+        }),
+        signal: AbortSignal.timeout(10000),
+      })
+      console.log(`[pipeline] n8n Webhook 推送完成：HTTP ${resp.status}`)
+    } catch (e) {
+      console.warn('[pipeline] n8n Webhook 推送失败（已忽略，不影响流水线）：', e?.message || e)
+    }
+  }
 }
 
 main()

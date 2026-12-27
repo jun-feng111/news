@@ -1,10 +1,11 @@
 // SQLite 数据层（使用 Node 22 内置 node:sqlite，无需第三方原生编译）
 // 数据库存放在静态目录之外（默认 <rootDir>/.data/news.db，服务器上由 NEWS_DB_PATH 指定到 /var/lib/news/news.db）
-// 包含：文章元数据 + 全文检索（FTS5 trigram，短词自动回退 LIKE）、政策日报索引、
-//       收藏/偏好 KV、方案历史云端同步、AI 响应缓存与调用用量统计
+// 包含：文章元数据 + 全文检索（FTS5 中文 bigram）、政策日报索引、
+//       收藏/偏好 KV、方案历史云端同步、AI 响应缓存与调用用量统计、售前知识库（RAG 文档/片段/检索）
 
 import fs from 'node:fs'
 import path from 'node:path'
+import crypto from 'node:crypto'
 
 let cached = null // { file, db, stmts }
 
@@ -117,6 +118,31 @@ function initSchema(db) {
       error TEXT NOT NULL DEFAULT ''
     );
     CREATE INDEX IF NOT EXISTS idx_ai_usage_ts ON ai_usage(ts);
+
+    CREATE TABLE IF NOT EXISTS kb_docs (
+      id TEXT PRIMARY KEY,
+      title TEXT NOT NULL DEFAULT '',
+      filename TEXT NOT NULL DEFAULT '',
+      kind TEXT NOT NULL DEFAULT 'general',
+      tags TEXT NOT NULL DEFAULT '[]',
+      char_count INTEGER NOT NULL DEFAULT 0,
+      chunk_count INTEGER NOT NULL DEFAULT 0,
+      created_at INTEGER NOT NULL DEFAULT 0,
+      updated_at INTEGER NOT NULL DEFAULT 0
+    );
+    CREATE INDEX IF NOT EXISTS idx_kb_docs_updated ON kb_docs(updated_at DESC);
+
+    CREATE TABLE IF NOT EXISTS kb_chunks (
+      cid INTEGER PRIMARY KEY AUTOINCREMENT,
+      doc_id TEXT NOT NULL,
+      seq INTEGER NOT NULL DEFAULT 0,
+      content TEXT NOT NULL DEFAULT ''
+    );
+    CREATE INDEX IF NOT EXISTS idx_kb_chunks_doc ON kb_chunks(doc_id, seq);
+
+    CREATE VIRTUAL TABLE IF NOT EXISTS kb_fts USING fts5(
+      title_bi, body_bi, tokenize='unicode61'
+    );
 
     CREATE TABLE IF NOT EXISTS meta (
       key TEXT PRIMARY KEY,
@@ -278,6 +304,26 @@ function buildWhere({ q = '', category = '' }) {
   return { where: conds.length ? 'WHERE ' + conds.join(' AND ') : '', args, terms }
 }
 
+/** 标题或摘要包含全部核心关键词的文章（主题最贴题，适合一键导入知识库） */
+export function searchArticlesByTopic(rootDir, query, limit = 10) {
+  getDb(rootDir)
+  const kws = extractKbQueryTerms(query).slice(0, 3)
+  if (!kws.length) return []
+  const conds = []
+  const args = []
+  for (const k of kws) {
+    conds.push('(a.title LIKE ? OR a.summary LIKE ?)')
+    const like = `%${k.replace(/[%_]/g, '')}%`
+    args.push(like, like)
+  }
+  const size = Math.max(1, Math.min(60, Number(limit) || 10))
+  const rows = prep(`SELECT a.id,a.title,a.url,a.summary,a.source,a.category,a.published,a.score,a.tags,a.curated
+    FROM articles a WHERE ${conds.join(' AND ')}
+    ORDER BY a.curated DESC, CASE WHEN a.title LIKE ? THEN 0 ELSE 1 END, a.published DESC LIMIT ?`)
+    .all(...args, `%${kws[0].replace(/[%_]/g, '')}%`, size)
+  return rows.map(toRow)
+}
+
 export function searchArticles(rootDir, { q = '', category = '', sort = 'score', page = 1, size = 18, curatedOnly = false } = {}) {
   getDb(rootDir)
   const { where, args, terms } = buildWhere({ q, category })
@@ -338,6 +384,9 @@ export function getDataStats(rootDir) {
   const favCount = kv ? safeParse(kv.value, []).length : 0
   let dbSize = 0
   try { dbSize = fs.statSync(cached.file).size } catch {}
+  let kbDocCount = 0
+  try { kbDocCount = prep('SELECT COUNT(*) AS c FROM kb_docs').get().c || 0 } catch {}
+  const backups = listDbBackups(rootDir)
   return {
     ok: true,
     engine: 'SQLite (node:sqlite, WAL) + FTS5 中文双字全文索引',
@@ -355,7 +404,25 @@ export function getDataStats(rootDir) {
     aiCacheEntries: f.c || 0,
     categories: listCategories(rootDir),
     pipeline: pipelineStatus,
+    kbDocCount,
+    backups,
+    lastBackupAt: backups.length ? backups[0].mtime : '',
   }
+}
+
+export function listDbBackups(rootDir) {
+  getDb(rootDir)
+  const dir = path.join(path.dirname(cached.file), 'backups')
+  try {
+    return fs.readdirSync(dir)
+      .filter(n => n.endsWith('.db.gz'))
+      .map(name => {
+        const st = fs.statSync(path.join(dir, name))
+        return { name, sizeMB: Math.round(st.size / 1048576 * 10) / 10, mtime: new Date(st.mtimeMs).toISOString() }
+      })
+      .sort((a, b) => String(b.mtime).localeCompare(String(a.mtime)))
+      .slice(0, 8)
+  } catch { return [] }
 }
 
 // ── KV / 收藏 ────────────────────────────────────────────────
@@ -489,5 +556,257 @@ export function getAiStats(rootDir) {
     cacheEntries: Number(cacheRows.entries) || 0,
     cacheSavedHits: Number(cacheRows.savedHits) || 0,
     topModels: byModel.map(m => ({ model: m.model, calls: m.calls, tokens: m.tokens || 0 })),
+  }
+}
+
+// ── 售前知识库（文档/分块/全文检索/RAG 上下文组装） ──────────────────────────
+
+export const KB_KINDS = {
+  product: '产品参数',
+  company: '公司实力/资质',
+  bid: '历史标书方案',
+  competitor: '竞品资料',
+  case: '成功案例',
+  policy: '政策法规',
+  news: '站内资讯',
+  general: '通用资料',
+}
+
+function normalizeKbText(text) {
+  return String(text || '')
+    .replace(/\r\n?/g, '\n')
+    .replace(/\u00a0/g, ' ')
+    .replace(/[ \t]+\n/g, '\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim()
+}
+
+export function chunkKbText(text, chunkSize = 850, overlap = 100) {
+  const clean = normalizeKbText(text)
+  if (!clean) return []
+  const out = []
+  let i = 0
+  while (i < clean.length && out.length < 2000) {
+    let end = Math.min(clean.length, i + chunkSize)
+    if (end < clean.length) {
+      const minEnd = i + Math.floor(chunkSize * 0.6)
+      const sliceEnd = clean.slice(minEnd, end)
+      const br = Math.max(sliceEnd.lastIndexOf('\n'), sliceEnd.lastIndexOf('。'))
+      if (br > 0) end = minEnd + br + 1
+    }
+    const part = clean.slice(i, end).trim()
+    if (part) out.push(part)
+    if (end >= clean.length) break
+    const next = end - overlap
+    i = next > i ? next : end
+  }
+  return out
+}
+
+export function saveKbDocument(rootDir, { id = '', title = '', filename = '', kind = 'general', tags = [], content = '' } = {}) {
+  getDb(rootDir)
+  const clean = normalizeKbText(content)
+  if (clean.length < 20) throw new Error('资料内容太短（少于 20 字），无法入库')
+  if (clean.length > 2 * 1024 * 1024) throw new Error('单份资料超过 2MB 文本上限，请拆分成多份后再导入')
+  const safeKind = Object.prototype.hasOwnProperty.call(KB_KINDS, kind) ? kind : 'general'
+  const docId = String(id || crypto.randomBytes(8).toString('hex')).replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64)
+  const docTitle = String(title || filename || '未命名资料').trim().slice(0, 200) || '未命名资料'
+  const tagList = (Array.isArray(tags) ? tags : String(tags || '').split(/[,，\s]+/)).map(t => String(t).trim()).filter(Boolean).slice(0, 12)
+  const pieces = chunkKbText(clean)
+  const now = Date.now()
+  const db = cached.db
+
+  db.exec('BEGIN')
+  try {
+    // 先删该文档旧片段对应的 FTS 行（用整数 rowid 删除，O(log N)），再删片段表
+    db.prepare('DELETE FROM kb_fts WHERE rowid IN (SELECT cid FROM kb_chunks WHERE doc_id = ?)').run(docId)
+    db.prepare('DELETE FROM kb_chunks WHERE doc_id = ?').run(docId)
+    const old = db.prepare('SELECT created_at FROM kb_docs WHERE id = ?').get(docId)
+    db.prepare(`INSERT INTO kb_docs (id,title,filename,kind,tags,char_count,chunk_count,created_at,updated_at)
+      VALUES (?,?,?,?,?,?,?,?,?)
+      ON CONFLICT(id) DO UPDATE SET title=excluded.title, filename=excluded.filename, kind=excluded.kind,
+        tags=excluded.tags, char_count=excluded.char_count, chunk_count=excluded.chunk_count, updated_at=excluded.updated_at`)
+      .run(docId, docTitle, String(filename || '').slice(0, 255), safeKind, JSON.stringify(tagList), clean.length, pieces.length, old ? old.created_at : now, now)
+    const insC = db.prepare('INSERT INTO kb_chunks (doc_id, seq, content) VALUES (?,?,?)')
+    const insF = db.prepare('INSERT INTO kb_fts (rowid, title_bi, body_bi) VALUES (?,?,?)')
+    const titleBi = cjkTokens(docTitle)
+    pieces.forEach((piece, idx) => {
+      const r = insC.run(docId, idx + 1, piece)
+      insF.run(Number(r.lastInsertRowid), titleBi, cjkTokens(piece))
+    })
+    db.exec('COMMIT')
+  } catch (e) {
+    db.exec('ROLLBACK')
+    throw e
+  }
+  return {
+    doc: { id: docId, title: docTitle, filename: String(filename || ''), kind: safeKind, kindLabel: KB_KINDS[safeKind], tags: tagList, charCount: clean.length, chunkCount: pieces.length, updatedAt: new Date(now).toISOString() },
+  }
+}
+
+function mapKbDoc(r) {
+  return {
+    id: r.id, title: r.title, filename: r.filename, kind: r.kind, kindLabel: KB_KINDS[r.kind] || r.kind,
+    tags: safeParse(r.tags, []), charCount: r.char_count, chunkCount: r.chunk_count,
+    createdAt: new Date(Number(r.created_at)).toISOString(), updatedAt: new Date(Number(r.updated_at)).toISOString(),
+  }
+}
+
+export function listKbDocuments(rootDir) {
+  getDb(rootDir)
+  return prep('SELECT * FROM kb_docs ORDER BY updated_at DESC LIMIT 500').all().map(mapKbDoc)
+}
+
+export function getKbDocument(rootDir, id) {
+  getDb(rootDir)
+  const r = prep('SELECT * FROM kb_docs WHERE id = ?').get(String(id))
+  if (!r) return null
+  const rows = prep('SELECT seq, content FROM kb_chunks WHERE doc_id = ? ORDER BY seq ASC').all(String(id))
+  return { doc: mapKbDoc(r), content: rows.map(x => x.content).join('\n\n') }
+}
+
+export function deleteKbDocument(rootDir, id) {
+  getDb(rootDir)
+  const sid = String(id)
+  const db = cached.db
+  db.exec('BEGIN')
+  try {
+    db.prepare('DELETE FROM kb_fts WHERE rowid IN (SELECT cid FROM kb_chunks WHERE doc_id = ?)').run(sid)
+    db.prepare('DELETE FROM kb_chunks WHERE doc_id = ?').run(sid)
+    db.prepare('DELETE FROM kb_docs WHERE id = ?').run(sid)
+    db.exec('COMMIT')
+  } catch (e) {
+    db.exec('ROLLBACK')
+    throw e
+  }
+  return { ok: true }
+}
+
+function makeSnippet(content, query) {
+  const toks = cjkTokens(query).split(' ').filter(Boolean)
+  let idx = -1
+  for (const t of toks) {
+    const i = content.toLowerCase().indexOf(t.toLowerCase())
+    if (i !== -1 && (idx === -1 || i < idx)) idx = i
+  }
+  if (idx === -1) return content.slice(0, 240) + (content.length > 240 ? '…' : '')
+  const start = Math.max(0, idx - 50)
+  const end = Math.min(content.length, idx + 240)
+  return (start > 0 ? '…' : '') + content.slice(start, end) + (end < content.length ? '…' : '')
+}
+
+function runKbMatch(rootDir, matchExpr, kind, limit) {
+  const kindSql = kind && Object.prototype.hasOwnProperty.call(KB_KINDS, kind) ? 'AND d.kind = ?' : ''
+  const args = kindSql ? [matchExpr, kind, limit] : [matchExpr, limit]
+  return prep(`SELECT c.cid, c.doc_id AS docId, c.seq, c.content, d.title, d.kind,
+      bm25(kb_fts, 4.0, 1.0) AS rank
+    FROM kb_fts
+    JOIN kb_chunks c ON c.cid = kb_fts.rowid
+    JOIN kb_docs d ON d.id = c.doc_id
+    WHERE kb_fts MATCH ? ${kindSql}
+    ORDER BY rank ASC LIMIT ?`).all(...args)
+}
+
+const KB_HOTWORDS = [
+  '无人驾驶', '自动驾驶', '环卫机器人', '清扫机器人', '无人清扫', '无人环卫', '环卫', '清扫', '保洁', '洗扫', '扫地',
+  '机器人', '无人车', '清扫车', '洗扫车', '环卫车', '垃圾', '转运', '压缩', '餐厨', '中转站', '分类', '公厕',
+  '物业', '园区', '校园', '学校', '高校', '大学', '机场', '医院', '车站', '地铁', '高速', '景区', '公园', '广场',
+  '市政', '道路', '街道', '路面', '人行道', '辅道', '城中村', '背街小巷', '社区', '农村', '乡镇',
+  '续航', '里程', '电池', '充电', '换电', '激光雷达', '雷达', '视觉', '感知', '定位', '导航', '路径', '调度', '平台',
+  '参数', '报价', '价格', '售价', '预算', '成本', '招标', '投标', '中标', '标书', '评分', '资质', '认证', '合同', '付款', '验收',
+  '案例', '落地', '项目', '方案', '优势', '竞品', '城市之光', '玉禾田', '极目', '仙途', '酷哇', '坎德拉', '盈峰', '福龙马',
+  '人工智能', '大模型', '智慧', '智慧城市', '解决方案', '运营模式', '全包', '租赁', '购买',
+]
+
+export function extractKbQueryTerms(query) {
+  const raw = String(query || '').trim()
+  if (!raw) return []
+  // 型号、英文缩写、数字参数（如 S1、S320、L4、5G、8000）单独保留为整词
+  const latin = (raw.match(/[a-zA-Z]+[a-zA-Z0-9-]{0,15}|\d{2,6}/g) || [])
+  const lower = raw.toLowerCase()
+  const hot = KB_HOTWORDS.filter(w => lower.includes(w.toLowerCase()))
+  // 用户显式用空格分隔的短词也保留
+  const explicit = raw.split(/\s+/).filter(w => w.length >= 2 && w.length <= 8 && /[一-龥]/.test(w))
+  const seen = new Set()
+  const out = []
+  for (const t of [...explicit, ...latin, ...hot]) {
+    const k = t.toLowerCase()
+    if (seen.has(k)) continue
+    seen.add(k)
+    out.push(t)
+    if (out.length >= 5) break
+  }
+  if (!out.length && raw.length >= 2) {
+    // 未命中词典时，把连续中文切成 2~4 字短词片段兜底
+    const cjk = (raw.match(/[一-龥]{2,}/g) || [])[0] || ''
+    for (let i = 0; i < cjk.length && out.length < 4; i += 3) {
+      const seg = cjk.slice(i, i + 3)
+      if (seg.length >= 2) out.push(seg)
+    }
+  }
+  return out
+}
+
+export function searchKb(rootDir, query, { limit = 6, kind = '' } = {}) {
+  getDb(rootDir)
+  const safeLimit = Math.max(1, Math.min(30, Number(limit) || 6))
+  const terms = extractKbQueryTerms(query)
+  let rows = []
+  if (terms.length) {
+    const exprs = terms.map(toMatchExpr).filter(Boolean)
+    if (exprs.length) {
+      // 先走全词 AND（精准），召回不足时再补 OR（避免多词提问漏掉相关资料）
+      rows = runKbMatch(rootDir, exprs.map(e => `(${e})`).join(' AND '), kind, safeLimit)
+      if (rows.length < safeLimit && exprs.length > 1) {
+        const more = runKbMatch(rootDir, exprs.map(e => `(${e})`).join(' OR '), kind, safeLimit * 2)
+        const seen = new Set(rows.map(r => r.cid))
+        for (const r of more) {
+          if (seen.has(r.cid)) continue
+          seen.add(r.cid)
+          rows.push(r)
+          if (rows.length >= safeLimit) break
+        }
+      }
+    } else {
+      // 单字或特殊符号查询回退 LIKE
+      rows = prep(`SELECT c.cid, c.doc_id AS docId, c.seq, c.content, d.title, d.kind, 0 AS rank
+        FROM kb_chunks c JOIN kb_docs d ON d.id = c.doc_id
+        WHERE c.content LIKE ? ${kind && KB_KINDS[kind] ? 'AND d.kind = ?' : ''} LIMIT ?`)
+        .all(...(kind && KB_KINDS[kind] ? [`%${terms[0]}%`, kind, safeLimit] : [`%${terms[0]}%`, safeLimit]))
+    }
+  }
+  const items = rows.map(r => ({
+    cid: r.cid, docId: r.docId, title: r.title, kind: r.kind, kindLabel: KB_KINDS[r.kind] || r.kind,
+    seq: r.seq, snippet: makeSnippet(r.content, query), content: r.content,
+  }))
+  return { ok: true, query: String(query || ''), total: items.length, items }
+}
+
+export function getKbContext(rootDir, query, { limit = 5, maxChars = 4200 } = {}) {
+  const cap = Math.max(800, Math.min(12000, Number(maxChars) || 4200))
+  const { items } = searchKb(rootDir, query, { limit })
+  const blocks = []
+  const sources = []
+  let used = 0
+  items.forEach((it, i) => {
+    const piece = `[资料${i + 1}] 来源：${it.title}（${it.kindLabel}，第 ${it.seq} 段）\n${it.content}`
+    if (used + piece.length > cap && blocks.length > 0) return
+    const slice = piece.slice(0, cap - used)
+    blocks.push(slice)
+    used += slice.length
+    sources.push({ ref: i + 1, docId: it.docId, title: it.title, kindLabel: it.kindLabel, seq: it.seq, snippet: it.snippet })
+  })
+  return { ok: true, query: String(query || ''), count: blocks.length, contextText: blocks.join('\n\n'), sources }
+}
+
+export function getKbStats(rootDir) {
+  getDb(rootDir)
+  const s = prep('SELECT COUNT(*) AS docs, COALESCE(SUM(char_count),0) AS chars, COALESCE(SUM(chunk_count),0) AS chunks FROM kb_docs').get()
+  return {
+    ok: true,
+    docCount: Number(s.docs) || 0,
+    charCount: Number(s.chars) || 0,
+    chunkCount: Number(s.chunks) || 0,
+    kinds: KB_KINDS,
   }
 }

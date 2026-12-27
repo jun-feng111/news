@@ -93,7 +93,7 @@ const handleDataApi = createDataApiHandler({ rootDir: ROOT })
 const server = http.createServer(async (req, res) => {
   try {
     const url = req.url || '/'
-    if (url.startsWith('/api/data/') || url.startsWith('/api/state/') || url.startsWith('/api/workspace/')) {
+    if (url.startsWith('/api/data/') || url.startsWith('/api/state/') || url.startsWith('/api/workspace/') || url.startsWith('/api/kb/')) {
       await handleDataApi(req, res)
       return
     }

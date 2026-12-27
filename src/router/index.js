@@ -8,6 +8,7 @@ const routes = [
   { path: '/industry', name: 'industry', component: () => import('../views/Industry.vue') },
   { path: '/policy-daily', name: 'policy-daily', component: () => import('../views/PolicyDaily.vue') },
   { path: '/proposal', name: 'proposal', component: () => import('../views/Proposal.vue') },
+  { path: '/knowledge', name: 'knowledge', component: () => import('../views/Knowledge.vue') },
   { path: '/settings', name: 'settings', component: () => import('../views/Settings.vue') },
 ]
 

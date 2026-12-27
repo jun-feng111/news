@@ -15,12 +15,17 @@
         <div class="stat-box"><div class="stat-num">{{ dbStats.dbSizeMB }} MB</div><div class="stat-label">SQLite 数据库体积</div></div>
       </div>
       <p v-if="dbStats" class="text-xs mb-3" style="color: var(--text-muted)">
-        引擎：{{ dbStats.engine }} · 云端方案历史已同步 {{ dbStats.historyCount }} 份 · 收藏 {{ dbStats.favoritesCount }} 个<br>
-        最近索引：{{ dbStats.lastIndexAt ? new Date(dbStats.lastIndexAt).toLocaleString('zh-CN') : '尚未构建' }} · {{ dbStats.lastIndexText }}
+        引擎：{{ dbStats.engine }} · 云端方案历史已同步 {{ dbStats.historyCount }} 份 · 收藏 {{ dbStats.favoritesCount }} 个 · 知识库 {{ dbStats.kbDocCount || 0 }} 份<br>
+        最近索引：{{ dbStats.lastIndexAt ? new Date(dbStats.lastIndexAt).toISOString().slice(0, 16).replace('T', ' ') : '尚未构建' }} · {{ dbStats.lastIndexText }}<br>
+        最近备份：{{ dbStats.lastBackupAt ? new Date(dbStats.lastBackupAt).toLocaleString('zh-CN') : '尚未备份' }}
+        <template v-if="dbStats.backups?.length">（最新备份 {{ dbStats.backups[0].sizeMB }} MB，本地保留最近 4 份，每日采集流水线结束后自动备份）</template>
       </p>
       <div class="flex flex-wrap gap-2">
         <el-button size="small" type="primary" :loading="reindexing" :disabled="!dbStats" @click="triggerReindex">
           {{ reindexing ? '正在后台重建索引…' : '重建全文索引' }}
+        </el-button>
+        <el-button size="small" type="success" :loading="backingUp" :disabled="!dbStats" @click="triggerBackup">
+          {{ backingUp ? '正在后台压缩备份…' : '立即备份数据库' }}
         </el-button>
       </div>
     </div>
@@ -95,6 +100,32 @@ const feeds = ref(feedsData || [])
 const dbStats = ref(null)
 const aiStats = ref(null)
 const reindexing = ref(false)
+const backingUp = ref(false)
+
+async function triggerBackup() {
+  backingUp.value = true
+  try {
+    const t0 = Date.now()
+    const res = await fetch('/api/data/backup', { method: 'POST' })
+    const d = await res.json()
+    if (!res.ok || !d.ok) throw new Error(d.error || '触发备份失败')
+    ElMessage.success('已开始后台压缩备份数据库（约需 20-60 秒）')
+    const timer = setInterval(async () => {
+      await loadStats()
+      const job = dbStats.value?.backupJob
+      if (job && job.done) {
+        clearInterval(timer)
+        backingUp.value = false
+        if (job.code === 0) { ElMessage.success('数据库已备份完成'); loadStats() }
+        else ElMessage.error('备份失败：' + (job.error || job.summary || '未知错误'))
+      }
+    }, 3000)
+    setTimeout(() => { clearInterval(timer); backingUp.value = false }, 240000)
+  } catch (e) {
+    ElMessage.error(e.message)
+    backingUp.value = false
+  }
+}
 
 async function loadStats() {
   try {

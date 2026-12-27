@@ -6,6 +6,7 @@ import { deriveValues, COMPANY_STATS } from './deckbuilder.js'
 import { todayLabel } from './template.js'
 import { aiChat, parseJsonLoose } from './ai.js'
 import { buildAnalysisMessages, buildOutlineMessages } from './ai-prompts.js'
+import { fetchKbContext, buildKbPromptBlock } from './kb.js'
 import { buildSpeakerNotes } from './notes.js'
 
 const PARAM_KEYS = {
@@ -648,6 +649,17 @@ export async function aiGenerateOutline(analysis, opts = {}) {
     audience: opts.audience,
     tone: opts.tone,
   })
+  // 知识库 RAG：默认开启（可在界面关闭）。自动用项目领域、项目名、作业范围与核心需求检索内部资料
+  let kb = null
+  if (opts.useKb !== false) {
+    const scopeText = (analysis?.scope || []).slice(0, 3).map(s => (typeof s === 'string' ? s : s?.title || '')).join(' ')
+    const reqText = (analysis?.requirements || []).slice(0, 4).map(r => r?.title || '').join(' ')
+    const kbQuery = [analysis?.meta?.domainLabel, analysis?.meta?.projectName, scopeText, reqText].filter(Boolean).join(' ')
+    kb = await fetchKbContext(kbQuery, { limit: 5, maxChars: 3600 }).catch(() => null)
+  }
+  if (kb?.contextText) {
+    messages.push({ role: 'user', content: `请结合以下补充参考信息，继续严格按 JSON 格式输出大纲。\n${buildKbPromptBlock(kb)}` })
+  }
   const res = await aiChat({
     model: opts.model,
     messages,
@@ -659,5 +671,5 @@ export async function aiGenerateOutline(analysis, opts = {}) {
   })
   const raw = parseJsonLoose(res.content)
   const outline = sanitizeOutline(raw, { hasImages: images.length > 0 })
-  return { outline, usage: res.usage, model: res.model }
+  return { outline, usage: res.usage, model: res.model, kbSources: kb?.sources || [] }
 }

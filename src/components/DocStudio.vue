@@ -53,6 +53,10 @@
             <input v-model="faithful" type="checkbox" class="ai-check mt-1" @change="onGenChange" />
             <span>忠实原文模式：数字、名称、单位逐字保留，禁止 AI 润色改写（售前校对推荐开启）</span>
           </label>
+          <label v-if="kbDocCount > 0" class="flex items-start gap-2 text-xs cursor-pointer" style="color: var(--text-secondary)">
+            <input v-model="useKb" type="checkbox" class="ai-check mt-1" />
+            <span>引用知识库资料：自动检索内部知识库（已收录 {{ kbDocCount }} 份）中的产品参数、案例与标书要点辅助写大纲</span>
+          </label>
         </div>
         <p class="text-xs mt-2 leading-relaxed" style="color: var(--text-muted)">
           生成参数会写入提示词影响 AI 大纲；导出的 PPT 每页都带有演讲备注（口播稿），可在 PowerPoint / WPS 的「备注」中查看和编辑。
@@ -445,6 +449,7 @@
           <span v-if="aiBusy === 'outline'" class="text-xs" style="color: var(--accent-blue)">正在结合需求分析、图片与点位重新排版，约需 20-40 秒…</span>
           <template v-else-if="aiOutline">
             <span class="tpl-badge ai">AI 大纲 · {{ aiOutlineInfo.sections }} 章 / {{ aiOutlineInfo.bodyPages }} 页正文</span>
+            <span v-if="kbSources.length" class="tpl-badge" :title="kbSources.map(s => s.title).join('\n')" style="background: rgba(22,163,74,0.12); color: #16a34a">📚 参考知识库 {{ kbSources.length }} 份资料</span>
             <button class="ghost-btn small" @click="clearAiOutline">改用本地模板大纲</button>
             <span v-if="outlineStale" class="outline-stale">分析内容已修改，<button class="link-btn" @click="rerunAiOutline">按新内容重排</button></span>
           </template>
@@ -521,6 +526,7 @@ import { aiAnalyzeDocument, aiGenerateOutline, buildAiDeck, outlineStats } from 
 import PptStyleBar from './PptStyleBar.vue'
 import { pptStyle, pptStyleOptions, pptStyleTemplateOutline, pptCloneOptions, pptBlueprint } from '../pptx/template-style.js'
 import { listHistory, saveHistory, removeHistory, clearHistory, syncHistoryFromCloud, getHistoryRecord, isHistoryCloud } from '../pptx/history.js'
+import { getKbStatsCached } from '../pptx/kb.js'
 
 const MAX_ASSETS = 30
 const TAG_OPTIONS = [...Object.keys(SOLUTION_BY_TAG).filter((t) => t !== '综合要求'), '综合要求']
@@ -614,6 +620,10 @@ const customPages = ref(PAGE_PRESETS.includes(Number(aiCfg.targetPages)) ? 12 : 
 const audience = ref(aiCfg.audience || 'leadership')
 const tone = ref(aiCfg.tone || 'standard')
 const faithful = ref(aiCfg.faithful !== false)
+const useKb = ref(true)
+const kbDocCount = ref(0)
+const kbSources = ref([])
+getKbStatsCached().then(s => { if (s?.docCount) kbDocCount.value = s.docCount }).catch(() => {})
 const historyList = ref(listHistory())
 const historyCloud = ref(false)
 onMounted(async () => {
@@ -843,7 +853,7 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
   }
   aiBusy.value = 'outline'
   try {
-    const { outline } = await aiGenerateOutline(plan.value, {
+    const { outline, kbSources: refs = [] } = await aiGenerateOutline(plan.value, {
       model: aiModel.value,
       images: buildImageInfoForAi(),
       proxyBase: aiProxyBase.value,
@@ -853,9 +863,11 @@ async function executeAiPipeline(text, { withAnalyze = true } = {}) {
       targetPages: targetPages.value,
       audience: audience.value,
       tone: tone.value,
+      useKb: useKb.value,
     })
     if (token !== aiRunToken) return
     aiOutline.value = outline
+    kbSources.value = refs
     outlineBasis.value = JSON.stringify(plan.value)
     templateChanged.value = false
     editedPages.value = null

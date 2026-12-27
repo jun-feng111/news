@@ -1,4 +1,4 @@
-// 数据与云端同步 API（挂载到 /api/data/*、/api/state/*、/api/workspace/*）
+// 数据与云端同步 API（挂载到 /api/data/*、/api/state/*、/api/workspace/*、/api/kb/*）
 // 全部基于 Node 内置 node:sqlite，零第三方服务；静态目录之外存库，重部署不丢数据
 
 import fs from 'node:fs'
@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url'
 import {
   searchArticles, getArticleDetail, getDataStats, listCategories,
   getKv, setKv, listHistoryRecords, saveHistoryRecord, deleteHistoryRecord, clearHistoryRecords,
+  listKbDocuments, getKbDocument, saveKbDocument, deleteKbDocument, searchKb, getKbContext, getKbStats, KB_KINDS, extractKbQueryTerms, searchArticlesByTopic,
 } from './db.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
@@ -38,6 +39,19 @@ async function readJsonBody(req, limit = 4 * 1024 * 1024) {
 export function createDataApiHandler(options = {}) {
   const rootDir = options.rootDir || rootDefault
   let reindexJob = null // { pid, startedAt, done, code, summary, error }
+  let backupJob = null
+
+  function startBackup() {
+    if (backupJob && !backupJob.done) return { alreadyRunning: true, job: publicJob(backupJob) }
+    const script = path.join(rootDir, 'scripts', 'backup-db.mjs')
+    const child = spawn(process.execPath, [script], { cwd: rootDir, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] })
+    const job = { pid: child.pid, startedAt: Date.now(), done: false, code: null, summary: '', error: '' }
+    backupJob = job
+    child.stdout.on('data', d => { job.summary = (job.summary + d.toString('utf8')).slice(-2000) })
+    child.stderr.on('data', d => { job.error = (job.error + d.toString('utf8')).slice(-1000) })
+    child.on('close', code => { job.done = true; job.code = code; job.finishedAt = Date.now() })
+    return { alreadyRunning: false, job: publicJob(job) }
+  }
 
   function startReindex({ prune = false } = {}) {
     if (reindexJob && !reindexJob.done) return { alreadyRunning: true, job: publicJob(reindexJob) }
@@ -60,7 +74,7 @@ export function createDataApiHandler(options = {}) {
   return async function handleDataApi(req, res) {
     const url = new URL(req.url || '/', 'http://localhost')
     const p = url.pathname
-    const isTarget = p.startsWith('/api/data/') || p.startsWith('/api/state/') || p.startsWith('/api/workspace/')
+    const isTarget = p.startsWith('/api/data/') || p.startsWith('/api/state/') || p.startsWith('/api/workspace/') || p.startsWith('/api/kb/')
     if (!isTarget) return false
 
     if (req.method === 'OPTIONS') {
@@ -74,7 +88,8 @@ export function createDataApiHandler(options = {}) {
       if (p === '/api/data/stats' && req.method === 'GET') {
         const stats = getDataStats(rootDir)
         const job = reindexJob ? { job: publicJob(reindexJob) } : {}
-        sendJson(res, 200, { ...stats, ...job }, 'no-store')
+        const backup = backupJob ? { backupJob: publicJob(backupJob) } : {}
+        sendJson(res, 200, { ...stats, ...job, ...backup }, 'no-store')
         return true
       }
 
@@ -244,6 +259,115 @@ export function createDataApiHandler(options = {}) {
           history: listHistoryRecords(rootDir),
           aiConfig: getKv(rootDir, 'ai_settings', {}),
         })
+        return true
+      }
+
+      // ── 数据库手动备份（子进程执行 VACUUM INTO + gzip，避免阻塞主进程） ──
+      if (p === '/api/data/backup' && req.method === 'POST') {
+        sendJson(res, 200, { ok: true, ...startBackup() }, 'no-store')
+        return true
+      }
+
+      // ── 售前知识库（RAG） ──
+      if (p === '/api/kb/stats' && req.method === 'GET') {
+        sendJson(res, 200, getKbStats(rootDir), 'no-store')
+        return true
+      }
+
+      if (p === '/api/kb/docs') {
+        if (req.method === 'GET') {
+          sendJson(res, 200, { ok: true, docs: listKbDocuments(rootDir) }, 'no-store')
+          return true
+        }
+        if (req.method === 'POST') {
+          const body = await readJsonBody(req, 12 * 1024 * 1024)
+          try {
+            const result = saveKbDocument(rootDir, {
+              id: body.id || '', title: body.title || '', filename: body.filename || '',
+              kind: body.kind || 'general', tags: body.tags || [], content: body.content || '',
+            })
+            sendJson(res, 200, { ok: true, ...result }, 'no-store')
+          } catch (err) {
+            sendJson(res, 400, { ok: false, error: err?.message || String(err) })
+          }
+          return true
+        }
+      }
+
+      if (p.startsWith('/api/kb/docs/')) {
+        const id = decodeURIComponent(p.slice('/api/kb/docs/'.length)).split('?')[0]
+        if (req.method === 'GET') {
+          const found = getKbDocument(rootDir, id)
+          if (!found) { sendJson(res, 404, { ok: false, error: '资料不存在' }); return true }
+          sendJson(res, 200, { ok: true, ...found }, 'no-store')
+          return true
+        }
+        if (req.method === 'DELETE') {
+          deleteKbDocument(rootDir, id)
+          sendJson(res, 200, { ok: true })
+          return true
+        }
+      }
+
+      if (p === '/api/kb/search' && req.method === 'GET') {
+        const q = url.searchParams.get('q') || ''
+        const limit = Number(url.searchParams.get('limit')) || 8
+        const kind = url.searchParams.get('kind') || ''
+        if (!q.trim()) { sendJson(res, 200, { ok: true, query: '', total: 0, items: [] }); return true }
+        sendJson(res, 200, searchKb(rootDir, q, { limit, kind }), 'no-store')
+        return true
+      }
+
+      if (p === '/api/kb/context' && req.method === 'POST') {
+        const body = await readJsonBody(req)
+        const q = String(body.query || '').trim()
+        if (!q) { sendJson(res, 200, { ok: true, query: '', count: 0, contextText: '', sources: [] }); return true }
+        sendJson(res, 200, getKbContext(rootDir, q, {
+          limit: Math.min(10, Number(body.limit) || 5),
+          maxChars: Number(body.maxChars) || 4200,
+        }), 'no-store')
+        return true
+      }
+
+      // 从站内 3 万篇资讯里一键导入命中的文章正文进知识库
+      if (p === '/api/kb/import-articles' && req.method === 'POST') {
+        const body = await readJsonBody(req)
+        const q = String(body.query || '').trim()
+        const limit = Math.max(1, Math.min(10, Number(body.limit) || 5))
+        const kind = KB_KINDS[body.kind] ? body.kind : 'news'
+        if (!q) { sendJson(res, 400, { ok: false, error: '请输入检索关键词' }); return true }
+        const pubDir = path.join(rootDir, 'public', 'data')
+        // 只取标题/摘要真正涵盖核心关键词（或主关键词）的贴题文章，绝不用正文里顺带提到一次的文章硬凑数
+        const kws = extractKbQueryTerms(q)
+        let found = searchArticlesByTopic(rootDir, q, limit)
+        if (found.length < limit && kws.length > 1) {
+          const mainOnly = searchArticlesByTopic(rootDir, kws[0], limit * 2)
+          const seen = new Set(found.map(a => a.id))
+          for (const a of mainOnly) {
+            if (seen.has(a.id)) continue
+            found.push(a)
+            if (found.length >= limit) break
+          }
+        }
+        found = found.slice(0, limit)
+        const imported = []
+        let skipped = 0
+        for (const a of found) {
+          const detail = getArticleDetail(rootDir, a.id, { publicDir: pubDir })
+          const bodyText = detail?.body || ''
+          if (bodyText.replace(/\s+/g, '').length < 80) { skipped++; continue }
+          const docContent = `标题：${a.title}\n来源：${a.source || ''} · 发布日期：${a.published || ''}\n原文链接：${a.url || ''}\n\n${bodyText}`
+          const { doc } = saveKbDocument(rootDir, {
+            id: `art_${a.id}`,
+            title: a.title,
+            filename: `站内资讯-${a.source || '情报站'}`,
+            kind,
+            tags: [a.category || '站内资讯', a.source].filter(Boolean).slice(0, 4),
+            content: docContent,
+          })
+          imported.push({ id: doc.id, title: doc.title, chunkCount: doc.chunkCount })
+        }
+        sendJson(res, 200, { ok: true, imported, skipped }, 'no-store')
         return true
       }
 

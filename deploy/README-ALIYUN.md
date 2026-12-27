@@ -116,6 +116,23 @@ cd E:\news
   - 手动立即触发一次：`systemctl start --no-block news-pipeline.service`，查看日志：`journalctl -u news-pipeline.service -f`
   - 默认未设 `AI_API_KEY`（智谱 glm-4-flash 的 key），`ai-process.js` 自动走**启发式摘要、零 Token 成本**。若需 AI 精筛，可在 `/etc/news.env` 追加一行 `AI_API_KEY=你的智谱Key`（注意：这不是腾讯 TokenHub 的 Key，二者不通用）。
 
+### 第二期新增：知识库 RAG、数据库自动备份、n8n 推送钩子
+
+- **知识库 RAG（导航「📚 知识库」）**：
+  - 数据表：`kb_docs`（文档元数据/分类/标签/字数）、`kb_chunks`（片段，`cid` 自增主键）、`kb_fts`（中文 bigram FTS5，`rowid = kb_chunks.cid`）。全部随服务启动自动 `CREATE TABLE IF NOT EXISTS`，老库升级无需重建索引。
+  - 上传文件（PDF/Word/Excel/PPT/TXT/MD）在**浏览器本地用 `src/pptx/docparse.js` 提取文字**（不往服务器传二进制大文件、服务器不装解析依赖），后端 `chunkKbText` 按 850 字窗口 + 100 字重叠切分后事务入库；也支持粘贴文本、一键从站内资讯库导入主题相关文章。
+  - 检索：自然语言先经 `extractKbQueryTerms` 抽取型号（如 S1）与行业热词（环卫、清扫、机器人、参数、竞品等），FTS 先走全词 AND 短语匹配（精准），不足再补 OR（召回）；`bm25(kb_fts, 4.0, 1.0)` 让标题命中权重高于正文。
+  - API：`GET /api/kb/stats`、`GET|POST /api/kb/docs`、`GET|DELETE /api/kb/docs/:id`、`GET /api/kb/search`、`POST /api/kb/context`、`POST /api/kb/import-articles`。纯静态部署时页面提示未连接，不影响其它页面。
+  - **方案工坊联动**：`src/pptx/aideck.js` 的 `aiGenerateOutline` 自动用项目领域/项目名/作业范围/核心需求检索知识库，把资料注入提示词并要求引用数据时标注来源（`（据：文档标题）`），返回 `kbSources`；大纲生成后界面出现绿色「📚 参考知识库 N 份资料」徽标。开关位于方案工坊「生成设置」→「引用知识库资料」（默认开启）。
+- **SQLite 数据库自动备份**：
+  - 脚本：`scripts/backup-db.mjs`（`npm run backup`）。用 SQLite 官方 `VACUUM INTO` 生成一致性快照（合并 WAL，不锁死线上读写），再用 `node:zlib` 流式 gzip 压缩（内存占用 <50MB），存入 `/var/lib/news/backups/news-YYYYMMDD-HHmmss.db.gz`，**只保留最近 4 份**（`--keep=N` 可调）。
+  - 自动执行：每日流水线 `server-pipeline.mjs` 在采集和索引结束后自动执行（在 `/etc/news.env` 设 `RUN_DB_BACKUP=0` 可关闭）；结果写入 `pipeline-status.json` 的 `backup` 字段。实测 554MB 库压缩为 **227.4MB**，耗时约 **44 秒**。
+  - 手动备份：「设置」页 →「立即备份数据库」按钮（或 `POST /api/data/backup` 子进程异步执行，主服务不阻塞）；设置页显示最近备份时间与体积。
+  - 灾难恢复：`systemctl stop news` → `gunzip -c /var/lib/news/backups/news-xxx.db.gz > /var/lib/news/news.db.new` → 备份当前 `news.db` 后用 `mv` 原子替换（含清理旧 `-wal/-shm`）→ `chown root:root` → `systemctl start news`。
+- **n8n 消息推送钩子（可选）**：流水线跑完后若 `/etc/news.env` 配置了 `N8N_WEBHOOK_URL`，会自动 POST JSON 摘要（成功状态、耗时、失败步骤、最新文章日期、备份结果等，10 秒超时，失败不影响流水线）。
+  - 启用步骤：打开 `http://47.119.140.253/n8n/` → 新建工作流 → 添加 **Webhook** 触发节点 → Path 填 `news-daily` → 后面接企业微信/飞书/邮件通知节点 → 保存并点击右上角 **Activate** 激活 → 服务器 `/etc/news.env` 追加一行 `N8N_WEBHOOK_URL=http://127.0.0.1:5678/n8n/webhook/news-daily`（内网回环直连 5678 绕过 Nginx Basic Auth；前缀 `/n8n/` 对应 n8n 的 `N8N_PATH`）→ `systemctl daemon-reload` 无需，仅重启流水线服务/下次定时生效（可 `systemctl restart news-pipeline.service` 或等次日 06:30 自动跑）。
+
+
 ## 五、已经踩过的坑（下次照方抓药）
 
 1. **`sshd` 只允许密钥登录** —— 阿里云镜像默认关闭密码登录，`scp` 输密码会 `Permission denied (publickey)`。解法：本机 `~/.ssh/id_ed25519_aliyun` 公钥追加进服务器 `/root/.ssh/authorized_keys`。
@@ -133,6 +150,10 @@ cd E:\news
 13. **Windows PowerShell 5.1 跑无 BOM 的 UTF-8 `.ps1` 中文乱码报错** —— 脚本含中文时保存为 **UTF-8 with BOM**（pwsh 7 与 Windows PowerShell 5.1 均兼容）。
 14. **`vite-plugin-singlefile` 让所有 `import()` 懒加载失效** —— 所有页面 + pdfjs worker 字符串（1.7MB）全塞进 3.92MB 单 HTML。解法：默认关闭单文件（`SINGLE_FILE=1` 才开），拆 `vendor-element`/`vendor-vue`，只全局注册 3 个常用图标；首屏 HTML 从 **3.92MB 降到 0.8KB**，首屏 gzip 传输从 **~1.25MB 降到 ~419KB**。
 15. **旧 `serve.mjs` 白名单写了 `/assets/` 但路径强校验 `startsWith(ROOT/public)`** —— 导致 `/assets/*` 全部 404，且所有文件 `no-cache` 无 ETag。解法：显式映射 `/assets/` → `ROOT/assets` 与 `/public/` → `ROOT/public`，`/assets/` 设 7 天 immutable，加 ETag 304 与 gzip（单文件 30MB 内存缓存上限），屏蔽 `*.bak.json` 和 `processed-articles.json` 公开下载（原先 public 下有 46MB 中间产物/备份可被直接下载）。
+16. **全文检索命中 ≠ 标题主题相关**：`searchArticles` 用 FTS5 匹配**正文全文**，一篇讲「以旧换新」的长文只要正文里出现过「清扫机器人」也会命中。做「按主题一键导入知识库」时不能拿正文命中硬凑数，应先用 `searchArticlesByTopic` 查**标题/摘要**包含核心关键词的文章。另外 PowerShell 手写中文 `%E6...` 编码易出错，用 `[uri]::EscapeDataString()`。
+17. **知识库 FTS 删除顺序与动态 import**：`kb_fts` 关联 `kb_chunks.cid` 时，`DELETE FROM kb_fts WHERE rowid IN (SELECT cid FROM kb_chunks WHERE doc_id=?)` 必须在 `DELETE FROM kb_chunks` **之前**执行，否则子查询为空删不掉 FTS 行。Windows 下 ESM 动态 `import('E:\\...')` 报 `ERR_UNSUPPORTED_ESM_URL_SCHEME`，需用 `pathToFileURL(p).href`。
+18. **Playwright 测本站不要等 `networkidle`**：页面存在外部资源/长请求导致 30s 超时，改用 `waitUntil: 'domcontentloaded'` + `waitForSelector` 或 `waitForFunction`（等大纲按钮 `!disabled` 再点击，因为示例载入后会先自动跑 AI 需求梳理占用 `aiBusy`）。
+
 
 ## 六、可写进简历的运维要点
 
@@ -144,3 +165,4 @@ cd E:\news
 - **AI 网关工程化**：基于 SQLite 实现 LLM 响应缓存（24h TTL，命中免 Token）、并发信号量限流（上限 4）、429/5xx 指数退避重试、Token 用量与命中率统计看板、SSE 流式输出接口。
 - **前端性能重构**：用路由级代码分割替代 `vite-plugin-singlefile`，按 vendor 拆分并关闭 `public` 全量拷贝，首屏 HTML 3.92MB → 0.8KB、首屏传输 ~1.25MB → 419KB；服务端支持 ETag 304、gzip、分级 Cache-Control 与敏感中间产物访问拦截。
 - **数据生产自动化**：通过 systemd `timer + oneshot service` 在服务器每日定时执行采集流水线（带文件锁、单步超时与失败容错、子进程内存上限 `--max-old-space-size`），跑完自动增量刷新 SQLite 索引；将数据新鲜度从手动周级更新变为每日自动更新。
+- **RAG 知识库与数据安全**：基于 SQLite 设计「文档—片段—中文 bigram FTS 倒排」三层知识库模型，实现前端本地解析多格式文档 + 服务端滑窗切分 + 自然语言热词抽取与 AND/OR 两阶段召回 + bm25 字段权重；打通 LLM 流式问答引用溯源与 PPT 大纲生成自动引用内部资料；设计基于 `VACUUM INTO` + 流式 gzip 的在线一致性备份机制（保留最近 4 份）与 n8n Webhook 消息推送钩子。

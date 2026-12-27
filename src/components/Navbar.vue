@@ -23,6 +23,7 @@
         <router-link to="/industry" class="nav-link" :class="{ active: $route.name === 'industry' }">🏥 行业分析</router-link>
         <router-link to="/policy-daily" class="nav-link" :class="{ active: $route.name === 'policy-daily' }">📜 政策日报</router-link>
         <router-link to="/proposal" class="nav-link" :class="{ active: $route.name === 'proposal' }">📑 方案工坊</router-link>
+        <router-link to="/knowledge" class="nav-link" :class="{ active: $route.name === 'knowledge' }">📚 知识库</router-link>
       </nav>
 
       <div class="flex items-center gap-3">

@@ -18,7 +18,7 @@ function apiProxyPlugin() {
       server.middlewares.use(async (req, res, next) => {
         try {
           const u = req.url || ''
-          if (u.startsWith('/api/data/') || u.startsWith('/api/state/') || u.startsWith('/api/workspace/')) {
+          if (u.startsWith('/api/data/') || u.startsWith('/api/state/') || u.startsWith('/api/workspace/') || u.startsWith('/api/kb/')) {
             await handleData(req, res)
           } else if (u.startsWith('/api/ai/')) {
             await handleAi(req, res)
