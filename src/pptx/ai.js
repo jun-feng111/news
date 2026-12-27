@@ -55,7 +55,41 @@ export function saveAiConfig(patch = {}) {
   } catch {
     // 无痕模式等场景写入失败时忽略
   }
+  pushAiConfigToCloud()
   return next
+}
+
+let aiCfgPushTimer = null
+function pushAiConfigToCloud() {
+  clearTimeout(aiCfgPushTimer)
+  aiCfgPushTimer = setTimeout(() => {
+    const c = getAiConfig()
+    fetch('/api/workspace/settings', {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ aiConfig: { model: c.model, targetPages: c.targetPages, audience: c.audience, tone: c.tone, faithful: c.faithful, auto: c.auto } }),
+    }).catch(() => {})
+  }, 800)
+}
+
+/** 从云端拉取 AI 偏好并合并（不同步 proxyBase） */
+export async function syncAiConfigFromCloud() {
+  try {
+    const ctrl = new AbortController()
+    const t = setTimeout(() => ctrl.abort(), 6000)
+    const res = await fetch('/api/workspace/settings', { cache: 'no-store', signal: ctrl.signal })
+    clearTimeout(t)
+    if (!res.ok) return false
+    const d = await res.json()
+    if (!d?.ok || !d.aiConfig || typeof d.aiConfig !== 'object') return false
+    const keys = Object.keys(d.aiConfig)
+    if (!keys.length) return true
+    const local = getAiConfig()
+    try { localStorage.setItem(CFG_KEY, JSON.stringify({ ...local, ...d.aiConfig, proxyBase: local.proxyBase })) } catch {}
+    return true
+  } catch {
+    return false
+  }
 }
 
 function apiUrl(path, proxyBase) {
@@ -125,6 +159,16 @@ export async function aiChat(opts = {}) {
   const proxyBase = opts.proxyBase !== undefined ? opts.proxyBase : cfg.proxyBase
   const model = opts.model || cfg.model || DEFAULT_MODEL
   const timeoutMs = opts.timeoutMs || 180000
+
+  // 传入 onDelta 回调时走流式接口，边生成边回调进度；失败自动回退非流式
+  if (typeof opts.onDelta === 'function') {
+    try {
+      return await aiChatStream({ ...opts, model, proxyBase, timeoutMs })
+    } catch {
+      // 流式失败回退常规接口
+    }
+  }
+
   const ctrl = new AbortController()
   const timer = setTimeout(() => ctrl.abort(), timeoutMs)
   try {
@@ -139,15 +183,68 @@ export async function aiChat(opts = {}) {
         max_tokens: opts.maxTokens || 4096,
         temperature: opts.temperature === undefined ? 0.2 : opts.temperature,
         json: !!opts.json,
+        ...(opts.noCache ? { cache: false } : {}),
       }),
     })
     const data = await readJson(res)
     if (!res.ok || !data.ok) throw new Error(explainHttpError(res.status, data))
-    return { content: data.content || '', reasoning: data.reasoning || '', usage: data.usage || null, model: data.model || model }
+    return { content: data.content || '', reasoning: data.reasoning || '', usage: data.usage || null, model: data.model || model, cached: !!data.cached }
   } catch (e) {
     if (e?.name === 'AbortError') throw new Error('模型响应超时，请重试或换一个更快的模型')
     if (e instanceof TypeError) throw new Error('无法连接 AI 代理：请确认站点通过 npm run serve 启动，且网络可访问腾讯云 TokenHub')
     throw e
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+async function aiChatStream(opts) {
+  const ctrl = new AbortController()
+  const timer = setTimeout(() => ctrl.abort(), opts.timeoutMs || 180000)
+  try {
+    const res = await fetch(apiUrl('chat/stream', opts.proxyBase), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      cache: 'no-store',
+      signal: ctrl.signal,
+      body: JSON.stringify({
+        model: opts.model,
+        messages: opts.messages,
+        max_tokens: opts.maxTokens || 4096,
+        temperature: opts.temperature === undefined ? 0.2 : opts.temperature,
+        json: !!opts.json,
+      }),
+    })
+    if (!res.ok || !res.body) throw new Error('流式接口不可用')
+    const reader = res.body.getReader()
+    const decoder = new TextDecoder()
+    let buf = ''
+    let content = ''
+    let reasoning = ''
+    for (;;) {
+      const { done, value } = await reader.read()
+      if (done) break
+      buf += decoder.decode(value, { stream: true })
+      const lines = buf.split('\n')
+      buf = lines.pop()
+      for (const line of lines) {
+        const s = line.trim()
+        if (!s.startsWith('data:')) continue
+        const d = s.slice(5).trim()
+        if (!d || d === '[DONE]') continue
+        try {
+          const j = JSON.parse(d)
+          if (j.content) content += j.content
+          if (j.reasoning) reasoning += j.reasoning
+          if (j.error) throw new Error(j.error)
+          opts.onDelta({ content: j.content || '', reasoning: j.reasoning || '', fullText: content })
+        } catch (e) {
+          if (e?.message && !e.message.startsWith('Unexpected')) throw e
+        }
+      }
+    }
+    if (!content) throw new Error('流式返回为空')
+    return { content, reasoning, usage: null, model: opts.model, streamed: true }
   } finally {
     clearTimeout(timer)
   }

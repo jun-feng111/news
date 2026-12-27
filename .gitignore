@@ -1,5 +1,7 @@
 node_modules/
 dist/
+.data/
+/assets/
 .workbuddy/
 *.log
 .DS_Store

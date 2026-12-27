@@ -66,11 +66,11 @@ const route = useRoute()
 const { articles, loading, loadData } = useArticles()
 const { favorites, toggle } = useFavorites()
 
-const article = computed(() => articles.value.find(a => a.id === route.params.id))
+const remoteMeta = ref(null)
+const article = computed(() => articles.value.find(a => a.id === route.params.id) || remoteMeta.value)
 const isFavorite = computed(() => favorites.value.includes(route.params.id))
 const catStyle = computed(() => getCategoryStyle(article.value?.category))
 
-// 详情页正文：按需从 full/<id>.json 加载（保持首屏精简，避免一次性下载全部正文）
 const fullBody = ref('')
 const fullLoading = ref(false)
 const fullBodyIsZh = ref(false)
@@ -81,6 +81,19 @@ async function loadFull(id) {
   fullLoading.value = true
   fullBody.value = ''
   try {
+    // 优先云端 SQLite 接口（2.8 万篇全文都在库里，也能支持从全文检索直接点进非列表文章）
+    try {
+      const apiRes = await fetch(`/api/data/articles/${encodeURIComponent(id)}`, { cache: 'no-store' })
+      if (apiRes.ok) {
+        const d = await apiRes.json()
+        if (d.ok && d.article) {
+          if (!articles.value.some(a => a.id === id)) remoteMeta.value = d.article
+          fullBody.value = d.body || ''
+          fullBodyIsZh.value = !!d.isZh
+          return
+        }
+      }
+    } catch {}
     const res = await fetch(`./public/data/full/${id}.json`)
     if (!res.ok) return
     const data = await res.json()

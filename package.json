@@ -6,6 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:server": "node scripts/sync-build.mjs",
+    "build:single": "node scripts/sync-build.mjs --single",
+    "index": "node scripts/build-index.mjs",
+    "pipeline": "node scripts/server-pipeline.mjs",
     "preview": "vite preview",
     "serve": "node serve.mjs",
     "collect": "node scripts/collect-rss.js",

@@ -24,10 +24,15 @@
       </button>
     </div>
 
-    <div v-if="loading" class="flex justify-center py-20">
+    <div class="flex flex-wrap items-center gap-3 mb-4 text-xs" style="color: var(--text-muted)">
+      <span v-if="useServer" class="fts-badge">云端全文检索已启用 · 覆盖 {{ serverStatsTotal || '全部已收录' }} 篇正文（不止列表精选）</span>
+      <span v-else>本地列表检索模式</span>
+    </div>
+
+    <div v-if="displayLoading" class="flex justify-center py-20">
       <el-icon class="is-loading" :size="40" style="color: var(--text-muted)"><Loading /></el-icon>
     </div>
-    <div v-else-if="filteredArticles.length === 0" class="text-center py-20" style="color: var(--text-muted)">
+    <div v-else-if="displayTotal === 0" class="text-center py-20" style="color: var(--text-muted)">
       {{ t('articles.empty') }}
     </div>
     <div v-else>
@@ -44,7 +49,7 @@
         <el-pagination
           v-model:current-page="currentPage"
           :page-size="pageSize"
-          :total="filteredArticles.length"
+          :total="displayTotal"
           layout="prev, pager, next"
         />
       </div>
@@ -53,7 +58,7 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { Search } from '@element-plus/icons-vue'
 import ArticleCard from '../components/ArticleCard.vue'
@@ -69,7 +74,50 @@ const pageSize = 18
 const activeCat = ref('全部')
 const allCats = ['全部', ...getAllCategories()]
 
-const filteredArticles = computed(() => {
+// 云端检索状态；若服务端没有该接口（如静态部署），自动回退为纯前端过滤
+const useServer = ref(false)
+const serverItems = ref([])
+const serverTotal = ref(0)
+const serverStatsTotal = ref(0)
+const serverLoading = ref(false)
+
+async function fetchServerData() {
+  if (!useServer.value) return
+  serverLoading.value = true
+  try {
+    const params = new URLSearchParams({
+      q: searchQuery.value.trim(),
+      category: activeCat.value === '全部' ? '' : activeCat.value,
+      sort: sortBy.value,
+      page: String(currentPage.value),
+      size: String(pageSize),
+    })
+    const res = await fetch(`/api/data/articles?${params}`, { cache: 'no-store' })
+    if (!res.ok) throw new Error(String(res.status))
+    const d = await res.json()
+    serverItems.value = d.items || []
+    serverTotal.value = d.total || 0
+  } catch {
+    useServer.value = false
+  } finally {
+    serverLoading.value = false
+  }
+}
+
+async function probeServer() {
+  try {
+    const res = await fetch('/api/data/articles?size=1&page=1', { cache: 'no-store' })
+    if (!res.ok) return
+    const d = await res.json()
+    if (typeof d.total === 'number') {
+      useServer.value = true
+      serverStatsTotal.value = d.total
+      await fetchServerData()
+    }
+  } catch {}
+}
+
+const localFiltered = computed(() => {
   let result = [...articles.value]
   if (activeCat.value !== '全部') {
     result = result.filter(a => a.category === activeCat.value)
@@ -90,15 +138,40 @@ const filteredArticles = computed(() => {
   return result
 })
 
+const displayLoading = computed(() => useServer.value ? serverLoading.value : loading.value)
+const displayTotal = computed(() => useServer.value ? serverTotal.value : localFiltered.value.length)
 const pagedArticles = computed(() => {
+  if (useServer.value) return serverItems.value
   const start = (currentPage.value - 1) * pageSize
-  return filteredArticles.value.slice(start, start + pageSize)
+  return localFiltered.value.slice(start, start + pageSize)
 })
 
-onMounted(() => loadData())
+let debounceTimer = null
+watch([searchQuery, activeCat, sortBy], () => {
+  currentPage.value = 1
+  if (!useServer.value) return
+  clearTimeout(debounceTimer)
+  debounceTimer = setTimeout(fetchServerData, 250)
+})
+watch(currentPage, () => {
+  if (useServer.value) fetchServerData()
+})
+
+onMounted(() => {
+  loadData()
+  probeServer()
+})
 </script>
 
 <style scoped>
+.fts-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  color: var(--accent-blue);
+  background: rgba(91, 141, 239, 0.1);
+  border: 1px solid rgba(91, 141, 239, 0.25);
+}
 .filter-pill {
   padding: 5px 14px;
   border-radius: 999px;

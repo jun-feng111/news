@@ -3,23 +3,31 @@ import vue from '@vitejs/plugin-vue'
 import { viteSingleFile } from 'vite-plugin-singlefile'
 import { fileURLToPath } from 'node:url'
 import { createAiHandler } from './server/ai-proxy.mjs'
+import { createDataApiHandler } from './server/data-api.mjs'
 
 const rootDir = fileURLToPath(new URL('.', import.meta.url))
+// 有服务器后用分包构建（路由懒加载 + 资源长缓存 + 浏览器并行下载）；静态单文件场景设 SINGLE_FILE=1 即可回退
+const useSingleFile = process.env.SINGLE_FILE === '1'
 
-// 开发模式（npm run dev）下同样提供 /api/ai 代理，复用本地 Key
-function aiProxyPlugin() {
+function apiProxyPlugin() {
   return {
-    name: 'local-ai-proxy',
+    name: 'local-api-proxy',
     configureServer(server) {
       const handleAi = createAiHandler({ rootDir })
-      server.middlewares.use((req, res, next) => {
-        if (req.url && req.url.startsWith('/api/ai/')) {
-          handleAi(req, res).catch((e) => {
-            res.statusCode = 500
-            res.end(String(e?.message || e))
-          })
-        } else {
-          next()
+      const handleData = createDataApiHandler({ rootDir })
+      server.middlewares.use(async (req, res, next) => {
+        try {
+          const u = req.url || ''
+          if (u.startsWith('/api/data/') || u.startsWith('/api/state/') || u.startsWith('/api/workspace/')) {
+            await handleData(req, res)
+          } else if (u.startsWith('/api/ai/')) {
+            await handleAi(req, res)
+          } else {
+            next()
+          }
+        } catch (e) {
+          res.statusCode = 500
+          res.end(String(e?.message || e))
         }
       })
     },
@@ -27,13 +35,23 @@ function aiProxyPlugin() {
 }
 
 export default defineConfig({
-  plugins: [vue(), viteSingleFile(), aiProxyPlugin()],
+  plugins: [...(useSingleFile ? [viteSingleFile()] : []), vue(), apiProxyPlugin()],
   base: './',
   build: {
     outDir: 'dist',
-    emptyOutDir: false,
+    copyPublicDir: false,
+    emptyOutDir: true,
+    chunkSizeWarningLimit: 1500,
     rollupOptions: {
       input: 'src/entry.html',
+      output: {
+        manualChunks(id) {
+          if (!useSingleFile) {
+            if (id.includes('node_modules/element-plus') || id.includes('node_modules/@element-plus')) return 'vendor-element'
+            if (id.includes('node_modules/vue') || id.includes('node_modules/@vue')) return 'vendor-vue'
+          }
+        },
+      },
     },
   },
 })

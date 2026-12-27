@@ -4,9 +4,36 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
+import crypto from 'node:crypto'
+import * as dbm from './db.mjs'
 
 const DEFAULT_BASE = 'https://tokenhub.tencentmaas.com/v1'
 const DEFAULT_MODEL = 'deepseek-v4.1-flash'
+const CACHE_TTL_MS = Number(process.env.AI_CACHE_TTL_MS) || 24 * 3600 * 1000
+const MAX_CONCURRENCY = Number(process.env.AI_MAX_CONCURRENCY) || 4
+
+// 简单并发信号量：2G 内存小机上避免多标签页同时打满上游限流
+const semState = { active: 0, queue: [] }
+async function runLimited(fn, maxConcurrent = MAX_CONCURRENCY) {
+  if (semState.active >= maxConcurrent) {
+    await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => reject(new Error('AI 请求排队超时，请稍后重试')), 150000)
+      semState.queue.push(() => { clearTimeout(timer); resolve() })
+    })
+  }
+  semState.active++
+  try {
+    return await fn()
+  } finally {
+    semState.active--
+    const next = semState.queue.shift()
+    if (next) next()
+  }
+}
+
+function safeDb(fn, fallback = null) {
+  try { return fn() } catch { return fallback }
+}
 
 // 与「20 款模型免费体验包」对应的常用对话模型（界面下拉展示顺序）
 export const CURATED_MODELS = [
@@ -131,27 +158,52 @@ export function createAiHandler(options = {}) {
       throw err
     }
     const url = `${cfg.base}${pathname}`
-    const res = await fetch(url, {
-      ...init,
-      headers: {
-        Authorization: `Bearer ${cfg.key}`,
-        ...(init.headers || {}),
-      },
-      signal: init.signal || AbortSignal.timeout(150000),
-    })
-    let data = null
-    try {
-      data = await res.json()
-    } catch {
-      data = null
+    const maxRetry = pathname === '/chat/completions' ? 2 : 0
+    let lastErr = null
+    for (let attempt = 0; attempt <= maxRetry; attempt++) {
+      if (attempt > 0) await new Promise(r => setTimeout(r, attempt === 1 ? 1800 : 4500))
+      const isStream = init.stream === true
+      const ctrl = new AbortController()
+      const timer = setTimeout(() => ctrl.abort(new Error('timeout')), init.timeoutMs || 180000)
+      try {
+        const res = await fetch(url, {
+          ...init,
+          headers: {
+            Authorization: `Bearer ${cfg.key}`,
+            ...(init.headers || {}),
+          },
+          signal: init.signal || ctrl.signal,
+        })
+        if (isStream) {
+          clearTimeout(timer)
+          if (!res.ok) {
+            const errData = await res.json().catch(() => null)
+            const err = new Error(friendlyUpstreamError(res.status, errData))
+            err.status = res.status
+            if ((res.status === 429 || res.status >= 500) && attempt < maxRetry) { lastErr = err; continue }
+            throw err
+          }
+          return res
+        }
+        let data = null
+        try { data = await res.json() } catch { data = null }
+        clearTimeout(timer)
+        if (!res.ok) {
+          const err = new Error(friendlyUpstreamError(res.status, data))
+          err.status = res.status
+          err.upstream = data
+          if ((res.status === 429 || res.status >= 500) && attempt < maxRetry) { lastErr = err; continue }
+          throw err
+        }
+        return data
+      } catch (e) {
+        clearTimeout(timer)
+        lastErr = e
+        const retryable = e.status === 429 || (e.status >= 500) || e.name === 'AbortError' || e.name === 'TimeoutError' || e instanceof TypeError
+        if (!retryable || attempt >= maxRetry) throw e
+      }
     }
-    if (!res.ok) {
-      const err = new Error(friendlyUpstreamError(res.status, data))
-      err.status = res.status
-      err.upstream = data
-      throw err
-    }
-    return data
+    throw lastErr || new Error('上游请求失败')
   }
 
   return async function handleAiRequest(req, res) {
@@ -218,7 +270,19 @@ export function createAiHandler(options = {}) {
         return true
       }
 
-      if (route === 'chat' && req.method === 'POST') {
+      if (route === 'stats' && req.method === 'GET') {
+        const s = safeDb(() => dbm.getAiStats(rootDir), { ok: false, error: '数据库统计暂不可用' })
+        sendJson(res, 200, s, cors.origin)
+        return true
+      }
+
+      if (route === 'cache/clear' && req.method === 'POST') {
+        safeDb(() => dbm.clearAiCache(rootDir))
+        sendJson(res, 200, { ok: true }, cors.origin)
+        return true
+      }
+
+      if ((route === 'chat' || route === 'chat/stream') && req.method === 'POST') {
         const body = await readBody(req)
         const messages = Array.isArray(body.messages) ? body.messages.filter((m) => m && m.role && typeof m.content === 'string') : []
         if (!messages.length) {
@@ -233,25 +297,123 @@ export function createAiHandler(options = {}) {
         }
         const maxTokens = Math.max(64, Math.min(Number(body.max_tokens) || 4096, 12000))
         const temperature = typeof body.temperature === 'number' ? Math.max(0, Math.min(body.temperature, 1.2)) : 0.2
+        const isStream = route === 'chat/stream' || body.stream === true
+        const thinking = body.thinking === true
+        const wantJson = !!body.json
+        const useCache = !isStream && !thinking && body.cache !== false
+
+        const cacheKey = crypto.createHash('sha256').update(JSON.stringify({
+          model, messages: messages.map((m) => ({ role: m.role, content: String(m.content) })),
+          maxTokens, temperature, json: wantJson, thinking,
+        })).digest('hex')
+
+        // 命中缓存：毫秒返回，不消耗上游 Token
+        if (useCache) {
+          const hit = safeDb(() => dbm.getAiCache(rootDir, cacheKey, CACHE_TTL_MS))
+          if (hit) {
+            safeDb(() => dbm.recordAiUsage(rootDir, {
+              model, promptTokens: hit.usage?.prompt_tokens || 0, completionTokens: hit.usage?.completion_tokens || 0,
+              totalTokens: hit.usage?.total_tokens || 0, cached: true, ok: true, durationMs: 5,
+            }))
+            sendJson(res, 200, hit, cors.origin)
+            return true
+          }
+        }
+
+        const t0 = Date.now()
         const basePayload = {
           model,
           messages: messages.map((m) => ({ role: m.role, content: String(m.content) })),
           max_tokens: maxTokens,
           temperature,
-          stream: false,
+          stream: isStream,
         }
-        if (body.thinking === true) basePayload.thinking = { type: 'enabled' }
-        if (body.json) basePayload.response_format = { type: 'json_object' }
+        if (thinking) basePayload.thinking = { type: 'enabled' }
+        if (wantJson) basePayload.response_format = { type: 'json_object' }
 
-        // 不同模型对 thinking / response_format 的支持不一致：先按最优参数请求，被上游拒绝时逐项降级重试
         const attempts = []
-        if (body.thinking === true) {
+        if (thinking) {
           attempts.push(basePayload)
         } else {
           attempts.push({ ...basePayload, thinking: { type: 'disabled' } })
           attempts.push(basePayload)
         }
-        if (body.json) attempts.push({ ...basePayload, response_format: undefined })
+        if (wantJson) attempts.push({ ...basePayload, response_format: undefined })
+
+        // 流式 SSE：直接把 TokenHub 的增量转成简洁 JSON 事件流，边生成边显示
+        if (isStream) {
+          let lastErr = null
+          let upRes = null
+          for (let idx = 0; idx < attempts.length; idx++) {
+            const payload = { ...attempts[idx] }
+            if (payload.response_format === undefined) delete payload.response_format
+            try {
+              upRes = await upstream('/chat/completions', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload),
+                stream: true,
+              })
+              lastErr = null
+              break
+            } catch (e) {
+              lastErr = e
+              if (!(e.status === 400 || e.status === 422)) throw e
+              const msg = String(e.message || '')
+              if (/temperature/i.test(msg) && payload.temperature !== 1) {
+                attempts.push({ ...payload, temperature: 1 })
+                continue
+              }
+              if (!/thinking|response_format|json|reasoning|parameter|invalid|rejected|request/i.test(msg)) throw e
+            }
+          }
+          if (!upRes || lastErr) throw (lastErr || new Error('模型未返回流式内容'))
+
+          res.writeHead(200, {
+            'Content-Type': 'text/event-stream; charset=utf-8',
+            'Cache-Control': 'no-cache, no-transform',
+            'Connection': 'keep-alive',
+            ...(cors.origin ? { 'Access-Control-Allow-Origin': cors.origin } : {}),
+          })
+          let content = ''
+          let usage = null
+          let buf = ''
+          const decoder = new TextDecoder()
+          try {
+            for await (const chunk of upRes.body) {
+              buf += decoder.decode(chunk, { stream: true })
+              const lines = buf.split('\n')
+              buf = lines.pop()
+              for (const line of lines) {
+                const s = line.trim()
+                if (!s.startsWith('data:')) continue
+                const dataStr = s.slice(5).trim()
+                if (!dataStr || dataStr === '[DONE]') continue
+                try {
+                  const j = JSON.parse(dataStr)
+                  const delta = j.choices?.[0]?.delta || {}
+                  const piece = delta.content || ''
+                  const reason = delta.reasoning_content || ''
+                  if (piece || reason) {
+                    content += piece
+                    res.write(`data: ${JSON.stringify({ content: piece, reasoning: reason })}\n\n`)
+                  }
+                  if (j.usage) usage = j.usage
+                } catch {}
+              }
+            }
+          } catch (e) {
+            res.write(`data: ${JSON.stringify({ error: e.message || '流中断' })}\n\n`)
+          }
+          res.write('data: [DONE]\n\n')
+          res.end()
+          safeDb(() => dbm.recordAiUsage(rootDir, {
+            model, promptTokens: usage?.prompt_tokens || 0, completionTokens: usage?.completion_tokens || 0,
+            totalTokens: usage?.total_tokens || (content ? Math.round(content.length / 2) : 0),
+            cached: false, ok: !!content, durationMs: Date.now() - t0,
+          }))
+          return true
+        }
 
         let data = null
         let lastErr = null
@@ -260,11 +422,11 @@ export function createAiHandler(options = {}) {
           const payload = { ...attempts[idx++] }
           if (payload.response_format === undefined) delete payload.response_format
           try {
-            data = await upstream('/chat/completions', {
+            data = await runLimited(() => upstream('/chat/completions', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify(payload),
-            })
+            }))
             lastErr = null
             break
           } catch (e) {
@@ -287,19 +449,24 @@ export function createAiHandler(options = {}) {
           sendJson(res, 502, { ok: false, error: '模型未返回有效内容' }, cors.origin)
           return true
         }
-        sendJson(
-          res,
-          200,
-          {
-            ok: true,
-            content: choice.message.content || '',
-            reasoning: choice.message.reasoning_content || '',
-            finishReason: choice.finish_reason || '',
-            usage: data.usage || null,
-            model: data.model || model,
-          },
-          cors.origin,
-        )
+        const out = {
+          ok: true,
+          content: choice.message.content || '',
+          reasoning: choice.message.reasoning_content || '',
+          finishReason: choice.finish_reason || '',
+          usage: data.usage || null,
+          model: data.model || model,
+          cached: false,
+        }
+        if (useCache && out.content) safeDb(() => dbm.setAiCache(rootDir, cacheKey, out.model, out))
+        safeDb(() => dbm.recordAiUsage(rootDir, {
+          model: out.model,
+          promptTokens: data.usage?.prompt_tokens || 0,
+          completionTokens: data.usage?.completion_tokens || 0,
+          totalTokens: data.usage?.total_tokens || 0,
+          cached: false, ok: true, durationMs: Date.now() - t0,
+        }))
+        sendJson(res, 200, out, cors.origin)
         return true
       }
 

@@ -144,7 +144,7 @@
 
       <div class="history-block mt-6 pt-5" style="border-top: 1px dashed var(--border)">
         <div class="flex flex-wrap items-center gap-2 mb-3">
-          <span class="field-group-title !mb-0">历史方案（保存在本机浏览器，最多 12 份）</span>
+          <span class="field-group-title !mb-0">历史方案（{{ historyCloud ? '已开启云端同步，换电脑也能恢复' : '本机缓存' }}，最多 50 份）</span>
           <span class="flex-1"></span>
           <button v-if="historyList.length" class="ghost-btn small" @click="onClearHistory">清空历史</button>
         </div>
@@ -516,11 +516,11 @@ import { analyzeDocument, DOMAINS, SOLUTION_BY_TAG } from '../pptx/analyze.js'
 import { fileToDataUrl, compressImage, autoTagImage, IMAGE_TAGS, buildSchematicMap } from '../pptx/assets.js'
 import { buildDeck } from '../pptx/deckbuilder.js'
 import { LAYOUT_LABELS, pageSummary } from '../pptx/template.js'
-import { checkAiStatus, fetchAiModels, getAiConfig, saveAiConfig, DEFAULT_AI_MODELS } from '../pptx/ai.js'
+import { checkAiStatus, fetchAiModels, getAiConfig, saveAiConfig, DEFAULT_AI_MODELS, syncAiConfigFromCloud } from '../pptx/ai.js'
 import { aiAnalyzeDocument, aiGenerateOutline, buildAiDeck, outlineStats } from '../pptx/aideck.js'
 import PptStyleBar from './PptStyleBar.vue'
 import { pptStyle, pptStyleOptions, pptStyleTemplateOutline, pptCloneOptions, pptBlueprint } from '../pptx/template-style.js'
-import { listHistory, saveHistory, removeHistory, clearHistory } from '../pptx/history.js'
+import { listHistory, saveHistory, removeHistory, clearHistory, syncHistoryFromCloud, getHistoryRecord, isHistoryCloud } from '../pptx/history.js'
 
 const MAX_ASSETS = 30
 const TAG_OPTIONS = [...Object.keys(SOLUTION_BY_TAG).filter((t) => t !== '综合要求'), '综合要求']
@@ -615,6 +615,13 @@ const audience = ref(aiCfg.audience || 'leadership')
 const tone = ref(aiCfg.tone || 'standard')
 const faithful = ref(aiCfg.faithful !== false)
 const historyList = ref(listHistory())
+const historyCloud = ref(false)
+onMounted(async () => {
+  syncAiConfigFromCloud().catch(() => {})
+  const items = await syncHistoryFromCloud()
+  historyList.value = items
+  historyCloud.value = isHistoryCloud()
+})
 const aiBusy = ref('')
 const aiAnalysisUsed = ref(false)
 const aiLocalBackup = ref(null)
@@ -926,8 +933,8 @@ function onGenChange() {
   })
 }
 
-function restoreHistory(id) {
-  const h = listHistory().find((x) => x.id === id)
+async function restoreHistory(id) {
+  const h = await getHistoryRecord(id)
   if (!h) return
   error.value = ''
   historyList.value = listHistory()
