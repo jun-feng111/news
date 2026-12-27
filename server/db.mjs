@@ -784,11 +784,27 @@ export function searchKb(rootDir, query, { limit = 6, kind = '' } = {}) {
 
 export function getKbContext(rootDir, query, { limit = 5, maxChars = 4200 } = {}) {
   const cap = Math.max(800, Math.min(12000, Number(maxChars) || 4200))
-  const { items } = searchKb(rootDir, query, { limit })
+  const safeLimit = Math.max(1, Math.min(12, Number(limit) || 5))
+  const { items } = searchKb(rootDir, query, { limit: Math.min(30, safeLimit * 4) })
+  // 按文档轮流取样：优先覆盖不同资料，避免单一长文档霸占全部引用位
+  const groups = new Map()
+  for (const it of items) {
+    if (!groups.has(it.docId)) groups.set(it.docId, [])
+    groups.get(it.docId).push(it)
+  }
+  const ordered = []
+  const groupList = [...groups.values()]
+  for (let round = 0; ordered.length < safeLimit; round++) {
+    let added = false
+    for (const g of groupList) {
+      if (g[round] && ordered.length < safeLimit) { ordered.push(g[round]); added = true }
+    }
+    if (!added) break
+  }
   const blocks = []
   const sources = []
   let used = 0
-  items.forEach((it, i) => {
+  ordered.forEach((it, i) => {
     const piece = `[资料${i + 1}] 来源：${it.title}（${it.kindLabel}，第 ${it.seq} 段）\n${it.content}`
     if (used + piece.length > cap && blocks.length > 0) return
     const slice = piece.slice(0, cap - used)
