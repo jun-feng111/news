@@ -51,12 +51,12 @@ function drawBase(pptx, slide, page, ctx) {
 
   // 标题区
   box(pptx, slide, MX, 0.5, 0.085, 0.5, t.sky)
-  text(slide, page.title, { x: MX + 0.24, y: 0.38, w: 7.1, h: 0.64, fontSize: 23, bold: true, color: t.ink, valign: 'middle', fit: 'shrink' })
+  text(slide, page.title, { x: MX + 0.24, y: 0.38, w: ctx.sectionLabel ? 5.72 : 8.3, h: 0.64, fontSize: page.titleFs || 23, bold: true, color: t.ink, valign: 'middle', fit: 'shrink' })
   if (ctx.sectionLabel) {
     text(slide, ctx.sectionLabel, { x: 6.8, y: 0.48, w: 2.58, h: 0.3, fontSize: 9.5, color: t.muted, align: 'right', valign: 'middle', fit: 'shrink' })
   }
   if (page.lead) {
-    text(slide, page.lead, { x: MX, y: 1.13, w: CW, h: 0.34, fontSize: 12, color: t.body, valign: 'middle', fit: 'shrink' })
+    text(slide, page.lead, { x: MX, y: 1.13, w: CW, h: 0.34, fontSize: page.leadFs || 12, color: t.body, valign: 'middle', fit: 'shrink' })
   }
 
   // 页脚
@@ -120,7 +120,7 @@ function renderToc(pptx, slide, page, ctx) {
   drawBase(pptx, slide, page, ctx)
   const items = page.items || []
   const rows = Math.ceil(items.length / 2)
-  const top = 1.42
+  const top = page.lead ? 1.54 : 1.42
   const bottom = 4.98
   const rowH = (bottom - top) / Math.max(rows, 1)
   const colGap = 0.36
@@ -143,9 +143,9 @@ function renderSection(pptx, slide, page, ctx) {
   slide.addShape(pptx.ShapeType.ellipse, { x: -1.2, y: 3.7, w: 3.4, h: 3.4, fill: { color: t.cyan, transparency: 90 }, line: { color: t.cyan, transparency: 100 } })
   text(slide, page.no || '', { x: 0.78, y: 1.62, w: 2.0, h: 1.35, fontSize: 80, bold: true, color: t.sky, valign: 'middle' })
   box(pptx, slide, 2.78, 1.78, 0.03, 1.05, t.sky)
-  text(slide, page.title, { x: 3.08, y: 1.66, w: 6.2, h: 0.72, fontSize: 30, bold: true, color: t.white, valign: 'middle', fit: 'shrink' })
+  text(slide, page.title, { x: 3.08, y: 1.66, w: 6.2, h: 0.72, fontSize: page.titleFs || 30, bold: true, color: t.white, valign: 'middle', fit: 'shrink' })
   if (page.subtitle) text(slide, page.subtitle, { x: 3.1, y: 2.44, w: 6.0, h: 0.56, fontSize: 12.5, color: t.onDarkSub || 'A9C2D8', valign: 'top', fit: 'shrink' })
-  text(slide, page.pageNo || '', { x: 8.58, y: 5.27, w: 0.8, h: 0.22, fontSize: 8.5, color: t.onDarkDim || '5E7A94', align: 'right', valign: 'middle' })
+  text(slide, `${ctx.pageNo} / ${ctx.total}`, { x: 8.58, y: 5.27, w: 0.8, h: 0.22, fontSize: 8.5, color: t.onDarkDim || '5E7A94', align: 'right', valign: 'middle' })
 }
 
 function renderBullets(pptx, slide, page, ctx) {
@@ -161,9 +161,9 @@ function renderBullets(pptx, slide, page, ctx) {
     const obj = typeof it === 'string' ? { title: it, desc: '' } : it
     const y = top + i * rowH
     box(pptx, slide, MX + 0.02, y + 0.07, 0.055, obj.desc ? 0.44 : 0.26, i % 2 ? t.cyan : t.sky)
-    text(slide, obj.title, { x: MX + 0.24, y, w: CW - 0.3, h: 0.32, fontSize: obj.desc ? 14 : 13, bold: true, color: t.ink, valign: 'top', fit: 'shrink' })
+    text(slide, obj.title, { x: MX + 0.24, y, w: CW - 0.3, h: 0.32, fontSize: obj.titleFs || (obj.desc ? 14 : 13), bold: true, color: t.ink, valign: 'top', fit: 'shrink' })
     if (obj.desc) {
-      text(slide, obj.desc, { x: MX + 0.24, y: y + 0.33, w: CW - 0.3, h: rowH - 0.36, fontSize: rowH < 0.62 ? 10 : 11, color: t.body, valign: 'top', lineSpacingMultiple: 1.18 })
+      text(slide, obj.desc, { x: MX + 0.24, y: y + 0.33, w: CW - 0.3, h: rowH - 0.36, fontSize: obj.descFs || (rowH < 0.62 ? 10 : 11), color: t.body, valign: 'top', lineSpacingMultiple: 1.18, fit: 'shrink' })
     }
   })
   if (page.note) text(slide, page.note, { x: MX, y: 4.82, w: CW, h: 0.28, fontSize: 9.5, color: t.muted, valign: 'middle', fit: 'shrink' })
@@ -184,9 +184,9 @@ function renderCards(pptx, slide, page, ctx) {
     const x = MX + i * (w + gap)
     box(pptx, slide, x, top, w, h, t.softAlt, { round: true, radius: 0.08, lineColor: t.line })
     box(pptx, slide, x + 0.02, top, w - 0.04, 0.07, i % 2 === 0 ? t.sky : t.cyan)
-    text(slide, it.no || String(i + 1).padStart(2, '0'), { x: x + 0.2, y: top + 0.24, w: w - 0.4, h: 0.34, fontSize: 18, bold: true, color: t.sky, valign: 'middle' })
-    text(slide, it.title, { x: x + 0.2, y: top + 0.66, w: w - 0.4, h: 0.54, fontSize: 14, bold: true, color: t.ink, valign: 'top', fit: 'shrink' })
-    text(slide, it.desc, { x: x + 0.2, y: top + 1.3, w: w - 0.4, h: h - 1.46, fontSize: 10, color: t.body, valign: 'top', lineSpacingMultiple: 1.22 })
+    text(slide, it.no || String((page.itemStart || 0) + i + 1).padStart(2, '0'), { x: x + 0.2, y: top + 0.24, w: w - 0.4, h: 0.34, fontSize: 18, bold: true, color: t.sky, valign: 'middle' })
+    text(slide, it.title, { x: x + 0.2, y: top + 0.66, w: w - 0.4, h: 0.54, fontSize: it.titleFs || 14, bold: true, color: t.ink, valign: 'top', fit: 'shrink' })
+    text(slide, it.desc, { x: x + 0.2, y: top + 1.3, w: w - 0.4, h: h - 1.46, fontSize: it.descFs || 10, color: t.body, valign: 'top', lineSpacingMultiple: 1.22, fit: 'shrink' })
   })
   if (page.note) text(slide, page.note, { x: MX, y: 4.82, w: CW, h: 0.28, fontSize: 9.5, color: t.muted, valign: 'middle', fit: 'shrink' })
 }
@@ -205,9 +205,9 @@ function renderStats(pptx, slide, page, ctx) {
   items.forEach((it, i) => {
     const x = MX + i * (w + gap)
     box(pptx, slide, x, top, w, h, t.soft, { round: true, radius: 0.08, lineColor: t.line })
-    text(slide, it.value, { x: x + 0.12, y: top + 0.28, w: w - 0.24, h: 0.8, fontSize: n >= 4 ? 25 : 30, bold: true, color: t.primary, align: 'center', valign: 'middle', fit: 'shrink' })
+    text(slide, it.value, { x: x + 0.12, y: top + 0.28, w: w - 0.24, h: 0.8, fontSize: it.valueFs || (n >= 4 ? 25 : 30), bold: true, color: t.primary, align: 'center', valign: 'middle', fit: 'shrink' })
     text(slide, it.label, { x: x + 0.12, y: top + 1.14, w: w - 0.24, h: 0.32, fontSize: 12, bold: true, color: t.ink, align: 'center', valign: 'middle', fit: 'shrink' })
-    if (it.desc) text(slide, it.desc, { x: x + 0.12, y: top + 1.5, w: w - 0.24, h: 0.5, fontSize: 9.5, color: t.body, align: 'center', valign: 'top' })
+    if (it.desc) text(slide, it.desc, { x: x + 0.12, y: top + 1.5, w: w - 0.24, h: 0.5, fontSize: it.descFs || 9.5, color: t.body, align: 'center', valign: 'top', fit: 'shrink' })
   })
   if (page.note) text(slide, page.note, { x: MX, y: 4.6, w: CW, h: 0.32, fontSize: 9.3, color: t.muted, valign: 'middle', fit: 'shrink' })
 }
@@ -228,7 +228,7 @@ function renderCompare(pptx, slide, page, ctx) {
     box(pptx, slide, p.x + 0.02, top, pw - 0.04, 0.58, p.head)
     text(slide, p.data.title, { x: p.x + 0.2, y: top + 0.08, w: pw - 0.4, h: 0.42, fontSize: 15.5, bold: true, color: t.white, align: 'center', valign: 'middle', fit: 'shrink' })
     const lines = (p.data.items || []).map((s) => `•   ${s}`).join('\n')
-    text(slide, lines, { x: p.x + 0.28, y: top + 0.78, w: pw - 0.56, h: h - 0.94, fontSize: 11.5, color: t.ink, valign: 'top', lineSpacingMultiple: 1.55, fit: 'shrink' })
+    text(slide, lines, { x: p.x + 0.28, y: top + 0.78, w: pw - 0.56, h: h - 0.94, fontSize: page.compareFs || 11.5, color: t.ink, valign: 'top', lineSpacingMultiple: 1.55, fit: 'shrink' })
   })
   const cx = MX + CW / 2
   const cy = top + h / 2
@@ -256,8 +256,8 @@ function renderTimeline(pptx, slide, page, ctx) {
     text(slide, s.no || String(i + 1).padStart(2, '0'), { x: cx - 0.29, y: cy - 0.29, w: 0.58, h: 0.58, fontSize: 12.5, bold: true, color: t.white, align: 'center', valign: 'middle' })
     const titleStr = String(s.title || '')
     const titleFont = dense ? (titleStr.length >= 9 ? 10.2 : titleStr.length >= 7 ? 11 : 11.5) : titleStr.length >= 11 ? 12.5 : 13.5
-    text(slide, s.title, { x: cx - colW / 2 + 0.05, y: cy + 0.4, w: colW - 0.1, h: dense ? 0.58 : 0.38, fontSize: titleFont, bold: true, color: t.ink, align: 'center', valign: 'top', fit: 'shrink', lineSpacingMultiple: 1.05 })
-    if (s.desc) text(slide, s.desc, { x: cx - colW / 2 + 0.08, y: cy + (dense ? 1.0 : 0.8), w: colW - 0.16, h: dense ? 1.0 : 1.15, fontSize: dense ? 8.8 : 9.8, color: t.body, align: 'center', valign: 'top', lineSpacingMultiple: 1.15 })
+    text(slide, s.title, { x: cx - colW / 2 + 0.05, y: cy + 0.4, w: colW - 0.1, h: dense ? 0.58 : 0.38, fontSize: s.titleFs || titleFont, bold: true, color: t.ink, align: 'center', valign: 'top', fit: 'shrink', lineSpacingMultiple: 1.05 })
+    if (s.desc) text(slide, s.desc, { x: cx - colW / 2 + 0.08, y: cy + (dense ? 1.0 : 0.8), w: colW - 0.16, h: dense ? 1.0 : 1.15, fontSize: s.descFs || (dense ? 8.8 : 9.8), color: t.body, align: 'center', valign: 'top', lineSpacingMultiple: 1.15, fit: 'shrink' })
   })
   if (page.note) text(slide, page.note, { x: MX, y: 4.82, w: CW, h: 0.28, fontSize: 9.3, color: t.muted, valign: 'middle', fit: 'shrink' })
 }
@@ -324,8 +324,8 @@ function renderCases(pptx, slide, page, ctx) {
     const y = top + r * (h + gap)
     box(pptx, slide, x, y, w, h, t.softAlt, { round: true, radius: 0.07, lineColor: t.line })
     box(pptx, slide, x + 0.02, y + 0.2, 0.055, 0.32, t.sky)
-    text(slide, it.name, { x: x + 0.22, y: y + 0.15, w: w - 0.4, h: 0.36, fontSize: 14, bold: true, color: t.ink, valign: 'middle', fit: 'shrink' })
-    text(slide, it.desc, { x: x + 0.22, y: y + 0.56, w: w - 0.42, h: h - 1.12, fontSize: 10, color: t.body, valign: 'top', lineSpacingMultiple: 1.2 })
+    text(slide, it.name, { x: x + 0.22, y: y + 0.15, w: w - 0.4, h: 0.36, fontSize: it.nameFs || 14, bold: true, color: t.ink, valign: 'middle', fit: 'shrink' })
+    text(slide, it.desc, { x: x + 0.22, y: y + 0.56, w: w - 0.42, h: h - 1.12, fontSize: it.descFs || 10, color: t.body, valign: 'top', lineSpacingMultiple: 1.2, fit: 'shrink' })
     if (it.result) text(slide, `成果：${it.result}`, { x: x + 0.22, y: y + h - 0.46, w: w - 0.42, h: 0.3, fontSize: 10, bold: true, color: t.primary, valign: 'middle', fit: 'shrink' })
   })
   if (page.note) text(slide, page.note, { x: MX, y: 4.82, w: CW, h: 0.28, fontSize: 9.3, color: t.muted, valign: 'middle', fit: 'shrink' })
@@ -373,9 +373,9 @@ function imageTextLayout(pptx, slide, page, ctx, side) {
     items.forEach((it, i) => {
       const y = top + i * rowH
       box(pptx, slide, textX + 0.02, y + 0.08, 0.055, it.desc ? 0.42 : 0.26, i % 2 ? t.cyan : t.sky)
-      text(slide, it.title, { x: textX + 0.24, y, w: textW - 0.24, h: 0.32, fontSize: fs, bold: true, color: t.ink, valign: 'top', fit: 'shrink' })
+      text(slide, it.title, { x: textX + 0.24, y, w: textW - 0.24, h: 0.32, fontSize: it.titleFs || fs, bold: true, color: t.ink, valign: 'top', fit: 'shrink' })
       if (it.desc) {
-        text(slide, it.desc, { x: textX + 0.24, y: y + 0.32, w: textW - 0.24, h: rowH - 0.38, fontSize: ds, color: t.body, valign: 'top', lineSpacingMultiple: 1.18 })
+        text(slide, it.desc, { x: textX + 0.24, y: y + 0.32, w: textW - 0.24, h: rowH - 0.38, fontSize: it.descFs || ds, color: t.body, valign: 'top', lineSpacingMultiple: 1.18, fit: 'shrink' })
       }
     })
   }
@@ -458,7 +458,7 @@ function renderMap(pptx, slide, page, ctx) {
     points.forEach((p, i) => {
       const y = listTop + i * rowH
       slide.addShape(pptx.ShapeType.ellipse, { x: px, y: y + (rowH - 0.25) / 2, w: 0.25, h: 0.25, fill: { color: i === 0 ? t.primary : t.sky }, line: { color: i === 0 ? t.primary : t.sky } })
-      text(slide, String(i + 1), { x: px, y: y + (rowH - 0.25) / 2, w: 0.25, h: 0.25, fontSize: 8, bold: true, color: t.white, align: 'center', valign: 'middle' })
+      text(slide, String((page.pointStart || 0) + i + 1), { x: px, y: y + (rowH - 0.25) / 2, w: 0.25, h: 0.25, fontSize: 8, bold: true, color: t.white, align: 'center', valign: 'middle' })
       text(slide, p.name || p, { x: px + 0.34, y, w: pw - 0.34, h: rowH, fontSize: points.length >= 7 ? 9.6 : 10.5, color: t.ink, valign: 'middle', fit: 'shrink' })
     })
   }

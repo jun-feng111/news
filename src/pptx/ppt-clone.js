@@ -204,9 +204,14 @@ function parseTextSlots(xml = '') {
     const body = (sp.match(/<p:txBody>[\s\S]*?<\/p:txBody>/) || [''])[0]
     if (!body) continue
     const bodyIndex = sp.indexOf(body)
-    const off = sp.match(/<a:off x="(-?\d+)" y="(-?\d+)"/)
-    const x = off ? Number(off[1]) : 0
-    const y = off ? Number(off[2]) : 0
+    const offTag = (sp.match(/<a:off\b[^>]*\/>/) || [''])[0]
+    const extTag = (sp.match(/<a:ext\b[^>]*\/>/) || [''])[0]
+    const oxM = offTag.match(/x="(-?\d+)"/), oyM = offTag.match(/y="(-?\d+)"/)
+    const cxM = extTag.match(/cx="(\d+)"/), cyM = extTag.match(/cy="(\d+)"/)
+    const x = oxM ? Number(oxM[1]) : 0
+    const y = oyM ? Number(oyM[1]) : 0
+    const w = cxM ? Number(cxM[1]) / 914400 : 0
+    const h = cyM ? Number(cyM[1]) / 914400 : 0
     const ph = (sp.match(/<p:ph\b([^>]*)\/?>/) || [])[1] || ''
     const isTitlePh = /type="(?:title|ctrTitle)"/.test(ph)
     for (const tm of body.matchAll(/(<a:t(?:\s[^>]*)?>)([\s\S]*?)(<\/a:t>)/g)) {
@@ -216,6 +221,13 @@ function parseTextSlots(xml = '') {
       const rpr = [...before.matchAll(/<a:rPr([^>]*)\/?>/g)].pop()
       const szM = rpr && rpr[1].match(/sz="(\d+)"/)
       const sz = szM ? Number(szM[1]) / 100 : 0
+      // 读取所在段落的真实行距与段前距，精确估算替换后总高度
+      const pIdx = Math.max(body.lastIndexOf('<a:p>', tm.index), body.lastIndexOf('<a:p ', tm.index))
+      const pSeg = pIdx >= 0 ? body.slice(pIdx, tm.index) : ''
+      const spcPctM = pSeg.match(/<a:lnSpc>\s*<a:spcPct val="(\d+)"/)
+      const lsm = spcPctM ? Number(spcPctM[1]) / 100000 : 1.15
+      const spcBefM = pSeg.match(/<a:spcBef>\s*<a:spcPts val="(\d+)"/)
+      const spcBefPt = spcBefM ? Number(spcBefM[1]) / 100 : 4
       slots.push({
         index: slots.length,
         open: tm[1],
@@ -224,6 +236,11 @@ function parseTextSlots(xml = '') {
         x,
         y,
         sz,
+        lsm,
+        spcBefPt,
+        w,
+        h,
+        inTable: false,
         isTitlePh,
         isNumber: /^\s*[\d./\s\-—–]{1,12}\s*$/.test(text),
         span: [sm.index + bodyIndex + tm.index, sm.index + bodyIndex + tm.index + tm[0].length],
@@ -241,6 +258,9 @@ function parseTextSlots(xml = '') {
       x: 0,
       y: 0,
       sz: 0,
+      w: 0,
+      h: 0,
+      inTable: true,
       isTitlePh: false,
       isNumber: /^\s*[\d./\s\-—–]{1,12}\s*$/.test(decodeXml(tm[2])),
       span: [tm.index, tm.index + tm[0].length],
@@ -279,42 +299,80 @@ function pageFragments(page = {}, vars = {}) {
   }
   push(page.lead || '')
   for (const it of page.items || []) {
-    push(it?.title || '')
-    push(it?.desc || '')
+    if (it?.value) {
+      push(`${it.value} ${it.label || ''}${it.desc ? ' ' + it.desc : ''}`.trim())
+      continue
+    }
+    const t = String(it?.title || it?.name || it?.label || (typeof it === 'string' ? it : '') || '').trim()
+    const d = String(it?.desc || '').trim()
+    const r = String(it?.result || '').trim()
+    const merged = t && d ? `${t}：${d}` : (t || d)
+    push(merged.length > 110 ? merged.slice(0, 108).replace(/[，,、：:；;\s]+$/, '') + '…' : merged)
+    if (r && merged.length < 55) push(`成效：${r}`)
   }
   for (const st of page.steps || []) {
-    push(st?.title || '')
-    push(st?.desc || '')
+    const stTitle = String(st?.title || '').trim(), stDesc = String(st?.desc || '').trim()
+    push(stTitle && stDesc ? `${stTitle}：${stDesc}` : (stTitle || stDesc))
   }
-  if (page.left) { push(page.left.title || ''); push(page.left.desc || '') }
-  if (page.right) { push(page.right.title || ''); push(page.right.desc || '') }
-  for (const h of page.headers || []) push(h)
-  for (const row of page.rows || []) for (const cell of row || []) push(cell)
+  for (const pt of page.points || []) push(pt?.name || pt || '')
+  if (page.left) { push(page.left.title || ''); push(page.left.desc || ''); for (const s of page.left.items || []) push(typeof s === 'string' ? s : s?.title || s?.desc || '') }
+  if (page.right) { push(page.right.title || ''); push(page.right.desc || ''); for (const s of page.right.items || []) push(typeof s === 'string' ? s : s?.title || s?.desc || '') }
+  if (page.layout === 'table' || (page.rows || []).length) {
+    // 表格在文本框槽位中按“整行摘要”组织，避免把表头和单元格逐格串成一长串碎片
+    for (const row of (page.rows || []).slice(0, 10)) {
+      const line = (row || []).map((c) => String(c ?? '').trim()).filter(Boolean).join('｜')
+      if (line) out.push(line.length > 68 ? line.slice(0, 66).replace(/[^a-zA-Z0-9\u4e00-\u9fa5]*$/, '') + '…' : line)
+    }
+  } else {
+    for (const h of page.headers || []) push(h)
+  }
   if (page.note) push(page.note)
   return out
 }
 
 /** 用槽位原文与新片段做分配：标题槽吃标题，其余按序；片段不足时保留模板原文 */
-function assignTexts(slots, page, vars) {
+function assignTexts(slots, page, vars, pageInfo = {}) {
   const frags = pageFragments(page, vars)
   const titleText = String(page.title || vars.projectName || '').replace(/\s+/g, ' ').trim()
   const titleSlot = slots.find((s) => s.isTitlePh && !s.isNumber) || slots.find((s) => s.sz >= 20 && !s.isNumber) || null
   const assigned = new Map()
   if (titleSlot) assigned.set(titleSlot.index, titleText)
-  const bodySlots = slots.filter((s) => s !== titleSlot && !s.isNumber && s.text.trim().length >= 2)
+  // 同步更新模板里写死的“18 / 20”页脚页码，避免页码与实际页序不符
+  if (pageInfo.pageNo && pageInfo.total) {
+    for (const s of slots) {
+      if (/^\s*\d+\s*\/\s*\d+\s*$/.test(s.text)) assigned.set(s.index, `${pageInfo.pageNo} / ${pageInfo.total}`)
+    }
+  }
+  const bodySlots = slots.filter((s) => s !== titleSlot && !s.isNumber && !/^(VS|vs)$/i.test(s.text.trim()) && !(s.w > 0 && s.w < 1.1) && s.text.trim().length >= 2)
   // 封面/结尾属于项目信息页：模板里的旧项目名、旧日期必须被覆盖，不能残留
   const isIdentityPage = page.layout === 'cover' || page.layout === 'closing'
   const fillers = isIdentityPage
     ? [vars.clientName || '', vars.projectName || '', vars.tagline || '', vars.company || '', vars.date || '', page.lead || '', (vars.highlights || []).join(' · ')]
     : []
+  const meta = { autofitShapes: 0, redistributedOverflow: 0, clearedTemplateResidue: 0, clearedTableCells: 0 }
   let fi = 0
-  for (const s of bodySlots) {
+
+  // 表格单元格槽位单独按行列顺序分配，旧模板多余单元格清空防残留旧价格/旧参数
+  const tSlots = bodySlots.filter((s) => s.inTable)
+  const nTSlots = bodySlots.filter((s) => !s.inTable && !(s.h > 0 && s.h < 0.28 && (s.sz || 14) < 11))
+  if (tSlots.length) {
+    if (Array.isArray(page.rows) && (page.rows.length || (page.headers || []).length)) {
+      const flatCells = [...(page.headers || []), ...page.rows.flat()].map((c) => String(c ?? '').trim())
+      for (let ti = 0; ti < tSlots.length; ti += 1) {
+        if (ti < flatCells.length) assigned.set(tSlots[ti].index, flatCells[ti])
+        else if (tSlots[ti].text.trim()) { assigned.set(tSlots[ti].index, ''); meta.clearedTableCells += 1 }
+      }
+    } else {
+      for (const ts of tSlots) if (ts.text.trim()) { assigned.set(ts.index, ''); meta.clearedTableCells += 1 }
+    }
+  }
+
+  for (const s of nTSlots) {
     let value = null
     if (fi < frags.length) {
       value = frags[fi]
       fi += 1
     } else if (isIdentityPage) {
-      // 用生成信息补齐，优先于模板原文
       const filler = fillers.find((v) => v && v !== titleText && v !== assigned.get(titleSlot?.index))
       if (filler) {
         value = filler
@@ -322,30 +380,139 @@ function assignTexts(slots, page, vars) {
       }
     }
     if (value != null) assigned.set(s.index, value)
-    // 非身份页片段用尽时保留模板原文字，避免把规划性文字清空
+    // 非身份页片段用尽：长句属于原模板项目文案，必须清掉防止混入新客户方案；短结构标签（如“核心优势”）保留
+    else if (!isIdentityPage && s.text.trim().length >= 12) {
+      assigned.set(s.index, '')
+      meta.clearedTemplateResidue += 1
+    }
   }
-  // 片段多于槽位：多余的并入最后一个正文槽（用分隔空格，避免破坏 XML 结构）
-  if (fi < frags.length && bodySlots.length) {
-    const last = bodySlots[bodySlots.length - 1]
-    assigned.set(last.index, `${assigned.get(last.index) || ''} ${frags.slice(fi).join(' ')}`.trim())
+  // 片段多于槽位：均衡摊派到正文容量最大的最多 4 个槽位，绝不再全塞末尾框导致爆版
+  if (fi < frags.length && nTSlots.length) {
+    const capacityRank = [...nTSlots].sort((a, b) => {
+      const ca = (a.w || 2) * (a.h || 0.5) / Math.max(10, a.sz || 14)
+      const cb = (b.w || 2) * (b.h || 0.5) / Math.max(10, b.sz || 14)
+      return cb - ca
+    })
+    const wideTargets = capacityRank.filter((s) => (s.w || 2) >= 1.5 && (s.h || 0.5) >= 0.6)
+    const pool = wideTargets.length ? wideTargets : capacityRank
+    const targets = pool.slice(0, Math.min(4, pool.length))
+    const rest = frags.slice(fi)
+    rest.forEach((frag, idx) => {
+      const t = targets[idx % targets.length]
+      const prev = assigned.get(t.index) || ''
+      assigned.set(t.index, prev ? `${prev}；${frag}` : frag)
+    })
+    meta.redistributedOverflow = rest.length
   }
-  return assigned
+  return { assigned, meta }
 }
 
-/** 在 slide XML 中替换文字，保持 <a:rPr> 等样式不变 */
-function replaceTexts(xml, slots, assigned) {
-  if (!assigned.size) return xml
-  // 从后往前替换，避免下标偏移
-  const ordered = [...slots].sort((a, b) => b.span[0] - a.span[0])
-  let out = xml
-  for (const s of ordered) {
+function visUnits(str = '') {
+  let w = 0
+  for (const ch of String(str)) {
+    const c = ch.codePointAt(0)
+    w += c >= 0x2e80 || (c >= 0xff00 && c <= 0xff60) ? 1 : (ch === ' ' ? 0.3 : 0.56)
+  }
+  return w
+}
+
+/** 在 slide XML 中替换文字，并按文本框真实宽高计算 <a:normAutofit fontScale> 防止长句撑爆模板框 */
+function replaceTexts(xml, slots, assigned, meta = null) {
+  if (!assigned.size) return { xml, fitCount: 0 }
+  const edits = []
+  for (const s of slots) {
     if (!assigned.has(s.index)) continue
     const val = assigned.get(s.index)
-    const full = `${s.open}${s.text}${s.close}`
-    const replacement = `${s.open}${escapeXml(val)}${s.close}`
-    out = out.slice(0, s.span[0]) + replacement + out.slice(s.span[1])
+    edits.push({ start: s.span[0], end: s.span[1], text: `${s.open}${escapeXml(val)}${s.close}` })
   }
-  return out
+
+  // 按形状聚合估算高度，超框时显式写入 fontScale（千分之一百分比：90% = 90000），PowerPoint 与 WPS 均生效
+  const byX = new Map()
+  for (const s of slots) {
+    if (s.inTable || !s.w || !s.h) continue
+    const pos = s.span[0]
+    // 定位所属 <p:sp> 起点（向前最近的 <p:sp> 或 <p:sp ...>）
+    let spStart = xml.lastIndexOf('<p:sp>', pos)
+    const spStart2 = xml.lastIndexOf('<p:sp ', pos)
+    if (spStart2 > spStart) spStart = spStart2
+    const spEnd = xml.indexOf('</p:sp>', pos)
+    if (spStart < 0 || spEnd < 0) continue
+    const key = spStart
+    if (!byX.has(key)) byX.set(key, { spStart, spEnd: spEnd + 7, slots: [] })
+    byX.get(key).slots.push(s)
+  }
+  let fitCount = 0
+  for (const grp of byX.values()) {
+    const hasAssigned = grp.slots.some((s) => assigned.has(s.index))
+    if (!hasAssigned) continue
+    const uw = Math.max(0.25, (grp.slots[0].w || 2) - 0.16)
+    const uh = Math.max(0.12, (grp.slots[0].h || 0.5) - 0.08)
+    let needH = 0
+    for (const s of grp.slots) {
+      const txt = assigned.has(s.index) ? String(assigned.get(s.index)) : String(s.text || '')
+      if (!txt.trim()) continue
+      const fs = s.sz && s.sz >= 6 ? s.sz : 14
+      const perLine = Math.max(1.5, (uw * 72 * 0.94) / fs)
+      const lines = Math.max(1, Math.ceil(visUnits(txt) / perLine))
+      needH += (lines * fs * 1.2 * (s.lsm || 1.15)) / 72 + (s.spcBefPt || 3) / 72
+    }
+    if (needH <= uh * 1.03) continue
+    const scalePct = Math.max(52, Math.min(96, Math.floor((uh * 0.97 / needH) * 100)))
+    const lnSpc = Math.max(0, Math.min(15000, Math.round((100 - scalePct) * 260)))
+    const spSlice = xml.slice(grp.spStart, grp.spEnd)
+    let newBody = null
+    const selfClose = spSlice.match(/<a:bodyPr\b([^>]*?)\/>/)
+    const paired = spSlice.match(/<a:bodyPr\b([^>]*?)>([\s\S]*?)<\/a:bodyPr>/)
+    const af = `<a:normAutofit fontScale="${scalePct * 1000}" lnSpcReduction="${lnSpc}"/>`
+    if (selfClose) {
+      newBody = { start: grp.spStart + selfClose.index, end: grp.spStart + selfClose.index + selfClose[0].length, text: `<a:bodyPr${selfClose[1]}>${af}</a:bodyPr>` }
+    } else if (paired) {
+      const innerClean = paired[2].replace(/<a:normAutofit\b[^>]*\/>|<a:noAutofit\b[^>]*\/>|<a:spAutoFit\b[^>]*\/>/g, '')
+      newBody = { start: grp.spStart + paired.index, end: grp.spStart + paired.index + paired[0].length, text: `<a:bodyPr${paired[1]}>${af}${innerClean}</a:bodyPr>` }
+    }
+    if (newBody) { edits.push(newBody); fitCount += 1 }
+  }
+
+  edits.sort((a, b) => b.start - a.start)
+  let out = xml
+  for (const e of edits) out = out.slice(0, e.start) + e.text + out.slice(e.end)
+  if (meta) meta.autofitShapes = (meta.autofitShapes || 0) + fitCount
+  return { xml: out, fitCount }
+}
+
+/** 将 presentation.xml 的 <p:sldIdLst> 严格重排为 finalPaths 顺序（修复克隆页被追加到末尾导致页序错乱） */
+async function reorderPresentationSlides(zip, finalPaths = []) {
+  const relsPath = 'ppt/_rels/presentation.xml.rels'
+  if (!zip.file(relsPath) || !zip.file('ppt/presentation.xml')) return
+  let relsXml = await zip.file(relsPath).async('string')
+  const rels = parseRels(relsXml)
+  const ridBySlideFile = {}
+  for (const [rid, info] of Object.entries(rels)) {
+    if (info.type === SLIDE_REL && info.target) {
+      const abs = resolveTarget('ppt', info.target) // 例如 ppt/slides/slide3.xml
+      const relFromPpt = abs.replace(/^ppt\//, '')
+      ridBySlideFile[relFromPpt] = rid
+    }
+  }
+  let presXml = await zip.file('ppt/presentation.xml').async('string')
+  const tagByRid = {}
+  for (const m of presXml.matchAll(/<p:sldId\b[^>]*\/>/g)) {
+    const rid = (m[0].match(/r:id="([^"]+)"/) || [])[1]
+    if (rid) tagByRid[rid] = m[0]
+  }
+  const orderedTags = []
+  const usedRids = new Set()
+  for (const p of finalPaths) {
+    const relTarget = p.replace(/^ppt\//, '')
+    const rid = ridBySlideFile[relTarget]
+    if (rid && tagByRid[rid] && !usedRids.has(rid)) {
+      usedRids.add(rid)
+      orderedTags.push(tagByRid[rid])
+    }
+  }
+  if (!orderedTags.length) return
+  presXml = presXml.replace(/<p:sldIdLst>[\s\S]*?<\/p:sldIdLst>/, `<p:sldIdLst>${orderedTags.join('')}</p:sldIdLst>`)
+  zip.file('ppt/presentation.xml', presXml)
 }
 
 /** 克隆一页 slide（复制 XML 与 rels，不复制媒体本身），返回新文件路径 */
@@ -502,13 +669,34 @@ export async function cloneTemplateToPptx(templateInput, pages = [], vars = {}, 
   if (seq.length === bodyIdxs.length) {
     bodyIdxs.forEach((pageIdx, k) => { annotatedPages[pageIdx].blueprintRole = seq[k] })
   }
+  const cloneStats = { autofitShapes: 0, redistributedOverflow: 0, clearedTemplateResidue: 0, clearedTableCells: 0 }
   let order = Array.isArray(opts.slideOrder) && opts.slideOrder.length === total
     ? opts.slideOrder.map((v) => Math.max(0, Math.min(sources.length - 1, Number(v) || 0)))
     : opts.alignByRole === false
       ? annotatedPages.map((_, i) => Math.min(i, sources.length - 1))
       : alignPagesToTemplate(templateRoles, annotatedPages)
   if (!order.length) order = annotatedPages.map(() => 0)
-  const prototypeIdx = Math.max(0, templateRoles.findIndex((r) => r === 'other' || r === 'background' || r === 'overview'))
+  const nonFrameTmplIdxs = templateRoles.map((r, idx) => (FRAME_ROLES.has(r) ? -1 : idx)).filter((idx) => idx >= 0)
+  if (nonFrameTmplIdxs.length) {
+    const slotCountCache = {}
+    const bodyScoreOf = (idx, pageRole) => {
+      if (slotCountCache[idx] === undefined) slotCountCache[idx] = parseTextSlots(sources[idx].xml).filter((s) => !s.inTable).length
+      return roleScore(pageRole, templateRoles[idx]) * 10 + Math.min(8, slotCountCache[idx])
+    }
+    for (let i = 0; i < annotatedPages.length; i += 1) {
+      const pRole = inferPageRole(annotatedPages[i], i, total)
+      const isFramePage = FRAME_ROLES.has(pRole) || ['cover', 'toc', 'section', 'closing'].includes(annotatedPages[i].layout)
+      if (!isFramePage && FRAME_ROLES.has(templateRoles[order[i]])) {
+        let bestIdx = nonFrameTmplIdxs[0], bestSc = -1e9
+        for (const idx of nonFrameTmplIdxs) {
+          const sc = bodyScoreOf(idx, pRole)
+          if (sc > bestSc) { bestSc = sc; bestIdx = idx }
+        }
+        order[i] = bestIdx
+      }
+    }
+  }
+  const prototypeIdx = Math.max(0, nonFrameTmplIdxs.length ? nonFrameTmplIdxs[0] : (templateRoles.findIndex((r) => r === 'other' || r === 'background' || r === 'overview')))
   let maxNo = Math.max(0, ...Object.keys(zip.files).map((p) => Number((p.match(/ppt\/slides\/slide(\d+)\.xml$/) || [])[1] || 0)))
   const noteBase = Math.max(0, ...Object.keys(zip.files).map((p) => Number((p.match(/notesSlide(\d+)\.xml$/) || [])[1] || 0)))
 
@@ -531,8 +719,10 @@ export async function cloneTemplateToPptx(templateInput, pages = [], vars = {}, 
     }
     claimed.add(targetPath)
     const slots = parseTextSlots(src.xml)
-    const assigned = assignTexts(slots, pages[i] || {}, vars)
-    zip.file(targetPath, replaceTexts(src.xml, slots, assigned))
+    const { assigned, meta: am } = assignTexts(slots, pages[i] || {}, vars, { pageNo: i + 1, total })
+    for (const k of Object.keys(am)) cloneStats[k] = (cloneStats[k] || 0) + am[k]
+    const rep = replaceTexts(src.xml, slots, assigned, cloneStats)
+    zip.file(targetPath, rep.xml)
     if (opts.withNotes !== false && pages[i]?.speakerNotes) {
       try { await writeNotes(zip, targetPath, pages[i].speakerNotes, noteBase + i) } catch { /* 备注写入失败不影响正文 */ }
     }
@@ -541,10 +731,11 @@ export async function cloneTemplateToPptx(templateInput, pages = [], vars = {}, 
   }
   const removed = paths.filter((p) => !claimed.has(p))
   await unregisterSlides(zip, removed)
+  await reorderPresentationSlides(zip, finalPaths)
 
   onProgress('正在打包 PPT…')
   const blob = await zip.generateAsync({ type: 'blob', compression: 'DEFLATE', compressionOptions: { level: 4 } })
-  return { blob, slideCount: total, slideOrder: order, templateRoles }
+  return { blob, slideCount: total, slideOrder: order, templateRoles, cloneStats }
 }
 
 /** 供 UI 预览：读取模板每页文字槽位数量，判断复用可行性 */

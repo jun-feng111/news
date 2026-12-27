@@ -64,11 +64,18 @@
 
           <div class="flex flex-wrap items-center gap-3 mt-6">
             <button class="export-btn" :disabled="exporting" @click="onExport">
-              {{ exporting ? '正在生成…' : '导出 .pptx' }}
+              {{ exporting ? '正在质检与导出…' : '质检并导出 .pptx' }}
             </button>
             <button class="reset-btn" :disabled="exporting" @click="resetValues">恢复默认</button>
           </div>
           <p v-if="status" class="text-xs mt-3 break-all" :class="statusError ? 'status-error' : 'status-ok'">{{ status }}</p>
+          <div v-if="proposalQa" class="mt-2 text-xs leading-relaxed" style="color: var(--text-secondary)">
+            输出前质检：<strong :style="{ color: proposalQa.passed ? '#16a34a' : '#ef4444' }">{{ proposalQa.passed ? '通过' : '未通过（已拦截下载）' }}</strong>
+            · 评分 {{ proposalQa.report.score }}/100 · 成品 {{ proposalQa.slideCount }} 页 · 自动修正 {{ proposalQa.report.fixes.length }} 组排版项
+            <template v-if="proposalQa.report.errors?.length">
+              <div v-for="(e, i) in proposalQa.report.errors.slice(0, 5)" :key="i" style="color: #ef4444">· {{ e.message }}</div>
+            </template>
+          </div>
           <p class="text-xs mt-3 leading-relaxed" style="color: var(--text-muted)">
             页面为 16:9，导出后可在 PowerPoint / WPS 继续编辑；文中的 XX、X 等占位请按项目实际替换后再外发。
           </p>
@@ -117,6 +124,7 @@ const values = ref({})
 const exporting = ref(false)
 const status = ref('')
 const statusError = ref(false)
+const proposalQa = ref(null)
 
 const GROUP_ORDER = ['基础信息', '项目参数', '测算参数', '勘察信息']
 const fieldGroups = computed(() => {
@@ -163,10 +171,18 @@ const onExport = async () => {
   status.value = ''
   statusError.value = false
   try {
-    // 动态加载 pptxgenjs，仅在真正导出时使用
-    const { exportPptx } = await import('../pptx/build.js')
-    const res = await exportPptx(template.value, values.value, pptStyleOptions())
-    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页），请查看浏览器下载。`
+    proposalQa.value = null
+    // 导出前先预检自动修复，生成后解包 XML 复核，只有质检通过才触发浏览器下载
+    const { buildValidatedPptx, downloadBlobInBrowser } = await import('../pptx/build.js')
+    const res = await buildValidatedPptx(template.value, values.value, pptStyleOptions())
+    proposalQa.value = res
+    if (res.passed) {
+      downloadBlobInBrowser(res.blob, res.fileName)
+      status.value = `已生成并通过输出前质检：${res.fileName}（成品 ${res.slideCount} 页 · 评分 ${res.report.score} · 自动优化 ${res.report.fixes.length} 组排版项），请查看浏览器下载。`
+    } else {
+      statusError.value = true
+      status.value = `输出前质检发现 ${res.report.errors.length} 项阻断问题，已拦截下载，请查看下方问题明细。`
+    }
   } catch (e) {
     console.error('[proposal] export failed', e)
     statusError.value = true

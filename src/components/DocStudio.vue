@@ -500,11 +500,87 @@
 
         <div class="flex flex-wrap items-center gap-3 mt-5 pt-5" style="border-top: 1px dashed var(--border)">
           <button class="doc-btn" :disabled="exporting || !!aiBusy" @click="onExport">
-            {{ exporting ? '正在生成…' : '导出完整方案 .pptx' }}
+            {{ exporting ? '正在质检与排版复核…' : '质检并导出 .pptx' }}
           </button>
-          <span class="text-xs" style="color: var(--text-muted)">共 {{ deck.pages.length }} 页 · 含 {{ deck.meta.imageCount }} 张配图{{ deck.meta.hasMap ? ' + 点位地图' : '' }}</span>
+          <button class="ghost-btn" :disabled="exporting || !!aiBusy" data-testid="ppt-qa-check-only" @click="onCheckOnly">
+            仅质检排版（不下载）
+          </button>
+          <label class="flex items-center gap-1.5 text-xs cursor-pointer select-none" style="color: var(--text-secondary)" title="勾选后导出只生成质检报告，需手动确认无误才下载文件">
+            <input v-model="qaManualConfirm" type="checkbox" />
+            先确认报告再下载
+          </label>
+          <span class="text-xs" style="color: var(--text-muted)">预览 {{ deck.pages.length }} 页 · 输出前强制格式与排版质检</span>
         </div>
         <p v-if="status" class="text-xs mt-3 break-all" :class="statusError ? 'status-error' : 'status-ok'">{{ status }}</p>
+
+        <div v-if="qaReport" ref="qaCardRef" class="qa-card" :class="qaReport.passed ? 'qa-pass' : 'qa-fail'" data-testid="ppt-qa-report">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="qa-badge" :class="qaReport.passed ? 'ok' : 'bad'" data-testid="ppt-qa-verdict">
+                {{ qaReport.passed ? '✓ 质检通过 · 格式与排版规范可输出' : '✕ 质检未通过 · 已拦截文件输出' }}
+              </span>
+              <span class="text-xs font-semibold" style="color: var(--text-primary)">综合评分 {{ qaReport.score }}/100（{{ qaReport.grade }} 级）</span>
+            </div>
+            <button class="icon-btn" title="收起质检报告" @click="qaReport = null">✕</button>
+          </div>
+          <div class="text-xs mt-2" style="color: var(--text-secondary)">
+            成品页数 {{ qaReport.slideCount }} 页 · 方式：{{ qaReport.mode === 'clone' ? '完整复用模板' : '标准版式重绘' }} · 耗时 {{ ((qaReport.durationMs || 0) / 1000).toFixed(1) }}s · 复核 {{ qaReport.attempts }} 轮{{ qaDownloaded ? ' · 已下载文件' : '' }}
+          </div>
+
+          <div class="qa-grid">
+            <div v-for="c in qaReport.checks" :key="c.id" class="qa-check-item">
+              <span class="qa-check-icon" :class="c.status">{{ c.status === 'pass' ? '✓' : c.status === 'warn' ? '!' : '×' }}</span>
+              <span class="qa-check-label">{{ c.label }}</span>
+              <span v-if="c.count" class="text-[11px]" style="color: var(--text-muted)">{{ c.count }}</span>
+            </div>
+          </div>
+
+          <div class="qa-summary-line">
+            导出前预检发现 {{ qaReport.beforeIssueCount }} 处模型隐患，已自动完成分页/结构修正 {{ qaReport.fixes.length }} 组、超长文案精简适配 {{ qaReport.trimmedCount }} 处；生成 .pptx 后解包 XML 复核结果为 {{ qaReport.errors.length }} 个阻断错误、{{ qaReport.warnings.length }} 条提醒。
+          </div>
+
+          <div v-if="qaReport.fixes.length" class="mt-2">
+            <button type="button" class="qa-link-btn" @click="qaShowFixes = !qaShowFixes">
+              {{ qaShowFixes ? '收起自动修复明细' : `查看自动修复明细（${qaReport.fixes.length} 组）` }}
+            </button>
+            <div v-if="qaShowFixes" class="qa-detail-box">
+              <div v-for="(g, gi) in qaReport.fixSummary" :key="gi" class="mb-2">
+                <div class="text-xs font-semibold mb-1" style="color: var(--text-primary)">{{ g.type }}（{{ g.count }}）</div>
+                <ul class="qa-list">
+                  <li v-for="(d, di) in g.items" :key="di">{{ d }}</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div v-if="qaReport.errors.length" class="qa-alert bad mt-3">
+            <div class="text-xs font-semibold mb-1">以下问题阻断输出（修复通过前不会下载文件）：</div>
+            <ul class="qa-list">
+              <li v-for="(e, ei) in qaReport.errors.slice(0, 12)" :key="ei">{{ e.message }}<span v-if="e.detail" style="color: var(--text-muted)"> — {{ e.detail }}</span></li>
+            </ul>
+          </div>
+
+          <div v-if="qaReport.warnings.length" class="qa-alert warn mt-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold">外发前提醒（{{ qaReport.warnings.length }} 条，不影响导出）</span>
+              <button v-if="qaReport.warnings.length > 4" type="button" class="qa-link-btn" @click="qaShowAllWarnings = !qaShowAllWarnings">{{ qaShowAllWarnings ? '收起' : '展开全部' }}</button>
+            </div>
+            <ul class="qa-list mt-1">
+              <li v-for="(w, wi) in (qaShowAllWarnings ? qaReport.warnings : qaReport.warnings.slice(0, 4))" :key="wi">{{ w.message }}<span v-if="w.detail" style="color: var(--text-muted)"> — {{ w.detail }}</span></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5 mt-4">
+            <button v-if="qaReport.passed && qaBlob" type="button" class="doc-btn" data-testid="ppt-qa-download" @click="downloadQaResult">
+              {{ qaDownloaded ? '重新下载 .pptx' : '确认无误，下载 .pptx' }}
+            </button>
+            <button v-if="!qaReport.passed" type="button" class="doc-btn" :disabled="exporting" @click="onDeepFixAndExport">
+              深度修复并重新质检导出
+            </button>
+            <button type="button" class="ghost-btn small" @click="downloadQaTextReport">下载质检报告 .txt</button>
+            <button v-if="qaReport.passed && qaResultPages" type="button" class="ghost-btn small" @click="syncQaPagesToOutline">将质检后的页序与分页同步到大纲预览</button>
+          </div>
+        </div>
         <p class="text-xs mt-3 leading-relaxed" style="color: var(--text-muted)">
           导出后可在 PowerPoint / WPS 中继续编辑；示意地图、自动响应话术与效益数据请在正式外发前结合现场与报价复核。
         </p>
@@ -515,7 +591,7 @@
 </template>
 
 <script setup>
-import { computed, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, ref, shallowRef, watch } from 'vue'
 import { parseDocumentFile } from '../pptx/docparse.js'
 import { analyzeDocument, DOMAINS, SOLUTION_BY_TAG } from '../pptx/analyze.js'
 import { fileToDataUrl, compressImage, autoTagImage, IMAGE_TAGS, buildSchematicMap } from '../pptx/assets.js'
@@ -585,6 +661,15 @@ const mapCaption = ref('')
 const mapDataUrl = ref('')
 const mapUploadDataUrl = ref('')
 const exporting = ref(false)
+const qaManualConfirm = ref(true)
+const qaReport = ref(null)
+const qaBlob = shallowRef(null)
+const qaFileName = ref('')
+const qaResultPages = shallowRef(null)
+const qaDownloaded = ref(false)
+const qaShowFixes = ref(false)
+const qaShowAllWarnings = ref(false)
+const qaCardRef = ref(null)
 const status = ref('')
 const statusError = ref(false)
 const lastDocText = ref('')
@@ -1338,70 +1423,216 @@ const outline = computed(() => {
   }))
 })
 
-async function onExport() {
+function recordExportHistory(pageCount) {
+  const tpl = deck.value || {}
+  const saved = saveHistory({
+    plan: plan.value,
+    outline: aiOutline.value,
+    sourceName: sourceName.value,
+    rawText: lastDocText.value || rawText.value,
+    pageCount,
+    imageCount: (tpl.meta?.imageCount ?? assets.value.length),
+    mode: aiOutline.value ? 'ai' : 'local',
+    genParams: {
+      targetPages: Number(targetPages.value) || 0,
+      audience: audience.value,
+      tone: tone.value,
+      faithful: faithful.value,
+      aiModel: aiModel.value,
+    },
+  })
+  historyList.value = listHistory()
+  return saved
+}
+
+async function runQaPipeline({ downloadMode = 'auto', forceCompact = false } = {}) {
   if (exporting.value || !deck.value) return
   exporting.value = true
-  status.value = ''
+  status.value = '正在执行输出前格式与内容排版质检…'
   statusError.value = false
+  qaReport.value = null
+  qaBlob.value = null
+  qaResultPages.value = null
+  qaDownloaded.value = false
+  qaShowFixes.value = false
+  qaShowAllWarnings.value = false
   try {
     if (mapMode.value === 'auto' && mapPoints().length) regenMap()
     syncEditedMap()
-    const { exportPptx } = await import('../pptx/build.js')
+    const { buildValidatedPptx, buildValidatedClone } = await import('../pptx/build.js')
     const tpl = deck.value
-
+    const onProgress = (msg) => { status.value = `[输出前质检] ${msg}` }
     const cloneOpts = pptCloneOptions()
-    let res
-    if (cloneOpts) {
-      // 完整复用模板：以模板为骨架，只替换文字，保留结构/图片/母版
-      status.value = '正在按模板结构生成 PPT，请稍候…'
-      const { cloneTemplateToPptx } = await import('../pptx/ppt-clone.js')
-      const cloneResult = await cloneTemplateToPptx(cloneOpts.template, tpl.pages || [], tpl.values || {}, {
-        onProgress: (msg) => { status.value = msg },
-        withNotes: true,
-        blueprint: pptBlueprint(),
-      })
-      const client = String(tpl.values?.clientName || '').trim()
-      const project = String(tpl.values?.projectName || '售前方案').trim()
-      const prefix = client && !project.includes(client) ? `${client}-` : ''
-      const fileName = `${(prefix + project).replace(/[\\/:*?"<>|\r\n]+/g, '_').replace(/\s+/g, ' ').trim().slice(0, 60)}.pptx`
-      downloadBlob(cloneResult.blob, fileName)
-      res = { fileName, slideCount: cloneResult.slideCount }
+
+    const res = cloneOpts
+      ? await buildValidatedClone(
+          { ...cloneOpts, withNotes: true, blueprint: pptBlueprint() },
+          tpl.pages || [],
+          tpl.values || {},
+          { onProgress, compact: forceCompact },
+        )
+      : await buildValidatedPptx(tpl, tpl.values, { ...pptStyleOptions(), compact: forceCompact, onProgress })
+
+    qaBlob.value = res.blob
+    qaFileName.value = res.fileName
+    qaResultPages.value = res.pages || res.pre?.pages || null
+    qaReport.value = res.report
+
+    if (res.passed) {
+      statusError.value = false
+      const autoDownload = downloadMode === 'auto' && !qaManualConfirm.value
+      if (autoDownload) {
+        downloadBlob(res.blob, res.fileName)
+        qaDownloaded.value = true
+        const saved = recordExportHistory(res.slideCount)
+        status.value = `已通过输出前质检并自动下载：${res.fileName}（成品 ${res.slideCount} 页 · 评分 ${res.report.score} · 自动修正 ${res.report.fixes.length} 组排版项${saved?.ok ? ' · 已存入历史' : ''}）`
+      } else {
+        status.value = downloadMode === 'manual'
+          ? '已完成排版质检（本次未触发下载）。确认下方报告无误后，点击「确认无误，下载 .pptx」输出文件。'
+          : '输出前质检已通过！请点击下方「确认无误，下载 .pptx」按钮正式输出文件。'
+      }
     } else {
-      res = await exportPptx(tpl, tpl.values)
+      statusError.value = true
+      status.value = `输出前质检发现 ${res.report.errors.length} 个阻断问题，已按规则拦截下载。请查看下方报告明细或使用「深度修复并重新质检导出」。`
     }
-    const saved = saveHistory({
-      plan: plan.value,
-      outline: aiOutline.value,
-      sourceName: sourceName.value,
-      rawText: lastDocText.value || rawText.value,
-      pageCount: res.slideCount,
-      imageCount: (tpl.meta?.imageCount ?? assets.value.length),
-      mode: aiOutline.value ? 'ai' : 'local',
-      genParams: {
-        targetPages: Number(targetPages.value) || 0,
-        audience: audience.value,
-        tone: tone.value,
-        faithful: faithful.value,
-        aiModel: aiModel.value,
-      },
-    })
-    historyList.value = listHistory()
-    const modeTag = [
-      pptStyle.useBlueprint && pptStyle.blueprint ? ' · 按模板写作思路套写' : '',
-      cloneOpts ? ' · 完整复用模板结构' : pptStyle.loaded && pptStyle.useTheme ? ' · 模板风格' : '',
-    ].join('')
-    status.value = `已生成：${res.fileName}（共 ${res.slideCount} 页${tpl.aiGenerated ? ' · AI 大纲' : ''}${modeTag}${saved.ok ? ' · 已存入历史' : ''}），请查看浏览器下载。`
+    await nextTick()
+    qaCardRef.value?.scrollIntoView?.({ behavior: 'smooth', block: 'nearest' })
   } catch (e) {
-    console.error('[doc-studio] export failed', e)
+    console.error('[doc-studio] qa/export failed', e)
     statusError.value = true
-    status.value = `导出失败：${e?.message || e}`
+    status.value = `PPT 质检/导出失败：${e?.message || e}`
   } finally {
     exporting.value = false
   }
 }
+
+async function onExport() {
+  await runQaPipeline({ downloadMode: 'auto' })
+}
+
+async function onCheckOnly() {
+  await runQaPipeline({ downloadMode: 'manual' })
+}
+
+async function onDeepFixAndExport() {
+  await runQaPipeline({ downloadMode: 'auto', forceCompact: true })
+}
+
+function downloadQaResult() {
+  if (!qaBlob.value || !qaReport.value?.passed) return
+  downloadBlob(qaBlob.value, qaFileName.value)
+  if (!qaDownloaded.value) {
+    qaDownloaded.value = true
+    recordExportHistory(qaReport.value.slideCount)
+  }
+  statusError.value = false
+  status.value = `已下载质检通过的方案 PPT：${qaFileName.value}（共 ${qaReport.value.slideCount} 页）`
+}
+
+async function downloadQaTextReport() {
+  if (!qaReport.value) return
+  const { formatQaReportText } = await import('../pptx/build.js')
+  const txt = formatQaReportText(qaFileName.value || '售前方案.pptx', qaReport.value)
+  const blob = new Blob([txt], { type: 'text/plain;charset=utf-8' })
+  downloadBlob(blob, (qaFileName.value || '售前方案').replace(/\.pptx$/i, '') + '-质检报告.txt')
+}
+
+function syncQaPagesToOutline() {
+  if (!qaResultPages.value) return
+  editedPages.value = clonePlan(qaResultPages.value)
+  statusError.value = false
+  status.value = '已把质检后的页序与分页结果同步到上方大纲预览，再次导出时也会保持这一结构。'
+}
 </script>
 
 <style scoped>
+.qa-card {
+  margin-top: 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--bg-card, rgba(127, 143, 165, 0.06));
+  padding: 16px 18px;
+}
+.qa-card.qa-pass { border-color: rgba(34, 197, 94, 0.45); }
+.qa-card.qa-fail { border-color: rgba(239, 68, 68, 0.5); }
+.qa-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.qa-badge.ok { color: #16a34a; background: rgba(34, 197, 94, 0.14); }
+.qa-badge.bad { color: #ef4444; background: rgba(239, 68, 68, 0.14); }
+.qa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 6px 14px;
+  margin-top: 12px;
+}
+.qa-check-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background: var(--bg-hover);
+  color: var(--text-secondary);
+}
+.qa-check-label { color: var(--text-primary); }
+.qa-check-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.qa-check-icon.pass { color: #16a34a; background: rgba(34, 197, 94, 0.14); }
+.qa-check-icon.warn { color: #d97706; background: rgba(245, 158, 11, 0.16); }
+.qa-check-icon.fail { color: #ef4444; background: rgba(239, 68, 68, 0.14); }
+.qa-summary-line {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+.qa-link-btn {
+  border: none;
+  background: transparent;
+  color: var(--accent-blue);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+.qa-detail-box {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-hover);
+  max-height: 260px;
+  overflow-y: auto;
+}
+.qa-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+.qa-alert {
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+.qa-alert.bad { background: rgba(239, 68, 68, 0.09); border: 1px solid rgba(239, 68, 68, 0.25); color: #ef4444; }
+.qa-alert.warn { background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.25); color: #d97706; }
 .doc-studio {
   margin-bottom: 2rem;
 }
