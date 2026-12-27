@@ -45,12 +45,12 @@ export default defineConfig({
     rollupOptions: {
       input: 'src/entry.html',
       output: {
-        manualChunks(id) {
-          if (!useSingleFile) {
+        ...(useSingleFile ? {} : {
+          manualChunks(id) {
             if (id.includes('node_modules/element-plus') || id.includes('node_modules/@element-plus')) return 'vendor-element'
             if (id.includes('node_modules/vue') || id.includes('node_modules/@vue')) return 'vendor-vue'
-          }
-        },
+          },
+        }),
       },
     },
   },
