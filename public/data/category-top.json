@@ -1,29 +1,67 @@
 {
+  "科技": [
+    {
+      "id": "5a3724f357df",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "summary": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-27T17:18:49.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "f25f5346bd83",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-27T17:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "707131b048db",
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "summary": "It’s a tough time for influencers",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-26T20:56:38.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "a9377c19a826",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "summary": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-27T16:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "score": 65,
+      "tags": []
+    },
+    {
+      "id": "56d1cd41d406",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "summary": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-27T15:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "score": 65,
+      "tags": []
+    }
+  ],
   "AI": [
-    {
-      "id": "249b706bdaf0",
-      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
-      "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/vclI0CLu3xz0Odf67aaq",
-      "source": "InfoQ中文",
-      "category": "AI",
-      "published": "2026-12-27T20:26:01.000Z",
-      "image": "https://static001.infoq.cn/resource/image/2d/40/2dfa3c9502832a73c60fe04e183af540.png",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "24a95a8caf45",
-      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
-      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/3r5CRz85Bk0Yy2aA9JMb",
-      "source": "InfoQ中文",
-      "category": "AI",
-      "published": "2026-12-27T20:21:43.000Z",
-      "image": "https://static001.infoq.cn/resource/image/ba/4d/ba74288e64565e807b553f8667fe204d.jpg",
-      "score": 80,
-      "tags": []
-    },
     {
       "id": "ddbd6ee56622",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -45,81 +83,19 @@
       "category": "AI",
       "published": "2026-12-26T18:25:12.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
-      "id": "14e346f60a47",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "2026 was the year AI pace-quitting became a thing",
+      "id": "9cf3196e7a8f",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-12-25T23:25:29.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
-      "score": 70,
-      "tags": []
-    }
-  ],
-  "科技": [
-    {
-      "id": "707131b048db",
-      "title": "It’s a tough time for influencers",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "summary": "It’s a tough time for influencers",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-26T20:56:38.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "56d1cd41d406",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "summary": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-27T15:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "published": "2026-12-27T19:32:22.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
       "score": 65,
-      "tags": []
-    },
-    {
-      "id": "a10fc8b41701",
-      "title": "A look back at the European unicorns of 2026",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "summary": "A look back at the European unicorns of 2026",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-25T23:45:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "89b85f66fc9b",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "summary": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlef",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-26T16:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "5d13cb699708",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "summary": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-26T15:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "score": 55,
       "tags": []
     }
   ],
@@ -187,64 +163,85 @@
   ],
   "开发": [
     {
-      "id": "2b54866ca7ec",
-      "title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
-      "url": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/video/9G1vEwxKNxxCZDXKQyop",
+      "id": "c64afd823039",
+      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/SvWcFIumwMF1QyuHVjx3",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-25T15:27:51.000Z",
-      "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg",
-      "score": 55,
+      "published": "2026-12-25T16:13:46.000Z",
+      "image": "https://static001.infoq.cn/resource/image/b0/1a/b080d0f9ed3607c61213ec6657e61f1a.png",
+      "score": 60,
       "tags": []
     },
     {
-      "id": "01eeeab32cbd",
-      "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
-      "url": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/53f1kVyZty9TVfMJLMFO",
+      "id": "30a7e5e29f26",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/BJiEjvfxoyjwTNU7Lu5q",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-25T15:21:09.000Z",
-      "image": "https://static001.infoq.cn/resource/image/ee/e1/eec7c936f6f21bebf3bd0aa65918dbe1.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "91aa7314bf80",
-      "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
-      "url": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/1tObez0eIqwVvO0rCCQq",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-25T15:00:00.000Z",
+      "published": "2026-12-25T18:00:00.000Z",
       "image": "https://static001.infoq.cn/resource/image/f4/4f/f4536c024da700e244542f5227d76c4f.jpg",
       "score": 55,
       "tags": []
     },
     {
-      "id": "94c936e5f968",
-      "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
-      "url": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/B9FTVPXcJbuBuEb82d2Z",
+      "id": "2ae2221ec560",
+      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/HGN4r3hop7GytlRAr4lv",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-25T15:30:33.000Z",
-      "image": "https://static001.infoq.cn/resource/image/66/fa/66eee094c285fe39691a080c5375e3fa.png",
-      "score": 50,
+      "published": "2026-12-25T17:24:47.000Z",
+      "image": "https://static001.infoq.cn/resource/image/31/00/31965fc655af31bdbayydeb2ef00dc00.jpg",
+      "score": 55,
       "tags": []
     },
     {
-      "id": "c47533b9a586",
-      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
-      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article",
+      "id": "944287ae9086",
+      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/uErhTgt26mbueQtsplB9",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-27T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/85/3a/85564d253abfc76e927ce7bccf7be83a.jpg"
+      "published": "2026-12-25T17:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/f4/4f/f4536c024da700e244542f5227d76c4f.jpg",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "c99545607466",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/SSZhkXIBkKPQUHFlk898",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-25T16:46:57.000Z",
+      "image": "https://static001.infoq.cn/resource/image/85/3a/85564d253abfc76e927ce7bccf7be83a.jpg",
+      "score": 55,
+      "tags": []
     }
   ],
   "财经": [
+    {
+      "id": "83ff22e4a1ba",
+      "title": "今冬中国北方首船智利进口车厘子抵达天津港",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+      "source": "中新网财经",
+      "category": "财经",
+      "published": "2026-12-27T15:56:04.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+    },
+    {
+      "id": "2796db7b69fa",
+      "title": "AI跑得快，影视业不必慌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
+      "source": "中新网财经",
+      "category": "财经",
+      "published": "2026-12-27T15:53:00.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+    },
     {
       "id": "080484e6041b",
       "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
@@ -270,24 +267,6 @@
       "source": "中新网财经",
       "category": "财经",
       "published": "2026-12-27T13:06:55.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "daeb0cb60287",
-      "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
-      "source": "中新网财经",
-      "category": "财经",
-      "published": "2026-12-27T13:00:21.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "335a40ae3824",
-      "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
-      "source": "中新网财经",
-      "category": "财经",
-      "published": "2026-12-27T12:59:21.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
