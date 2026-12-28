@@ -1,6 +1,30 @@
 {
   "科技": [
     {
+      "id": "5e0edc91e3cc",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "summary": "Tired of doomscrolling。 Try these apps instead",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-27T22:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "0ee3c9717cab",
+      "title": "Elizabeth Holmes has a new legal team",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "summary": "Elizabeth Holmes has a new legal team",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-27T20:46:37.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
       "id": "5a3724f357df",
       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
@@ -9,7 +33,7 @@
       "category": "科技",
       "published": "2026-12-27T17:18:49.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -21,7 +45,7 @@
       "category": "科技",
       "published": "2026-12-27T17:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -33,30 +57,6 @@
       "category": "科技",
       "published": "2026-12-26T20:56:38.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "a9377c19a826",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "summary": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-27T16:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "56d1cd41d406",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "summary": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-27T15:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
       "score": 65,
       "tags": []
     }
@@ -71,19 +71,19 @@
       "category": "AI",
       "published": "2026-12-26T21:30:32.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
-      "id": "a31adae3e0f5",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "summary": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "id": "f1be339b1404",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "source": "TechCrunch",
       "category": "AI",
-      "published": "2026-12-26T18:25:12.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-      "score": 70,
+      "published": "2026-12-27T22:15:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+      "score": 65,
       "tags": []
     },
     {
@@ -96,68 +96,6 @@
       "published": "2026-12-27T19:32:22.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
       "score": 65,
-      "tags": []
-    }
-  ],
-  "社会": [
-    {
-      "id": "a41d31aec1d3",
-      "title": "上海交通大学团队研发生物信息学大模型FX-Bio-1215上线",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753540.shtml",
-      "summary": "中新网上海12月23日电 (许婧 高志苗)生命科学数据分析与推理正成为人工智能赋能生命科学的重要切入点。23日，上海交通大学人工智能学院鄂维南院士、陈思衡长聘副教授及张林峰助理教授团队发布的生物信息学",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-23T08:14:32.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 65,
-      "tags": []
-    },
-    {
-      "id": "161610d25c6c",
-      "title": "“新天工开物”发布：中国团队合成两款蛋白产业化应用获重要突破",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-22/10753146.shtml",
-      "summary": "中新网北京12月22日电 (记者 孙自法)作为中国科协主办的科技成就教育品牌，“新天工开物”科技成就发布会合成生物专场12月22日在北京国家科技传播中心首播，中国团队在“一碳甲醇生物制造微生物蛋白”“",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-22T14:15:58.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "55ab54be3bc7",
-      "title": "清华大学（统计系）—光启技术物理人工智能联合研究中心成立",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752500.shtml",
-      "summary": "中新网北京12月21日电 (记者 曾玥)清华大学(统计系)—光启技术物理人工智能联合研究中心20日在北京揭牌成立。研究中心由清华大学统计与数据科学系和光启技术股份有限公司联合共建，将聚焦物理人工智能、",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-21T11:43:20.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 60,
-      "tags": []
-    },
-    {
-      "id": "7cc1fd1ec31b",
-      "title": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754827.shtml",
-      "summary": "中新网北京12月25日电(王诗尧)学生在课堂上吃馒头，竟被班主任开出停学一个月的告知单。近日，四川资阳市雁江区教育和体育局发布通报，认定学校停学一个月的处理措施，不符合教育部《中小学教育惩戒规则(试行",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-25T08:33:13.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "f361875b4631",
-      "title": "大学生用AI给AI生成论文降AI率？教授各出奇招引导规范使用AI",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754555.shtml",
-      "summary": "大学生用AI给AI生成论文降AI率",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-25T01:38:26.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
       "tags": []
     }
   ],
@@ -223,50 +161,112 @@
       "tags": []
     }
   ],
+  "社会": [
+    {
+      "id": "7cc1fd1ec31b",
+      "title": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754827.shtml",
+      "summary": "中新网北京12月25日电(王诗尧)学生在课堂上吃馒头，竟被班主任开出停学一个月的告知单。近日，四川资阳市雁江区教育和体育局发布通报，认定学校停学一个月的处理措施，不符合教育部《中小学教育惩戒规则(试行",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-25T08:33:13.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "f361875b4631",
+      "title": "大学生用AI给AI生成论文降AI率？教授各出奇招引导规范使用AI",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754555.shtml",
+      "summary": "大学生用AI给AI生成论文降AI率",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-25T01:38:26.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "1f60cdda3e7c",
+      "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
+      "summary": "中新网天津12月25日电 (记者 江莹)24日，天津外国语大学国际数智会展产业学院成立大会暨“语见会展·数智未来”产教融合论坛在该校举办。据悉，该学院由天津外国语大学联合政府相关部门、会展场馆、行业协",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-25T14:22:09.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "152fff8cac39",
+      "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754585.shtml",
+      "summary": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-25T02:23:55.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "eb473feb7681",
+      "title": "五问五答详解《“学位+急需高层次人才培养专项”管理办法（试行）》",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754590.shtml",
+      "summary": "国务院学位委员会办公室(教育部学位管理与研究生教育司)负责人就《“学位+急需高层次人才培养专项”管理办法(试行)》答记者问",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-25T02:20:05.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    }
+  ],
   "财经": [
     {
-      "id": "83ff22e4a1ba",
-      "title": "今冬中国北方首船智利进口车厘子抵达天津港",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+      "id": "3d8abf0b4066",
+      "title": "冷热皆宜、长短可选！元旦旅游市场持续升温",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755740.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-27T15:56:04.000Z",
+      "published": "2026-12-28T00:25:14.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "2796db7b69fa",
-      "title": "AI跑得快，影视业不必慌",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
+      "id": "af0aad2ccb2f",
+      "title": "多部门研究部署，2027年要做这些事！",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755739.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-27T15:53:00.000Z",
+      "published": "2026-12-28T00:24:18.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "080484e6041b",
-      "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
+      "id": "eced5c36adfb",
+      "title": "金价大幅回落，水贝柜台前人挤人！商户：忙到没空吃饭",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-27T13:46:02.000Z",
+      "published": "2026-12-27T23:50:18.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "377f6dc1e4d4",
-      "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
+      "id": "146d88bffc21",
+      "title": "事关医保、税费、汽车 这些新规1月1日起实施",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755728.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-27T13:38:13.000Z",
+      "published": "2026-12-27T23:44:16.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "286e806c1806",
-      "title": "链接资本园区校友资源  长沙“满天星杯”赋能青年科创成果转化",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755697.shtml",
+      "id": "d9c5d1d3d273",
+      "title": "中国日均词元调用量超1200万亿",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755723.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-27T13:06:55.000Z",
+      "published": "2026-12-27T23:29:17.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
