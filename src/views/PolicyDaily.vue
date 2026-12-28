@@ -50,10 +50,13 @@
         :key="g"
         class="stat-card"
         :class="{ active: activeGroup === g }"
-        @click="activeGroup = activeGroup === g ? '全部' : g"
+        @click="selectGroup(g)"
       >
         <div class="text-xs mb-1" style="color: var(--text-secondary)">{{ g }}</div>
-        <div class="text-2xl font-bold" style="color: var(--text-primary)">{{ tagCount[g] || 0 }}</div>
+        <div class="flex items-baseline gap-2">
+          <span class="text-2xl font-bold" style="color: var(--text-primary)">{{ tagCount[g] || 0 }}</span>
+          <span v-if="!showMacro && macroInGroupCount[g] > 0" class="text-[11px]" style="color: var(--text-muted)">含宏观 {{ macroInGroupCount[g] }}</span>
+        </div>
       </button>
     </div>
 
@@ -63,9 +66,11 @@
     <div v-else-if="visibleItems.length === 0" class="card-base p-10 text-center">
       <div class="text-4xl mb-3">📭</div>
       <div style="color: var(--text-primary)">当前筛选下暂无政策</div>
-      <p class="text-sm mt-2" style="color: var(--text-secondary)">
-        可切换地区 / 领域 / 日期，或运行 <code>npm run policy:daily</code> 重新生成。
-      </p>
+      <p class="text-sm mt-2" style="color: var(--text-secondary)">{{ emptyReason }}</p>
+      <div class="flex flex-wrap justify-center gap-3 mt-4">
+        <button v-if="!showMacro && macroCount > 0" class="region-btn active" @click="showMacro = true">显示宏观政策（{{ macroCount }}）</button>
+        <button v-if="activeGroup !== '全部' || activeRegion !== '全部' || keyword" class="region-btn" @click="resetFilters">重置筛选条件</button>
+      </div>
     </div>
     <div v-else class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-8">
       <article v-for="item in visibleItems" :key="item.id" class="card-base p-5 policy-card">
@@ -174,8 +179,15 @@ const updatedAt = computed(() => {
   }).format(d)
 })
 
-const regionCount = computed(() => {
+const baseItems = computed(() => {
   const items = snapshot.value.items || []
+  if (activeRegion.value === '全部') return items
+  return items.filter((i) => i.region === activeRegion.value)
+})
+
+// 地区按钮、领域卡片数字与实际列表统一口径（均随“显示宏观政策”开关同步）
+const regionCount = computed(() => {
+  const items = macroFilteredItems.value
   return {
     全部: items.length,
     国内: items.filter((i) => i.region === '国内').length,
@@ -183,18 +195,30 @@ const regionCount = computed(() => {
   }
 })
 
-const baseItems = computed(() => {
-  const items = snapshot.value.items || []
-  if (activeRegion.value === '全部') return items
-  return items.filter((i) => i.region === activeRegion.value)
+const macroFilteredItems = computed(() => {
+  if (showMacro.value) return baseItems.value
+  return baseItems.value.filter((i) => i.relevance !== '宏观政策')
 })
 
 const tagCount = computed(() => {
-  const items = baseItems.value
+  const items = macroFilteredItems.value
   return Object.fromEntries(groupNames.map((g) => [g, items.filter((i) => (i.tags || []).includes(g)).length]))
 })
 
+const macroInGroupCount = computed(() => {
+  const macroItems = baseItems.value.filter((i) => i.relevance === '宏观政策')
+  return Object.fromEntries(groupNames.map((g) => [g, macroItems.filter((i) => (i.tags || []).includes(g)).length]))
+})
+
 const macroCount = computed(() => baseItems.value.filter((i) => i.relevance === '宏观政策').length)
+
+const emptyReason = computed(() => {
+  if (!showMacro.value && macroCount.value > 0) {
+    return `有 ${macroCount.value} 条「宏观政策」当前被隐藏，其中可能包含国家级政策。点击下方按钮即可展开查看。`
+  }
+  if (keyword.value) return `关键词「${keyword.value}」在当前筛选范围内没有匹配结果，可尝试清空关键词。`
+  return '当前日期、地区或领域组合下没有匹配的政策条目，可切换其他条件试试。'
+})
 
 const visibleItems = computed(() => {
   let items = baseItems.value
@@ -210,6 +234,24 @@ const visibleItems = computed(() => {
   }
   return items
 })
+
+function selectGroup(g) {
+  const next = activeGroup.value === g ? '全部' : g
+  activeGroup.value = next
+  // 若该领域非宏观条目为空、但包含宏观政策（如“国家级”），点击时自动展开宏观政策避免空列表
+  if (next !== '全部' && !showMacro.value) {
+    const pool = baseItems.value.filter((i) => (i.tags || []).includes(next))
+    const nonMacro = pool.filter((i) => i.relevance !== '宏观政策').length
+    const macro = pool.length - nonMacro
+    if (nonMacro === 0 && macro > 0) showMacro.value = true
+  }
+}
+
+function resetFilters() {
+  activeGroup.value = '全部'
+  activeRegion.value = '全部'
+  keyword.value = ''
+}
 
 function relClass(rel) {
   if (rel === '重点相关') return 'rel-hit'
