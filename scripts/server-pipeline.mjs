@@ -68,7 +68,7 @@ async function main() {
     ['collect-rss.js', 180000],
     ['collect-moe-policy.js', 180000],
     ['collect-policy.js', 240000],
-    ['ai-process.js', process.env.AI_API_KEY ? 20 * 60 * 1000 : 120000],
+    ['ai-process.js', 20 * 60 * 1000],
     ['cluster.js', 60000],
     ['generate-json.js', 180000],
   ]

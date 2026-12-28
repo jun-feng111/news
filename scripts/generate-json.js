@@ -15,6 +15,8 @@ const FEEDS_PATH = path.join(process.cwd(), 'src', 'data', 'feeds.json')
 //   - Bing·大学生就业政策/高校毕业生就业创业政策/人社部就业创业政策/大学生创业扶持政策
 //     这几个 feeds.json 新增的政策源，强制归"政策"
 const SOURCE_TO_CATEGORY = {
+  '量子位': 'AI',
+  '中新网国内': '综合',
   '中新网社会': '社会',
   '中新网教育': '社会',
   '中新网时政': '综合',
@@ -37,7 +39,7 @@ function normalizeCategory(cat) {
   // "政策"分类严格化：只有明确标注为"政策"的才归政策，
   // "时政/政府/政务"不再归"政策"（这些是综合时政新闻，不是政策文件）
   if (c.includes('政策')) return '政策'
-  if (c.includes('就业') || c.includes('创业') || c.includes('大学生') || c.includes('人社') || c.includes('招聘') || c.includes('人才')) return '就业'
+  if (c.includes('就业') || c.includes('创业') || c.includes('大学生') || c.includes('人社') || c.includes('招聘') || c.includes('人才')) return '社会'
   if (c.includes('财经') || c.includes('金融') || c.includes('经济')) return '财经'
   if (c.includes('开发') || c.includes('编程') || c.includes('代码') || c.includes('物联网') || c.includes('计算机') || c.includes('软件')) return '开发'
   if (c.includes('科技') || c.includes('tech')) return '科技'
@@ -165,6 +167,12 @@ function main() {
   for (const a of articles) {
     // 优先按来源强制归类（修正历史错误），否则走关键词归一化
     a.category = SOURCE_TO_CATEGORY[a.source] || normalizeCategory(a.category)
+    // 摘要兜底：绝不让列表出现 summary 为空的卡片
+    if (!a.summary || typeof a.summary !== 'string' || !a.summary.trim()) {
+      const clean = String(a.content || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
+      a.summary = (clean && clean !== a.title ? clean.slice(0, 110) : a.title) || ''
+    }
+    if (!Array.isArray(a.tags)) a.tags = []
   }
 
   // 垃圾拦截：剔除乱码标题 / 远古链接（清理存量污染，新数据由采集端修复不再产生）

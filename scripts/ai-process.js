@@ -1,92 +1,123 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import https from 'node:https'
 
 const DATA_DIR = path.join(process.cwd(), 'public', 'data')
 const RAW_PATH = path.join(DATA_DIR, 'raw-articles.json')
 const PROCESSED_PATH = path.join(DATA_DIR, 'processed-articles.json')
+const ROOT_DIR = process.cwd()
 
-// 智谱 GLM（OpenAI 兼容）。key 只从环境变量读取，切勿硬编码进代码。
-const API_URL = 'https://open.bigmodel.cn/api/paas/v4/chat/completions'
-const API_KEY = process.env.AI_API_KEY
-const MODEL = 'glm-4-flash'
+// AI 配置优先级：AI_API_KEY（智谱 GLM） > TOKENHUB_API_KEY（腾讯 TokenHub，服务器默认已配置）
+// 两者都没有时，仍会对全部文章执行启发式分类与非空摘要兜底，绝不输出空摘要或原样英文未处理字段。
+function parseEnvFile(file) {
+  const out = {}
+  try {
+    for (const line of fs.readFileSync(file, 'utf8').split(/\r?\n/)) {
+      const m = /^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)\s*$/.exec(line)
+      if (!m) continue
+      let v = m[2].trim()
+      if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) v = v.slice(1, -1)
+      out[m[1]] = v
+    }
+  } catch {}
+  return out
+}
 
-// 控制参数
-const AI_BUDGET_MS = 35 * 60 * 1000   // 全局时间预算：35 分钟，给后续步骤留余量
-const FRESH_WINDOW_MS = 48 * 3600 * 1000  // 只给 48 小时内的文章调 AI，旧文走启发式
-const CONCURRENCY = 5                 // 并发调用数（免费档也别开太大，避免 429）
-const MAX_BAD_CHUNKS = 2              // 连续整块失败即判定不可达，提前结束
-const REQ_TIMEOUT_MS = 25000          // 单请求超时：25 秒
+const envLocal = parseEnvFile(path.join(ROOT_DIR, '.env.local'))
+const envFile = parseEnvFile(path.join(ROOT_DIR, '.env'))
+const pick = (k) => String(process.env[k] || envLocal[k] || envFile[k] || '').trim()
+
+const ZHIPU_KEY = pick('AI_API_KEY')
+const TOKENHUB_KEY = pick('TOKENHUB_API_KEY')
+const PROVIDER = ZHIPU_KEY ? 'zhipu' : (TOKENHUB_KEY ? 'tokenhub' : 'none')
+const API_KEY = ZHIPU_KEY || TOKENHUB_KEY || ''
+const API_URL = PROVIDER === 'zhipu'
+  ? (pick('AI_BASE_URL') || 'https://open.bigmodel.cn/api/paas/v4/chat/completions')
+  : ((pick('TOKENHUB_BASE_URL') || 'https://tokenhub.tencentmaas.com/v1').replace(/\/+$/, '') + '/chat/completions')
+const MODEL = PROVIDER === 'zhipu'
+  ? (pick('AI_MODEL') || 'glm-4-flash')
+  : (pick('TOKENHUB_MODEL') || 'deepseek-v4.1-flash-economy')
+
+const AI_BUDGET_MS = Number(process.env.AI_BUDGET_MS) || 12 * 60 * 1000
+const FRESH_WINDOW_MS = 48 * 3600 * 1000
+const CONCURRENCY = Number(process.env.AI_CONCURRENCY) || 6
+const MAX_AI_ITEMS = Number(process.env.AI_MAX_ITEMS) || 420
+const MAX_BAD_CHUNKS = 3
+const REQ_TIMEOUT_MS = 35000
+const ALLOWED_CATS = new Set(['AI', '科技', '财经', '开发', '政策', '社会', '综合'])
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)) }
 
-function callAI(prompt, maxTokens = 400, systemMsg = '你是新闻分析助手，必须返回合法JSON') {
-  return callChat({
+function extractJsonObject(text) {
+  const s = String(text || '').replace(/```json|```/gi, '').trim()
+  try { return JSON.parse(s) } catch {}
+  const start = s.indexOf('{')
+  const end = s.lastIndexOf('}')
+  if (start >= 0 && end > start) {
+    const sub = s.slice(start, end + 1)
+    try { return JSON.parse(sub) } catch {}
+    // 容错：去掉尾逗号再试一次
+    return JSON.parse(sub.replace(/,\s*([}\]])/g, '$1'))
+  }
+  throw new Error('AI 返回中未找到合法 JSON 对象')
+}
+
+async function callChat({ systemMsg, userMsg, maxTokens = 400, jsonMode = false }) {
+  const body = {
     model: MODEL,
     messages: [
       { role: 'system', content: systemMsg },
-      { role: 'user', content: prompt },
+      { role: 'user', content: userMsg },
     ],
     temperature: 0.3,
-    max_tokens: maxTokens,
-    response_format: { type: 'json_object' },
+    // TokenHub 推理模型会先输出 reasoning_content，给足 token 防止 JSON 被截断
+    max_tokens: jsonMode ? (PROVIDER === 'zhipu' ? 800 : 1000) : maxTokens,
+  }
+  if (jsonMode && PROVIDER === 'zhipu') body.response_format = { type: 'json_object' }
+
+  const res = await fetch(API_URL, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'Authorization': `Bearer ${API_KEY}`,
+    },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(REQ_TIMEOUT_MS),
+  })
+  const data = await res.json().catch(() => null)
+  if (!res.ok || data?.error) {
+    const msg = data?.error?.message || data?.message || `HTTP ${res.status}`
+    const err = new Error(msg)
+    err.status = res.status
+    throw err
+  }
+  return data?.choices?.[0]?.message?.content || ''
+}
+
+function callAI(prompt) {
+  return callChat({
+    systemMsg: '你是科技新闻分析助手，只返回合法 JSON 对象，不要输出 markdown 代码块或多余解释。',
+    userMsg: prompt,
+    jsonMode: true,
   })
 }
 
 function callAIText(prompt, maxTokens = 2000) {
   return callChat({
-    model: MODEL,
-    messages: [
-      { role: 'system', content: '你是一位专业的科技新闻翻译，将英文翻译成流畅的简体中文。技术术语保留英文在括号内，如：大语言模型(LLM)。保持段落结构。' },
-      { role: 'user', content: prompt },
-    ],
-    temperature: 0.3,
-    max_tokens: maxTokens,
+    systemMsg: '你是一位专业的科技新闻翻译，将英文翻译成流畅的简体中文。技术术语保留英文在括号内，如：大语言模型(LLM)。保持段落结构。',
+    userMsg: prompt,
+    maxTokens,
   })
 }
 
-function callChat(bodyObj) {
-  return new Promise((resolve, reject) => {
-    const body = JSON.stringify(bodyObj)
-    const req = https.request(API_URL, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Authorization': `Bearer ${API_KEY}`,
-      },
-    }, (res) => {
-      let data = ''
-      res.on('data', c => data += c)
-      res.on('end', () => {
-        try {
-          const json = JSON.parse(data)
-          if (json.error) {
-            const msg = json.error.message || JSON.stringify(json.error)
-            reject(new Error(msg))
-            return
-          }
-          resolve(json.choices?.[0]?.message?.content || '')
-        } catch (e) {
-          reject(new Error('parse error: ' + data.slice(0, 200)))
-        }
-      })
-    })
-    req.on('error', reject)
-    req.setTimeout(REQ_TIMEOUT_MS, () => { req.destroy(); reject(new Error('timeout')) })
-    req.write(body)
-    req.end()
-  })
-}
-
-// 限流重试：遇到 429 退避后重试，最多 3 次
 async function withRetry(fn, tries = 3) {
   for (let i = 0; i < tries; i++) {
     try {
       return await fn()
     } catch (e) {
-      const isRate = /429|rate.?limit/i.test(e.message)
-      if (isRate && i < tries - 1) {
-        await sleep(1000 * (i + 1))
+      const msg = String(e.message || e)
+      const retryable = /429|5\d{2}|timeout|aborted|fetch failed|rate/i.test(msg) || e.name === 'TimeoutError' || e.name === 'AbortError'
+      if (retryable && i < tries - 1) {
+        await sleep(1500 * (i + 1))
         continue
       }
       throw e
@@ -96,8 +127,10 @@ async function withRetry(fn, tries = 3) {
 
 function isChinese(text) {
   if (!text) return true
-  const chineseChars = (text.match(/[\u4e00-\u9fa5]/g) || []).length
-  return chineseChars / text.length > 0.3
+  const s = String(text)
+  const chineseChars = (s.match(/[一-龥]/g) || []).length
+  const nonSpace = s.replace(/\s/g, '').length || 1
+  return chineseChars / nonSpace >= 0.2
 }
 
 function splitLongText(text, maxLen = 3000) {
@@ -109,9 +142,7 @@ function splitLongText(text, maxLen = 3000) {
     if ((current + p).length > maxLen) {
       if (current) chunks.push(current)
       if (p.length > maxLen) {
-        for (let i = 0; i < p.length; i += maxLen) {
-          chunks.push(p.slice(i, i + maxLen))
-        }
+        for (let i = 0; i < p.length; i += maxLen) chunks.push(p.slice(i, i + maxLen))
         current = ''
       } else {
         current = p
@@ -124,78 +155,83 @@ function splitLongText(text, maxLen = 3000) {
   return chunks
 }
 
+function cleanText(s) {
+  return String(s || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&[a-z#0-9]+;/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
 function simpleScore(article) {
   let score = 50
-  const titleLen = article.title.length
-  if (titleLen > 20 && titleLen < 80) score += 10
-  const hotKeywords = ['AI', '人工智能', 'GPT', '大模型', 'Agent', '突破', '发布', '融资', '开源', '革命', 'launch', 'release', 'breakthrough']
+  const titleLen = (article.title || '').length
+  if (titleLen > 12 && titleLen < 80) score += 10
+  const hotKeywords = ['AI', '人工智能', 'GPT', '大模型', 'Agent', '突破', '发布', '融资', '开源', 'launch', 'release', 'breakthrough']
   for (const kw of hotKeywords) {
-    if (article.title.includes(kw) || (article.content || '').includes(kw)) score += 5
+    if ((article.title || '').toLowerCase().includes(kw.toLowerCase())) score += 5
   }
   const hoursAgo = (Date.now() - new Date(article.published).getTime()) / 3600000
   if (hoursAgo < 6) score += 15
   else if (hoursAgo < 24) score += 10
   else if (hoursAgo < 48) score += 5
-  else score -= 10
+  else score -= 5
   return Math.max(0, Math.min(100, score))
 }
 
 function simpleCategory(article) {
-  const text = (article.title + ' ' + (article.content || '')).toLowerCase()
-  if (/ai|人工智能|gpt|llm|大模型|machine learning|deep learning|openai|claude|gemini/.test(text)) return 'AI'
-  if (/股市|基金|融资|经济|金融|投资|stock|finance|market/.test(text)) return '财经'
-  if (/代码|编程|开发|github|框架|api|programming|developer|rust|python|javascript/.test(text)) return '开发'
-  if (/科技|technology|手机|芯片|硬件|tech|apple|google|microsoft|meta/.test(text)) return '科技'
-  // 就业/政策/社会 这类语义较强的分类，启发式无法可靠判定时，保留采集时的标注，避免被误并到"综合"
-  if (/就业|招聘|智联|boss|直聘|应届|求职|职场|春招|秋招/.test(text)) return '就业'
-  // 政策分类提高门槛：避免灾害/体育/外交等时政新闻被误归"政策"
-  // 必须同时命中 (政策文种词) + (政策主体词或就业创业主题词)，才认定为政策
-  // 政策文种：通知/办法/条例/意见/方案/规定/决定/公告/通告/实施细则/印发/若干政策/政策措施
-  // 政策主体：国务院/部委/教育部/人社部/财政部/发改委/省政府/厅/局/办公室
-  // 就业创业主题：就业/创业/高校毕业生/大学生/毕业生/职业/技能/人才/见习/灵活就业
-  const titleZh = article.title
-  const POLICY_DOC = /(通知|办法|条例|意见|方案|规定|决定|公告|通告|实施细则|印发|若干政策|政策措施|扶持政策|补贴政策|帮扶政策|三年行动|行动计划)/
-  const POLICY_BODY = /(国务院|部委|教育部|人社部|财政部|发改委|省政府|省厅|市局|办公室|办公厅|部门|中央)/
-  const EMP_TOPIC = /(就业|创业|高校毕业生|大学生|毕业生|职业|技能|人才|见习|灵活就业|就业帮扶|创业担保|创业孵化|就业补贴)/
-  // 1) 标题含政策文种 + 政策主体 → 政策
-  // 2) 标题含政策文种 + 就业创业主题 → 政策（大学生就业创业政策）
-  // 3) 来源是部委/政策目录 → 政策（已在采集时标注，这里保留）
-  if (POLICY_DOC.test(titleZh) && (POLICY_BODY.test(titleZh) || EMP_TOPIC.test(titleZh))) return '政策'
-  if (/政策/.test(titleZh) && EMP_TOPIC.test(titleZh)) return '政策'
   if (article.category === '政策') return '政策'
-  // 时政类新闻（含"时政/政务/政府"但未命中政策文种）不再归"政策"，归"综合"
-  if (/社会|事故|灾害|救援|民生/.test(text)) return '社会'
-  return article.category || '综合'
+  const text = `${article.title || ''} ${article.content || ''}`
+  // 注意英文缩写必须带 \b 词边界：避免 said / available 里的 "ai" 误判为人工智能
+  if (/\bai\b|人工智能|大模型|\bllm\b|\bgpt\b|chatgpt|openai|claude|gemini|deepseek|sora|智能体|多模态|生成式ai|agent\b|machine learning|deep learning|neural network/i.test(text)) return 'AI'
+  if (/股市|基金|融资|经济|金融|投资|利率|财报|\bipo\b|stock|finance|revenue|earnings/i.test(text)) return '财经'
+  if (/代码|编程|框架|开源项目|编译器|数据库|操作系统|内核|github|api\b|programming|developer|rust\b|python|javascript|typescript|kubernetes|linux/i.test(text)) return '开发'
+  if (/科技|芯片|半导体|手机|硬件|消费电子|机器人|新能源|电池|汽车|卫星|apple|iphone|huawei|tesla|nvidia|samsung|tech/i.test(text)) return '科技'
+  if (/就业|招聘|求职|春招|秋招|毕业生/i.test(text)) return '社会'
+  if (/社会|民生|事故|灾害|救援|天气|交通|教育|医疗/i.test(text)) return '社会'
+  return ALLOWED_CATS.has(article.category) ? article.category : '综合'
 }
 
 function simpleSummary(article) {
-  const text = article.content || article.title
-  const sentences = text.split(/[。.！!？?]/).filter(s => s.trim().length > 5)
-  return sentences.slice(0, 2).join('。').slice(0, 100) || article.title
+  const text = cleanText(article.content) || ''
+  if (text && text !== article.title) return text.slice(0, 100)
+  return String(article.title || '').slice(0, 100)
+}
+
+function normalizeAiCategory(cat, article) {
+  const c = String(cat || '').trim()
+  if (c === '就业') return '社会'
+  if (ALLOWED_CATS.has(c)) return c
+  return article.category === '政策' ? '政策' : simpleCategory(article)
 }
 
 async function processWithAI(article) {
-  const content = (article.content || '').trim() || '(无正文，根据标题分析)'
-  const prompt = `分析新闻返回JSON：{"title_zh":"中文标题(如果是英文则翻译成中文,如果是中文则保留)","summary":"50-100字中文摘要","category":"AI/科技/财经/综合/开发/就业/政策/社会","score":0到100评分,"tags":["标签1","标签2"]}
+  const content = cleanText(article.content) || '(无正文，根据标题分析)'
+  const prompt = `请分析下面这篇新闻，返回 JSON：
+{"title_zh":"中文标题（英文必须翻译成通顺地道的中文，知名公司/产品如 OpenAI、NVIDIA、iPhone 可保留英文；中文标题保持原意精炼至40字内）","summary":"50-80字中文摘要，提炼核心事实、数据或看点，不要照抄标题","category":"AI/科技/财经/开发/政策/社会/综合 七选一","score":0到100整数评分,"tags":["2到4个中文标签"]}
 
 分类规则（严格遵守）：
-- "政策"：仅限政府/部门正式发布的政策文件，标题必须同时包含【政策文种词】(通知/办法/条例/意见/方案/规定/决定/公告/通告/实施细则/印发/若干政策/政策措施/扶持政策/补贴政策/帮扶政策/三年行动/行动计划) 和【政策主体或主题词】(国务院/部委/教育部/人社部/财政部/发改委/省政府/办公厅/就业/创业/高校毕业生/大学生/毕业生/职业/技能/人才/见习/灵活就业)。重点：大学生就业创业政策、高校毕业生就业政策、人社部就业创业政策、创业扶持政策、就业补贴政策都归"政策"。
-- "就业"：招聘/求职/秋招/春招/校招/应届生求职/薪酬/职场等就业市场动态新闻（非政策文件）。
-- "时政/外交/灾害/体育/社会民生/领导人活动/会议报道"等非政策文件，禁止归"政策"，按内容归"综合"或"社会"。
-- 即使标题含"政府/时政/政务"但未命中政策文种词，不得归"政策"。
+1. "AI"：人工智能、大模型、生成式AI、智能体(Agent)、AI芯片/算力、AI应用落地、具身智能。海外科技媒体中的 AI 新闻必须归 "AI" 而不是 "科技"。
+2. "政策"：仅限政府/部委正式发布的通知/办法/条例/规定/意见/方案等文件。普通时政新闻、灾害、外交、体育、会议报道禁止归政策。
+3. "开发"：编程语言、开源框架、软件工程、架构、数据库、DevOps 等开发者技术。
+4. "科技"：消费电子、手机数码、半导体硬件、汽车新能源、航天、互联网产品动态（非AI主题、非开发者技术）。
+5. "财经"：金融市场、宏观经济、企业财报与投融资。 "社会"：民生、社会事件、就业招聘、教育、医疗健康。 "综合"：其他国内国际时事要闻。
+6. 分类只能是上述七个值之一，禁止返回 "就业"。
 
 标题: ${article.title}
 来源: ${article.source}
-内容: ${content.slice(0, 400)}`
+原始分类: ${article.category || '未标'}
+内容: ${content.slice(0, 500)}`
 
-  const result = await withRetry(() => callAI(prompt))
-  const parsed = JSON.parse(result)
+  const raw = await withRetry(() => callAI(prompt))
+  const parsed = extractJsonObject(raw)
+  const titleZh = cleanText(parsed.title_zh || '').slice(0, 80)
   return {
-    title: parsed.title_zh || article.title,
-    summary: parsed.summary || simpleSummary(article),
-    category: parsed.category || simpleCategory(article),
-    score: typeof parsed.score === 'number' ? parsed.score : simpleScore(article),
-    tags: Array.isArray(parsed.tags) ? parsed.tags.slice(0, 5) : [],
+    title: titleZh || article.title,
+    summary: cleanText(parsed.summary || '').slice(0, 160) || simpleSummary(article),
+    category: normalizeAiCategory(parsed.category, article),
+    score: typeof parsed.score === 'number' ? Math.max(0, Math.min(100, Math.round(parsed.score))) : simpleScore(article),
+    tags: Array.isArray(parsed.tags) ? parsed.tags.map(t => cleanText(t)).filter(Boolean).slice(0, 4) : [],
   }
 }
 
@@ -206,9 +242,8 @@ async function translateFullContent(article) {
   const results = []
   for (const chunk of chunks.slice(0, 3)) {
     try {
-      const translated = await withRetry(() => callAIText(`将以下英文翻译成中文，保持段落结构：\n\n${chunk}`, 2000))
-      results.push(translated)
-    } catch (e) {
+      results.push(await withRetry(() => callAIText(`将以下英文翻译成中文，保持段落结构：\n\n${chunk}`, 2000)))
+    } catch {
       results.push(chunk)
     }
     await sleep(300)
@@ -216,13 +251,10 @@ async function translateFullContent(article) {
   return results.join('\n\n')
 }
 
-// 处理单篇：返回统计。meta 失败算该篇失败；翻译失败非致命（回退原文）。
 async function processArticle(article) {
   const stat = { ok: true, ai: 0, trans: 0, fail: 0 }
-  const needMeta = !article.summary || !article.score || !article.tags?.length
+  const needMeta = !article.summary || !article.score || !article.tags?.length || !isChinese(article.title)
   const needTrans = !article.contentZh && article.contentFull && !isChinese(article.contentFull)
-
-  if (!needMeta && !needTrans) return stat
 
   if (needMeta) {
     try {
@@ -247,20 +279,25 @@ async function processArticle(article) {
     try {
       article.contentZh = await translateFullContent(article)
       stat.trans = 1
-    } catch (e) {
+    } catch {
       article.contentZh = article.contentFull || ''
     }
   } else if (!article.contentZh && article.contentFull) {
     article.contentZh = article.contentFull
   }
 
-  // 强制翻译的 AI/科技 旧文：还原原始分类，避免被 AI 误归其它类
-  if (article.__origCat) {
-    article.category = article.__origCat
-    delete article.__origCat
-  }
-
+  if (!article.summary) article.summary = simpleSummary(article)
+  if (!ALLOWED_CATS.has(article.category)) article.category = simpleCategory(article)
   return stat
+}
+
+function applyHeuristicFallback(a, { forceCategory = true } = {}) {
+  if (!a.summary) a.summary = simpleSummary(a)
+  if (!a.score) a.score = simpleScore(a)
+  if (!Array.isArray(a.tags)) a.tags = []
+  if (forceCategory || !ALLOWED_CATS.has(a.category)) {
+    a.category = simpleCategory(a)
+  }
 }
 
 async function main() {
@@ -270,50 +307,63 @@ async function main() {
   }
 
   const articles = JSON.parse(fs.readFileSync(RAW_PATH, 'utf8'))
-  console.log(`读取 ${articles.length} 篇文章...`)
-  console.log(`API: 智谱 GLM (${MODEL})`)
-
+  console.log(`读取 ${articles.length} 篇文章，AI 提供商=${PROVIDER}，模型=${MODEL}`)
   const now = Date.now()
-  let fresh = []
-  let skippedOld = 0
-
-  // AI/科技 多为英文源（TechCrunch 等），需始终翻译，不受 48h 新鲜度窗口限制
-  const FORCE_AI_CATS = new Set(['AI', '科技'])
 
   if (!API_KEY) {
-    console.warn('⚠️ 未设置 AI_API_KEY，全部文章改用启发式摘要（不调 AI）')
-  } else {
-    for (const a of articles) {
-      const pub = a.published ? new Date(a.published).getTime() : NaN
-      const isFresh = isNaN(pub) ? true : (now - pub <= FRESH_WINDOW_MS)
-      const forceAI = FORCE_AI_CATS.has(a.category)
-      if (!isFresh && !forceAI) {
-        if (!a.summary) a.summary = simpleSummary(a)
-        if (!a.score) a.score = simpleScore(a)
-        if (!a.category) a.category = simpleCategory(a)
-        if (!a.tags?.length) a.tags = []
-        skippedOld++
-        continue
-      }
-      // 超窗口但被强制处理的旧 AI/科技 文章：记录原分类，处理完还原，避免被 AI 误归其它类
-      if (forceAI && !isFresh) a.__origCat = a.category
-      fresh.push(a)
-    }
-    // 优先处理 48h 内新鲜文；AI/科技 旧文（强制翻译）排到后面，避免预算耗尽时饿死新鲜文
-    fresh.sort((a, b) => (a.__origCat ? 1 : 0) - (b.__origCat ? 1 : 0))
-    console.log(`将调 AI ${fresh.length} 篇（含强制翻译的 AI/科技 旧文）；跳过其余旧文 ${skippedOld} 篇用启发式`)
+    console.warn('⚠️ 未设置 AI_API_KEY / TOKENHUB_API_KEY，全部文章采用启发式分类与摘要兜底')
+    for (const a of articles) applyHeuristicFallback(a)
+    fs.writeFileSync(PROCESSED_PATH, JSON.stringify(articles, null, 2))
+    console.log('启发式处理完成（摘要与分类已补齐）')
+    return
   }
+
+  // 缺摘要、纯英文标题或 48h 内的新文章都交给 AI；最多处理 MAX_AI_ITEMS 篇控制时长
+  const queue = articles.filter(a => {
+    const pub = a.published ? new Date(a.published).getTime() : NaN
+    const isFresh = isNaN(pub) ? true : (now - pub <= FRESH_WINDOW_MS)
+    return isFresh || !a.summary || !isChinese(a.title) || ['AI', '科技'].includes(a.category)
+  })
+  queue.sort((a, b) => {
+    const aNeed = (!a.summary || !isChinese(a.title)) ? 0 : 1
+    const bNeed = (!b.summary || !isChinese(b.title)) ? 0 : 1
+    if (aNeed !== bNeed) return aNeed - bNeed
+    return String(b.published || '').localeCompare(String(a.published || ''))
+  })
+
+  // 断点续跑：复用上次已 AI 处理成功（有摘要且有标签）的同 id 文章，避免重启后重复调用
+  let resumed = 0
+  if (fs.existsSync(PROCESSED_PATH)) {
+    try {
+      const prevMap = new Map(JSON.parse(fs.readFileSync(PROCESSED_PATH, 'utf8')).map(x => [String(x.id), x]))
+      for (const a of articles) {
+        const p = prevMap.get(String(a.id))
+        if (p && p.summary && Array.isArray(p.tags) && p.tags.length >= 1 && p.score) {
+          a.title = p.title
+          a.summary = p.summary
+          a.category = p.category || a.category
+          a.score = p.score
+          a.tags = p.tags
+          resumed++
+        }
+      }
+    } catch {}
+  }
+  const targetSet = new Set(queue.filter(a => !(a.summary && Array.isArray(a.tags) && a.tags.length >= 1)).slice(0, MAX_AI_ITEMS))
+  const todo = articles.filter(a => targetSet.has(a))
+  console.log(`已复用上次 AI 结果 ${resumed} 篇`)
+  console.log(`将调 AI 处理 ${todo.length} 篇；其余 ${articles.length - todo.length} 篇用启发式补齐`)
 
   let aiCount = 0, failCount = 0, transCount = 0
   const start = Date.now()
   let badChunks = 0
 
-  for (let i = 0; i < fresh.length; i += CONCURRENCY) {
+  for (let i = 0; i < todo.length; i += CONCURRENCY) {
     if (Date.now() - start > AI_BUDGET_MS) {
-      console.log(`\n[AI] 已达时间预算(${AI_BUDGET_MS / 60000}分钟)，剩余 ${fresh.length - i} 篇改用启发式，确保流水线完成并提交`)
+      console.log(`\n[AI] 已达时间预算(${AI_BUDGET_MS / 60000}分钟)，剩余 ${todo.length - i} 篇改用启发式`)
       break
     }
-    const chunk = fresh.slice(i, i + CONCURRENCY)
+    const chunk = todo.slice(i, i + CONCURRENCY)
     const results = await Promise.all(chunk.map(a => processArticle(a)))
 
     let chunkFails = 0
@@ -324,25 +374,26 @@ async function main() {
       if (!r.ok) chunkFails++
     }
 
-    // 整块全失败：疑似不可达，连出两块就提前收工
     if (chunkFails === chunk.length) {
       badChunks++
       if (badChunks >= MAX_BAD_CHUNKS) {
-        console.log(`\n[AI] 连续 ${MAX_BAD_CHUNKS} 块调用全部失败，疑似 API 不可达，提前结束 AI 步骤`)
+        console.log(`\n[AI] 连续 ${MAX_BAD_CHUNKS} 块调用全部失败，提前结束 AI 步骤并走启发式兜底`)
         break
       }
     } else {
       badChunks = 0
     }
 
-    if ((i / CONCURRENCY) % 3 === 0) {
+    if ((i / CONCURRENCY) % 3 === 0 || i + CONCURRENCY >= todo.length) {
+      for (const a of articles) applyHeuristicFallback(a, { forceCategory: false })
       fs.writeFileSync(PROCESSED_PATH, JSON.stringify(articles, null, 2))
-      process.stdout.write(`已处理 ${Math.min(i + CONCURRENCY, fresh.length)}/${fresh.length}\n`)
+      console.log(`已处理 ${Math.min(i + CONCURRENCY, todo.length)}/${todo.length}（成功AI ${aiCount}，失败回退 ${failCount}）`)
     }
   }
 
+  for (const a of articles) applyHeuristicFallback(a, { forceCategory: false })
   fs.writeFileSync(PROCESSED_PATH, JSON.stringify(articles, null, 2))
-  console.log(`\nAI处理完成: ${aiCount}篇元数据, ${transCount}篇翻译, ${failCount}篇失败（旧文启发式 ${skippedOld} 篇）`)
+  console.log(`\nAI处理完成: ${aiCount}篇元数据, ${transCount}篇全文翻译, ${failCount}篇回退启发式`)
 }
 
-main().catch(console.error)
+main().catch((e) => { console.error(e); process.exitCode = 1 })

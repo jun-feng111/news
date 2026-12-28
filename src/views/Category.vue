@@ -16,7 +16,7 @@
         </div>
         <div class="cat-search-box">
           <span class="search-icon">🔍</span>
-          <input v-model.trim="searchQuery" type="text" placeholder="搜索本分类文章，如：银行 招聘 AI" />
+          <input v-model.trim="searchQuery" type="text" placeholder="搜索本分类文章，如：大模型 机器人 芯片" />
           <button v-if="searchQuery" class="search-clear" @click="searchQuery = ''">×</button>
         </div>
       </div>
