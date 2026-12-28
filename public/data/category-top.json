@@ -9,7 +9,7 @@
       "category": "科技",
       "published": "2026-12-27T22:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "category": "科技",
       "published": "2026-12-27T20:46:37.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -83,7 +83,7 @@
       "category": "AI",
       "published": "2026-12-27T22:15:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
-      "score": 65,
+      "score": 60,
       "tags": []
     },
     {
@@ -95,23 +95,11 @@
       "category": "AI",
       "published": "2026-12-27T19:32:22.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
-      "score": 65,
+      "score": 60,
       "tags": []
     }
   ],
   "开发": [
-    {
-      "id": "c64afd823039",
-      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
-      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/SvWcFIumwMF1QyuHVjx3",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-25T16:13:46.000Z",
-      "image": "https://static001.infoq.cn/resource/image/b0/1a/b080d0f9ed3607c61213ec6657e61f1a.png",
-      "score": 60,
-      "tags": []
-    },
     {
       "id": "30a7e5e29f26",
       "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
@@ -137,28 +125,34 @@
       "tags": []
     },
     {
-      "id": "944287ae9086",
-      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
-      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/uErhTgt26mbueQtsplB9",
+      "id": "20a93ff8ac94",
+      "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+      "url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&amp;utm_medium=article",
+      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/I3Mh73QL55DObF1FUyoB",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-25T17:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f4/4f/f4536c024da700e244542f5227d76c4f.jpg",
-      "score": 55,
+      "published": "2026-12-25T17:53:17.000Z",
+      "image": "https://static001.infoq.cn/resource/image/ec/65/ec62380c8527d62a1b07e0d09e9e7e65.jpeg",
+      "score": 50,
       "tags": []
     },
     {
-      "id": "c99545607466",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/SSZhkXIBkKPQUHFlk898",
+      "id": "d3809d474ff9",
+      "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
+      "url": "https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-25T16:46:57.000Z",
-      "image": "https://static001.infoq.cn/resource/image/85/3a/85564d253abfc76e927ce7bccf7be83a.jpg",
-      "score": 55,
-      "tags": []
+      "published": "2026-12-28T15:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/d3/09/d313b0f83fe271d522d670a1c16e5409.jpg"
+    },
+    {
+      "id": "5bd0a0c61840",
+      "title": "AI 时代技术团队独有的人类优势",
+      "url": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-28T14:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/a8/21/a8f127b55f12423ea7b4f775aa620121.jpg"
     }
   ],
   "社会": [
@@ -225,48 +219,48 @@
   ],
   "财经": [
     {
-      "id": "3d8abf0b4066",
-      "title": "冷热皆宜、长短可选！元旦旅游市场持续升温",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755740.shtml",
+      "id": "ae049e4f82a0",
+      "title": "让技术回到人身边，央视财经《AI创造力之夜》播出",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755977.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-28T00:25:14.000Z",
+      "published": "2026-12-28T07:36:00.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "af0aad2ccb2f",
-      "title": "多部门研究部署，2027年要做这些事！",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755739.shtml",
+      "id": "5b06f0e5d10d",
+      "title": "今年前11月中国社会物流总额同比增4.7%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755973.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-28T00:24:18.000Z",
+      "published": "2026-12-28T07:31:49.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "eced5c36adfb",
-      "title": "金价大幅回落，水贝柜台前人挤人！商户：忙到没空吃饭",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml",
+      "id": "823aee7b805c",
+      "title": "12月28日“农产品批发价格200指数”比上周五上升0.52个点",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755965.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-27T23:50:18.000Z",
+      "published": "2026-12-28T07:29:25.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "146d88bffc21",
-      "title": "事关医保、税费、汽车 这些新规1月1日起实施",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755728.shtml",
+      "id": "875bc8d26765",
+      "title": "A股收评：超3300只个股飘绿，创业板指收涨，沪指、深指收跌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755970.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-27T23:44:16.000Z",
+      "published": "2026-12-28T07:22:35.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "d9c5d1d3d273",
-      "title": "中国日均词元调用量超1200万亿",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755723.shtml",
+      "id": "4e96ca1b6b72",
+      "title": "江苏扬州强化转型举措做强实体经济：推动发展向新、结构转优、质态问效",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755956.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-27T23:29:17.000Z",
+      "published": "2026-12-28T06:26:03.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
