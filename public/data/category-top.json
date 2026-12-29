@@ -9,7 +9,7 @@
       "category": "AI",
       "published": "2026-12-28T22:30:28.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "category": "AI",
       "published": "2026-12-28T21:27:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "category": "AI",
       "published": "2026-12-28T20:33:01.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -71,7 +71,7 @@
       "category": "科技",
       "published": "2026-12-28T21:24:37.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -118,68 +118,6 @@
       "category": "科技",
       "published": "2026-12-27T22:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900"
-    }
-  ],
-  "开发": [
-    {
-      "id": "53dcd30f87db",
-      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/2OXBHwpRX0p9QPiGV1Te",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T17:54:43.000Z",
-      "image": "https://static001.infoq.cn/resource/image/99/28/99c2c3e82f6dfb2c7facedfd050cc028.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "96e66fc311de",
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/CrVallmuqpOvyiz984ft",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T15:42:31.000Z",
-      "image": "https://static001.infoq.cn/resource/image/e0/15/e0f899f59ec647aa49217f480f684e15.png",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "5b55c3b9c8e4",
-      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/3jbql9ZjS9V4GVDAfQUk",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T10:01:14.000Z",
-      "image": "https://static001.infoq.cn/resource/image/f0/0c/f0b47280cfe735ayy898ca1590d4a90c.jpg",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "18939a1d6960",
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/GeEhzOEaxCUVyulsa04K",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/c3/97/c3de0a5838b3bbacb137f80f7a495097.jpg",
-      "score": 55,
-      "tags": []
-    },
-    {
-      "id": "c0f9337b3e65",
-      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
-      "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article",
-      "summary": "div align=&#39;right&#39;  a href=&#39;https://www。cn/article/ULVwZZPfiRdGxxHRyAru",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-26T11:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/87/38/87231b28e925ccc642ee881aaed57638.jpg",
-      "score": 50,
-      "tags": []
     }
   ],
   "社会": [
@@ -244,50 +182,97 @@
       "tags": []
     }
   ],
+  "开发": [
+    {
+      "id": "1f8e74d0df7e",
+      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
+      "url": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-29T17:15:11.000Z",
+      "image": "https://static001.infoq.cn/resource/image/84/d2/84e1d6b5d7aa376722cb0112ba02f6d2.jpg"
+    },
+    {
+      "id": "451845fa4eb2",
+      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+      "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-29T16:11:28.000Z",
+      "image": "https://static001.infoq.cn/resource/image/2b/31/2b890ee65f287fba40f0ff0109e87d31.png"
+    },
+    {
+      "id": "99180a42db7f",
+      "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
+      "url": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-29T14:48:57.000Z",
+      "image": "https://static001.infoq.cn/resource/image/d9/bf/d92ffb43943f919e88a0d49b6d37eabf.jpeg"
+    },
+    {
+      "id": "37647c7eb58c",
+      "title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
+      "url": "https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-29T14:10:16.000Z",
+      "image": "https://static001.infoq.cn/resource/image/63/8b/63a5b04e973cedaa6a27a3cd1baa0e8b.jpeg"
+    },
+    {
+      "id": "fd6578307cce",
+      "title": "Pinterest 重构了 Guardian 滥用检测平台，将索引数据的规模从 2 万列缩减至 1 千列",
+      "url": "https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-29T14:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/21/ff/213c0969af3893d8cf82f50075af20ff.jpg"
+    }
+  ],
   "财经": [
     {
-      "id": "ad04732667c3",
-      "title": "加快动能转换，推动经济转型发展",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756389.shtml",
+      "id": "fed5e32f76c6",
+      "title": "深交所发布创业板股票做市交易业务规则及配套业务指南",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756747.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T01:57:47.000Z",
+      "published": "2026-12-29T09:39:38.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "71587e2a8e2e",
-      "title": "事关万亿美妆市场 化妆品标签新国标发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756408.shtml",
+      "id": "6b9a82c8a4de",
+      "title": "（乡村行·看振兴）广西北部湾耕海牧渔：陆海协同充盈“蓝色粮仓”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756743.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T01:55:29.000Z",
+      "published": "2026-12-29T09:37:28.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b81ad13589b8",
-      "title": "A股开盘：三大指数集体高开，超2300只个股飘红",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml",
+      "id": "16d00dd5b397",
+      "title": "重庆第三座动车所正式投运",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756733.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T01:39:14.000Z",
+      "published": "2026-12-29T09:33:46.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "001f8c838bf6",
-      "title": "12月29日央行开展1030亿元隔夜逆回购操作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756386.shtml",
+      "id": "e22c955084c0",
+      "title": "“疆电入渝”工程累计入渝电量突破500亿千瓦时",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756741.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T01:36:42.000Z",
+      "published": "2026-12-29T09:32:42.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "980d63a55265",
-      "title": "12月29日人民币对美元中间价报6.7002 上调15个基点",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756384.shtml",
+      "id": "8f69e86dca6e",
+      "title": "总台大型纪录片《能源革命》开播！",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756681.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T01:36:14.000Z",
+      "published": "2026-12-29T09:13:47.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
