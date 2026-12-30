@@ -1,4 +1,54 @@
 {
+  "AI": [
+    {
+      "id": "c169023a145a",
+      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-29T16:05:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "763a5727c95f",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-29T15:45:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "299ab4d00e35",
+      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-28T22:30:28.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "1113fa956d80",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-30T00:02:26.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+      "score": 65,
+      "tags": []
+    }
+  ],
   "科技": [
     {
       "id": "4e4637d23586",
@@ -9,7 +59,7 @@
       "category": "科技",
       "published": "2026-12-29T23:23:56.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -21,7 +71,7 @@
       "category": "科技",
       "published": "2026-12-29T20:15:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -57,61 +107,35 @@
       "category": "科技",
       "published": "2026-12-29T19:44:30.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826",
-      "score": 65,
-      "tags": []
-    }
-  ],
-  "AI": [
-    {
-      "id": "c169023a145a",
-      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "summary": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-29T16:05:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "763a5727c95f",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "summary": "AI will get cheaper to use, and pricier to build, in 2027",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-29T15:45:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "1113fa956d80",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "summary": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-30T00:02:26.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "299ab4d00e35",
-      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "summary": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-28T22:30:28.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
-      "score": 70,
+      "score": 60,
       "tags": []
     }
   ],
   "社会": [
+    {
+      "id": "03b66f3effb9",
+      "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
+      "summary": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-28T07:37:08.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
+    {
+      "id": "e3a0390349a2",
+      "title": "赛场对接82万余个岗位 湖南职规赛选手开启国赛备战",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755849.shtml",
+      "summary": "中新网长沙12月28日电 (唐小晴 庹炼)12月25日至26日，第四届湖南省大学生职业规划大赛省级决赛现场赛在湖南农业大学举行，30名参赛教师、175名参赛学生同台竞技，角逐全国大赛入场券。27日，国",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-28T03:07:29.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
     {
       "id": "9fa10a04a036",
       "title": "AI会取代老师吗？",
@@ -125,133 +149,118 @@
       "tags": []
     },
     {
-      "id": "add6629e5c1b",
-      "title": "元旦要冻透，雨雪冻雨冰粒落区看这里→",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756971.shtml",
-      "source": "中新网社会",
+      "id": "076539ffb42e",
+      "title": "我国拟修法保障高素质专业化教师队伍建设",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755804.shtml",
+      "summary": "12月28日，教师法修订草案提请十四届全国人大常委会第二十六次会议初次审议。修改教师法有助于以法治力量推动培养造就高素质专业化教师队伍，对推进教育公平与质量提升、筑牢教育强国建设根基具有重要意义",
+      "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-29T23:47:56.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
+      "published": "2026-12-28T02:16:15.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 40,
+      "tags": []
     },
     {
-      "id": "fc965bfb86a1",
-      "title": "今明天北京有大风降温天气 今夜部分地区或现弱降雪",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756968.shtml",
+      "id": "f46e0ec31653",
+      "title": "铁路上海站2027年元旦假期运输方案出台 预计发送旅客228万人次",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757272.shtml",
       "source": "中新网社会",
       "category": "社会",
-      "published": "2026-12-29T23:43:29.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "b28a2acd4ec4",
-      "title": "人这一辈子，一定要去一趟悦己的海口！",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756967.shtml",
-      "source": "中新网社会",
-      "category": "社会",
-      "published": "2026-12-29T23:43:03.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
-    },
-    {
-      "id": "8ea0049107e2",
-      "title": "2026年度字词 为何指向“人工智能”？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml",
-      "source": "中新网社会",
-      "category": "社会",
-      "published": "2026-12-29T23:29:41.000Z",
+      "published": "2026-12-30T07:22:02.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ],
   "开发": [
     {
-      "id": "1f8e74d0df7e",
-      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
-      "url": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&amp;utm_medium=article",
+      "id": "1c83458ec16a",
+      "title": "AI 时代，我们该如何守住人类的主体性",
+      "url": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-29T17:15:11.000Z",
-      "image": "https://static001.infoq.cn/resource/image/84/d2/84e1d6b5d7aa376722cb0112ba02f6d2.jpg"
+      "published": "2026-12-30T14:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/40/5c/40d5869baa2fbe608c0714799a60495c.jpg"
     },
     {
-      "id": "451845fa4eb2",
-      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
-      "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&amp;utm_medium=article",
+      "id": "c2dec300d7bb",
+      "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+      "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-29T16:11:28.000Z",
-      "image": "https://static001.infoq.cn/resource/image/2b/31/2b890ee65f287fba40f0ff0109e87d31.png"
+      "published": "2026-12-30T13:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/1e/a4/1e0dc1fab0a721048bffc95c7c8279a4.jpg"
     },
     {
-      "id": "99180a42db7f",
-      "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
-      "url": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&amp;utm_medium=article",
+      "id": "202e738d146c",
+      "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+      "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-29T14:48:57.000Z",
-      "image": "https://static001.infoq.cn/resource/image/d9/bf/d92ffb43943f919e88a0d49b6d37eabf.jpeg"
+      "published": "2026-12-30T12:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/09/17/0947d510c7a4b7f512b3aeb875af1c17.jpg"
     },
     {
-      "id": "37647c7eb58c",
-      "title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
-      "url": "https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN?utm_source=rss&amp;utm_medium=article",
+      "id": "0e341c22d610",
+      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-29T14:10:16.000Z",
-      "image": "https://static001.infoq.cn/resource/image/63/8b/63a5b04e973cedaa6a27a3cd1baa0e8b.jpeg"
+      "published": "2026-12-30T11:04:22.000Z",
+      "image": "https://static001.infoq.cn/resource/image/0e/c8/0e2c64b50dbf5b279248b5560c01f8c8.png"
     },
     {
-      "id": "fd6578307cce",
-      "title": "Pinterest 重构了 Guardian 滥用检测平台，将索引数据的规模从 2 万列缩减至 1 千列",
-      "url": "https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll?utm_source=rss&amp;utm_medium=article",
+      "id": "142757527b13",
+      "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+      "url": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-29T14:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/21/ff/213c0969af3893d8cf82f50075af20ff.jpg"
+      "published": "2026-12-30T11:00:59.000Z",
+      "image": "https://static001.infoq.cn/resource/image/48/60/48c33dedd1ae550aefb883ea66ab8260.png"
     }
   ],
   "财经": [
     {
-      "id": "c1bcff5e3bf7",
-      "title": "“以旧换新”新目录来了！看看哪些能省钱？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756975.shtml",
+      "id": "36035efeca9b",
+      "title": "河南全面启用新版营业执照  经营主体信息“一码可查”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757283.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T23:56:52.000Z",
+      "published": "2026-12-30T07:35:37.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "d19d3ae79be4",
-      "title": "规则藏在小字里、清零不提醒 消费积分到底谁说了算？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756974.shtml",
+      "id": "00399ceb1124",
+      "title": "湖南江华培育新质生产力 湘南瑶山崛起“新兴工业县”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757282.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T23:55:42.000Z",
+      "published": "2026-12-30T07:32:23.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "31ef85fbf132",
-      "title": "关税调整从哪些方面惠及产业和居民？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756973.shtml",
+      "id": "73a01e429e06",
+      "title": "海南文昌清澜新港内外贸集装箱航线开通",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757278.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T23:53:24.000Z",
+      "published": "2026-12-30T07:28:59.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b77aaad43f1a",
-      "title": "冰雪游、跨境游持续升温 中转组合航线机票或有“捡漏”机会",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756966.shtml",
+      "id": "7fd9808517c6",
+      "title": "市场监管总局开展信用监管数据回流试点 助力优化营商环境",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757266.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T23:39:11.000Z",
+      "published": "2026-12-30T07:26:31.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "128fc3646183",
-      "title": "2027年“国补”政策来了！买哪些消费品有补贴？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756964.shtml",
+      "id": "28680747d5fb",
+      "title": "2027年元旦、春节将至 京津冀三地市场监管部门发布广告合规提示",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757220.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T23:34:27.000Z",
+      "published": "2026-12-30T07:26:00.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]

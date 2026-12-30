@@ -1,0 +1,7 @@
+{
+  "id": "cb4e5daa8c07",
+  "title": "人工智能训练师（高级）实操题通关手册（一）：环境搭建 - 暮色之狐",
+  "url": "https://www.cnblogs.com/gloamfox/p/24118251",
+  "contentZh": "",
+  "contentFull": "\n备考人工智能训练师实操题，第一步不是急着刷题，而是先把本地环境搭好。环境顺了，后面的题目、素材和代码才能跑起来。\n题库下载\n交大官网：https://gjzs.sjtu.edu.cn/skill\n将人工智能训练师（三级、四级）素材下载到本地目录。\n下载完成后解压，目录结构大致如下：\n\n环境配置\n首先需要Python环境，这一步无需多言，确保本机已经安装好Python环境\n进入解压后的文件夹，新建requirements.txt 并添加以下内容：\nimblearn\nxgboost\njoblib\npandas==2.3.3\nmatplotlib\nonnx\nonnxruntime\nopencv-python\ntorch\ntorchaudio\ntorchvision\nscikit-learn\nxlrd\nlabelimg\njupyter\nopenpyxl\nseaborn\npillow\nhttpx[socks]\n\n执行以下命令：\n# 创建虚拟环境\npython -m venv .venv\n\n# 激活虚拟环境\nsource .venv/bin/activate\n\n# 安装依赖项，需要的依赖比较多，会比较慢\npip install -r requirements.txt\n\n# 启动jupyter notebook 交互式环境\n\njupyter notebook\n\n访问Jupyter Notebook\njupyter notebook 正常启动后，浏览器会打开对应页面。访问如下链接，就可以看到素材和题目：\n\n进入后可以看到两个关键目录：\n\n人工智能训练师三级考试平台模拟界面：考试题目\n人工智能训练师三级上网素材：考试操作题对应的代码以及素材\n\n\n环境搭好，刷题才顺。下一篇我们继续整理实操题通关要点，记得关注，别走丢。\n\n\n"
+}
