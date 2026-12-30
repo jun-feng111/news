@@ -1,67 +1,29 @@
 {
-  "AI": [
-    {
-      "id": "c169023a145a",
-      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "summary": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-29T16:05:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "763a5727c95f",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "summary": "AI will get cheaper to use, and pricier to build, in 2027",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-29T15:45:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
-      "score": 80,
-      "tags": []
-    },
-    {
-      "id": "299ab4d00e35",
-      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "summary": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-28T22:30:28.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "25bb7aaa7797",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "Can a word-guessing game keep AI under control",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-28T21:27:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    },
-    {
-      "id": "3352176bbec7",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "summary": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-28T20:33:01.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
-      "score": 75,
-      "tags": []
-    }
-  ],
   "科技": [
+    {
+      "id": "4e4637d23586",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-29T23:23:56.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "cc4d886dbbf7",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-29T20:15:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
     {
       "id": "18436807aa53",
       "title": "Why nuclear startups are supersizing their small modular reactors",
@@ -71,7 +33,7 @@
       "category": "科技",
       "published": "2026-12-29T16:17:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -83,106 +45,120 @@
       "category": "科技",
       "published": "2026-12-29T16:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "0ca2c7e3b876",
+      "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "summary": "SpaceX made Future Ventures&#8217; investors a lot of money。 Now they want more",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-29T19:44:30.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826",
+      "score": 65,
+      "tags": []
+    }
+  ],
+  "AI": [
+    {
+      "id": "c169023a145a",
+      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-29T16:05:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
       "score": 75,
       "tags": []
     },
     {
-      "id": "28c6b3e37611",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "summary": "Megaspeed now faces criminal charges in Singapore",
+      "id": "763a5727c95f",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI will get cheaper to use, and pricier to build, in 2027",
       "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-28T21:24:37.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+      "category": "AI",
+      "published": "2026-12-29T15:45:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+      "score": 75,
+      "tags": []
+    },
+    {
+      "id": "1113fa956d80",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-30T00:02:26.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
       "score": 70,
       "tags": []
     },
     {
-      "id": "4715293ab7d3",
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-      "summary": "Talk softly and carry a smart ring。 Six dictation gadgets for the new year",
+      "id": "299ab4d00e35",
+      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
       "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-28T19:41:10.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675",
+      "category": "AI",
+      "published": "2026-12-28T22:30:28.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
       "score": 70,
-      "tags": []
-    },
-    {
-      "id": "357521da0949",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "summary": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-29T15:00:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "score": 65,
       "tags": []
     }
   ],
   "社会": [
     {
-      "id": "7cc1fd1ec31b",
-      "title": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754827.shtml",
-      "summary": "中新网北京12月25日电(王诗尧)学生在课堂上吃馒头，竟被班主任开出停学一个月的告知单。近日，四川资阳市雁江区教育和体育局发布通报，认定学校停学一个月的处理措施，不符合教育部《中小学教育惩戒规则(试行",
+      "id": "9fa10a04a036",
+      "title": "AI会取代老师吗？",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml",
+      "summary": "智能辅导、智慧课堂、自适应学习……AI正在搭建各种场景渠道，与各个阶段的教育实践深度融合。一方面，AI给教育现代化带来了崭新气象；另一方面，“教师被取代”“学校消失论”等讨论不绝于耳，不免令人忧虑",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-25T08:33:13.000Z",
+      "published": "2026-12-27T23:53:00.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
+      "score": 45,
       "tags": []
     },
     {
-      "id": "f361875b4631",
-      "title": "大学生用AI给AI生成论文降AI率？教授各出奇招引导规范使用AI",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754555.shtml",
-      "summary": "大学生用AI给AI生成论文降AI率",
-      "source": "中新网教育",
+      "id": "add6629e5c1b",
+      "title": "元旦要冻透，雨雪冻雨冰粒落区看这里→",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756971.shtml",
+      "source": "中新网社会",
       "category": "社会",
-      "published": "2026-12-25T01:38:26.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 55,
-      "tags": []
+      "published": "2026-12-29T23:47:56.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "1f60cdda3e7c",
-      "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
-      "summary": "中新网天津12月25日电 (记者 江莹)24日，天津外国语大学国际数智会展产业学院成立大会暨“语见会展·数智未来”产教融合论坛在该校举办。据悉，该学院由天津外国语大学联合政府相关部门、会展场馆、行业协",
-      "source": "中新网教育",
+      "id": "fc965bfb86a1",
+      "title": "今明天北京有大风降温天气 今夜部分地区或现弱降雪",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756968.shtml",
+      "source": "中新网社会",
       "category": "社会",
-      "published": "2026-12-25T14:22:09.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
+      "published": "2026-12-29T23:43:29.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "152fff8cac39",
-      "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754585.shtml",
-      "summary": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》",
-      "source": "中新网教育",
+      "id": "b28a2acd4ec4",
+      "title": "人这一辈子，一定要去一趟悦己的海口！",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756967.shtml",
+      "source": "中新网社会",
       "category": "社会",
-      "published": "2026-12-25T02:23:55.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
+      "published": "2026-12-29T23:43:03.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "eb473feb7681",
-      "title": "五问五答详解《“学位+急需高层次人才培养专项”管理办法（试行）》",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754590.shtml",
-      "summary": "国务院学位委员会办公室(教育部学位管理与研究生教育司)负责人就《“学位+急需高层次人才培养专项”管理办法(试行)》答记者问",
-      "source": "中新网教育",
+      "id": "8ea0049107e2",
+      "title": "2026年度字词 为何指向“人工智能”？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml",
+      "source": "中新网社会",
       "category": "社会",
-      "published": "2026-12-25T02:20:05.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
+      "published": "2026-12-29T23:29:41.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ],
   "开发": [
@@ -234,48 +210,48 @@
   ],
   "财经": [
     {
-      "id": "c3e5a1e87f70",
-      "title": "细节里有温度 2026我们这样走过",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756948.shtml",
+      "id": "c1bcff5e3bf7",
+      "title": "“以旧换新”新目录来了！看看哪些能省钱？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756975.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T16:34:04.000Z",
+      "published": "2026-12-29T23:56:52.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "2e9d571e6785",
-      "title": "企业利润增长14.8%，电子行业利润翻番",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml",
+      "id": "d19d3ae79be4",
+      "title": "规则藏在小字里、清零不提醒 消费积分到底谁说了算？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756974.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T16:26:22.000Z",
+      "published": "2026-12-29T23:55:42.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "ae84af556bfc",
-      "title": "（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml",
+      "id": "31ef85fbf132",
+      "title": "关税调整从哪些方面惠及产业和居民？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756973.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T15:31:35.000Z",
+      "published": "2026-12-29T23:53:24.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "1f55a543d93d",
-      "title": "2026中国跨境电商行业蓝皮书在深首发",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756939.shtml",
+      "id": "b77aaad43f1a",
+      "title": "冰雪游、跨境游持续升温 中转组合航线机票或有“捡漏”机会",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756966.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T15:30:12.000Z",
+      "published": "2026-12-29T23:39:11.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "80a5f6db0b07",
-      "title": "宁夏电网统调装机突破1亿千瓦 新能源装机占比超65%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756938.shtml",
+      "id": "128fc3646183",
+      "title": "2027年“国补”政策来了！买哪些消费品有补贴？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756964.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-29T15:24:26.000Z",
+      "published": "2026-12-29T23:34:27.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
