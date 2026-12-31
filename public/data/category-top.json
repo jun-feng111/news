@@ -1,18 +1,6 @@
 {
   "AI": [
     {
-      "id": "ef3dd68f0378",
-      "title": "Is Kalshi stacked against the little guy?",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-      "summary": "Is Kalshi stacked against the little guy",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-30T18:49:46.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
-      "score": 75,
-      "tags": []
-    },
-    {
       "id": "524361ee2908",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -25,6 +13,18 @@
       "tags": []
     },
     {
+      "id": "ef3dd68f0378",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "summary": "Is Kalshi stacked against the little guy",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-30T18:49:46.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
+      "score": 70,
+      "tags": []
+    },
+    {
       "id": "1113fa956d80",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -33,7 +33,7 @@
       "category": "AI",
       "published": "2026-12-30T00:02:26.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-      "score": 65,
+      "score": 60,
       "tags": []
     }
   ],
@@ -47,7 +47,7 @@
       "category": "科技",
       "published": "2026-12-30T17:05:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
       "category": "科技",
       "published": "2026-12-29T23:23:56.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
-      "score": 70,
+      "score": 65,
       "tags": []
     },
     {
@@ -109,8 +109,26 @@
       "category": "开发",
       "published": "2026-12-30T16:45:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675",
-      "score": 75,
+      "score": 70,
       "tags": []
+    },
+    {
+      "id": "be5627cb0347",
+      "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
+      "url": "https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-31T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/5c/b9/5c7795b68d0b2291609f385f63aa20b9.jpg"
+    },
+    {
+      "id": "689d10e4739f",
+      "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
+      "url": "https://www.infoq.cn/article/sO7irahYBCZD4916Q8iB?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-31T09:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/89/7b/893901976a94bfef8c67d1819389ae7b.jpg"
     },
     {
       "id": "ba502b38a491",
@@ -129,24 +147,6 @@
       "category": "开发",
       "published": "2026-12-30T18:31:13.000Z",
       "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
-    },
-    {
-      "id": "7135abc7e50f",
-      "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
-      "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-30T18:15:58.000Z",
-      "image": "https://static001.infoq.cn/resource/image/b8/yy/b81deb559cdc9e9c27b2c0f4d8a221yy.png"
-    },
-    {
-      "id": "3b2c3c7c9ece",
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
-      "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-30T18:07:40.000Z",
-      "image": "https://static001.infoq.cn/resource/image/4f/94/4f81aa9eaf902d627b4dbe7116d3d594.png"
     }
   ],
   "社会": [
@@ -199,59 +199,59 @@
       "tags": []
     },
     {
-      "id": "e3965b50378c",
-      "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
+      "id": "3c6b4355c00a",
+      "title": "废旧电池如何从千家万户回到生产线？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757717.shtml",
       "source": "中新网社会",
       "category": "社会",
-      "published": "2026-12-30T16:42:47.000Z",
+      "published": "2026-12-31T02:00:39.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ],
   "财经": [
     {
-      "id": "096f9e7020f4",
-      "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
+      "id": "ac3578f5ff7e",
+      "title": "铁路元旦假期运输今日启动",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757703.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-30T17:02:27.000Z",
+      "published": "2026-12-31T01:47:58.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "1964c17c6212",
-      "title": "新年将至 多地年宵花热销 监管护航安心购",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml",
+      "id": "f47ce8f02d4b",
+      "title": "12月31日央行开展9935亿元隔夜逆回购操作",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757687.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-30T15:21:56.000Z",
+      "published": "2026-12-31T01:43:14.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "cd6fa4e5a2dc",
-      "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
+      "id": "b65bcaa1b2e6",
+      "title": "12月31日人民币对美元中间价报6.6988 上调10个基点",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757685.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-30T15:20:28.000Z",
+      "published": "2026-12-31T01:43:06.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "51763788facb",
-      "title": "应对气候变化 中国以务实行动引领全球绿色转型发展",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757614.shtml",
+      "id": "dd8625cbb3a6",
+      "title": "A股开盘：超3000只个股飘绿，三大指数集体低开",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757692.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-30T15:15:32.000Z",
+      "published": "2026-12-31T01:34:39.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "ad1234372be2",
-      "title": "电往东送，厂往西来：内蒙古想把绿电变成产业",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757606.shtml",
+      "id": "492b0c6e2536",
+      "title": "看中国经济三本账：读懂韧性与活力",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757693.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-30T15:08:53.000Z",
+      "published": "2026-12-31T01:31:35.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
