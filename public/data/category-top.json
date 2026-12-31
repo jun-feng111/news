@@ -113,43 +113,79 @@
       "tags": []
     },
     {
-      "id": "be5627cb0347",
-      "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
-      "url": "https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM?utm_source=rss&amp;utm_medium=article",
+      "id": "edac9717d75f",
+      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+      "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-31T10:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/5c/b9/5c7795b68d0b2291609f385f63aa20b9.jpg"
+      "published": "2026-12-31T18:08:15.000Z",
+      "image": "https://static001.infoq.cn/resource/image/e0/c0/e0a074d5103dc71df41b0feb483513c0.jpg"
     },
     {
-      "id": "689d10e4739f",
-      "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
-      "url": "https://www.infoq.cn/article/sO7irahYBCZD4916Q8iB?utm_source=rss&amp;utm_medium=article",
+      "id": "c56581fa8cde",
+      "title": "一个视频，了解软件工厂、前沿软件工程，和 Kiro 最新发布",
+      "url": "https://www.infoq.cn/video/YMwpz8oZa6auBxYfZC7i?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-31T09:00:00.000Z",
-      "image": "https://static001.infoq.cn/resource/image/89/7b/893901976a94bfef8c67d1819389ae7b.jpg"
-    },
-    {
-      "id": "ba502b38a491",
-      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-30T20:30:14.000Z",
-      "image": "https://static001.infoq.cn/resource/image/d5/78/d536068654278e5131729d35c9f23378.png"
-    },
-    {
-      "id": "29b897bc8707",
-      "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
-      "url": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-30T18:31:13.000Z",
+      "published": "2026-12-31T17:54:12.000Z",
       "image": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg"
+    },
+    {
+      "id": "80693e7435c0",
+      "title": "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续",
+      "url": "https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-31T17:23:50.000Z",
+      "image": "https://static001.infoq.cn/resource/image/10/f9/106e02d22410e69ee94781e0726dbcf9.png"
+    },
+    {
+      "id": "5c99d4c1c03e",
+      "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
+      "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2026-12-31T16:30:43.000Z",
+      "image": "https://static001.infoq.cn/resource/image/56/c9/56b8fe1e9bf415227215be3f342711c9.png"
     }
   ],
   "社会": [
+    {
+      "id": "6e6da653f901",
+      "title": "东林“参天”模型填补林业类教育教学大模型空白",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756583.shtml",
+      "summary": "中新网哈尔滨12月29日电 (勾婉婷)东北林业大学29日对外发布消息，该校林学、林业工程两个“双一流”学科大模型成功入选国家智慧教育平台。该校以两个学科模式为“双支柱”统筹构建的“参天”林业综合教育教",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-29T07:17:31.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 60,
+      "tags": []
+    },
+    {
+      "id": "393f96ca712b",
+      "title": "华南农业大学成立岭南茶学院 四院士领衔学术委员会",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756557.shtml",
+      "summary": "中新网广州12月29日电 (许青青 费思迎)华南农业大学28日成立岭南茶学院。该学院将依托华农园艺学院建设，以岭南茶产业需求为导向，集聚园艺、食品、设计、人工智能、植物保护、管理等多学科力量",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-29T06:54:36.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
+      "tags": []
+    },
+    {
+      "id": "8d756e886be8",
+      "title": "复旦大学虹桥医学创新园区开工 一期工程将在2030年底初步建成",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756587.shtml",
+      "summary": "中新网上海12月29日电 (记者 陈静)复旦大学虹桥医学创新园区(下称：虹桥医学创新园区)项目28日破土动工，一期工程率先布局科研与公共平台、教学支撑和生活配套三大集群，共计10个项目，将在2030年",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-29T07:30:06.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 50,
+      "tags": []
+    },
     {
       "id": "03b66f3effb9",
       "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
@@ -173,85 +209,52 @@
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
-    },
-    {
-      "id": "9fa10a04a036",
-      "title": "AI会取代老师吗？",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml",
-      "summary": "智能辅导、智慧课堂、自适应学习……AI正在搭建各种场景渠道，与各个阶段的教育实践深度融合。一方面，AI给教育现代化带来了崭新气象；另一方面，“教师被取代”“学校消失论”等讨论不绝于耳，不免令人忧虑",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-27T23:53:00.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 45,
-      "tags": []
-    },
-    {
-      "id": "076539ffb42e",
-      "title": "我国拟修法保障高素质专业化教师队伍建设",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755804.shtml",
-      "summary": "12月28日，教师法修订草案提请十四届全国人大常委会第二十六次会议初次审议。修改教师法有助于以法治力量推动培养造就高素质专业化教师队伍，对推进教育公平与质量提升、筑牢教育强国建设根基具有重要意义",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-28T02:16:15.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "id": "3c6b4355c00a",
-      "title": "废旧电池如何从千家万户回到生产线？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757717.shtml",
-      "source": "中新网社会",
-      "category": "社会",
-      "published": "2026-12-31T02:00:39.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ],
   "财经": [
     {
-      "id": "ac3578f5ff7e",
-      "title": "铁路元旦假期运输今日启动",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757703.shtml",
+      "id": "ac4185aebea0",
+      "title": "从闲置院落到产业车间 湖南安仁激活乡村产业新空间",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758072.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T01:47:58.000Z",
+      "published": "2026-12-31T10:12:54.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "f47ce8f02d4b",
-      "title": "12月31日央行开展9935亿元隔夜逆回购操作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757687.shtml",
+      "id": "564b781203a8",
+      "title": "川滇交界西昭高速2027年元旦零时通车试运行",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758071.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T01:43:14.000Z",
+      "published": "2026-12-31T10:11:55.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "b65bcaa1b2e6",
-      "title": "12月31日人民币对美元中间价报6.6988 上调10个基点",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757685.shtml",
+      "id": "a615d8f4feb2",
+      "title": "从世博会举办地到“世界会客厅” 上海浦东世博区域将加快集聚国际组织",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758067.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T01:43:06.000Z",
+      "published": "2026-12-31T10:10:25.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "dd8625cbb3a6",
-      "title": "A股开盘：超3000只个股飘绿，三大指数集体低开",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757692.shtml",
+      "id": "5e4433ee316c",
+      "title": "（年终特稿）A股2026年红盘收官 机构看好明年走势",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758066.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T01:34:39.000Z",
+      "published": "2026-12-31T10:08:37.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "492b0c6e2536",
-      "title": "看中国经济三本账：读懂韧性与活力",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757693.shtml",
+      "id": "2fbd72ad36b7",
+      "title": "那些让你红了眼眶的热搜，都在这份2026年度报告里",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758056.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T01:31:35.000Z",
+      "published": "2026-12-31T09:37:07.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
