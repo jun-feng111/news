@@ -9,7 +9,7 @@
       "category": "AI",
       "published": "2026-12-31T19:27:58.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
-      "score": 80,
+      "score": 75,
       "tags": []
     },
     {
@@ -21,19 +21,7 @@
       "category": "AI",
       "published": "2026-12-31T18:30:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "524361ee2908",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "summary": "How to get the AI pop-ups in your Google Docs to go away",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-30T15:27:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
-      "score": 70,
+      "score": 65,
       "tags": []
     },
     {
@@ -51,6 +39,18 @@
   ],
   "科技": [
     {
+      "id": "d9273e7d9662",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "summary": "The government squeezes in one more startup stake before 2027",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2027-01-01T00:27:13.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
+      "score": 70,
+      "tags": []
+    },
+    {
       "id": "321337058073",
       "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
       "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
@@ -59,7 +59,7 @@
       "category": "科技",
       "published": "2026-12-31T18:13:23.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -97,18 +97,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712",
       "score": 65,
       "tags": []
-    },
-    {
-      "id": "163c6d38126b",
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-      "summary": "Treating yourself after the holidays。 How Oura Ring 5 and RingConn Gen 3 compare",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-30T15:43:18.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?resize=1200,900",
-      "score": 55,
-      "tags": []
     }
   ],
   "开发": [
@@ -125,40 +113,40 @@
       "tags": []
     },
     {
-      "id": "91a73ee94a60",
-      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&amp;utm_medium=article",
+      "id": "6810afe94f80",
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-31T22:53:46.000Z",
-      "image": "https://static001.infoq.cn/resource/image/10/83/1039e9a132f514f2d10afcfd918d8783.png"
+      "published": "2027-01-01T12:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/f2/ed/f2cb4b171f56d317eca8af79459b77ed.jpg"
     },
     {
-      "id": "ccc5a97519cd",
-      "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
-      "url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&amp;utm_medium=article",
+      "id": "1dfd197b0b0f",
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-31T22:44:34.000Z",
-      "image": "https://static001.infoq.cn/resource/image/64/c3/641e7490yy12f0ef9bb26ff06dbab4c3.png"
+      "published": "2027-01-01T11:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/7y/c3/7yy6a0a5ee19afe48yy6ba748d9490c3.jpg"
     },
     {
-      "id": "ecaea7e56115",
-      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
-      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&amp;utm_medium=article",
+      "id": "2fa3aa085e1d",
+      "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
+      "url": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-31T19:18:43.000Z",
-      "image": "https://static001.infoq.cn/resource/image/87/1a/8738945bfe0605570ec312cb72102e1a.png"
+      "published": "2027-01-01T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/7c/19/7cb1f619630eb4e8067c17a1e733c219.jpg"
     },
     {
-      "id": "157c92c01215",
-      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&amp;utm_medium=article",
+      "id": "78b8007dc692",
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&amp;utm_medium=article",
       "source": "InfoQ中文",
       "category": "开发",
-      "published": "2026-12-31T19:18:24.000Z",
-      "image": "https://static001.infoq.cn/resource/image/26/63/26eded4341d939ea313d2950276c7863.jpg"
+      "published": "2027-01-01T00:12:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/10/46/10cc76b5273af36618d625cf54607a46.png"
     }
   ],
   "社会": [
@@ -172,6 +160,18 @@
       "published": "2026-12-29T07:17:31.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 60,
+      "tags": []
+    },
+    {
+      "id": "41ad01b8cc97",
+      "title": "2027年面向港澳台招收研究生工作将于近期启动 国台办介绍情况",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-30/10757093.shtml",
+      "summary": "12月30日，国务院台办举行例行新闻发布会。有记者问，据悉，2027年面向港澳台招收研究生工作将于近期启动，请介绍有关情况",
+      "source": "中新网教育",
+      "category": "社会",
+      "published": "2026-12-30T02:55:43.000Z",
+      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
+      "score": 55,
       "tags": []
     },
     {
@@ -209,64 +209,52 @@
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
       "score": 50,
       "tags": []
-    },
-    {
-      "id": "e3a0390349a2",
-      "title": "赛场对接82万余个岗位 湖南职规赛选手开启国赛备战",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755849.shtml",
-      "summary": "中新网长沙12月28日电 (唐小晴 庹炼)12月25日至26日，第四届湖南省大学生职业规划大赛省级决赛现场赛在湖南农业大学举行，30名参赛教师、175名参赛学生同台竞技，角逐全国大赛入场券。27日，国",
-      "source": "中新网教育",
-      "category": "社会",
-      "published": "2026-12-28T03:07:29.000Z",
-      "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
-      "tags": []
     }
   ],
   "财经": [
     {
-      "id": "4f0ffc096d2d",
-      "title": "国产商用飞机C909和C919载客超5000万人次",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+      "id": "d11b32058a49",
+      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758432.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T15:21:27.000Z",
+      "published": "2027-01-01T05:35:06.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "f9583e5102b9",
-      "title": "北京海淀与海南儋州签署合作备忘录 推进价格认定跨区域业务合作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758241.shtml",
+      "id": "2af90bcc3e23",
+      "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758390.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T13:56:57.000Z",
+      "published": "2027-01-01T04:03:02.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "c373a8df3aef",
-      "title": "从秀场到工厂 山东机器人加速“打卡上班”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
+      "id": "a00a23453e7e",
+      "title": "三峡枢纽2026年通过量达1.64亿吨",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758381.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T13:56:01.000Z",
+      "published": "2027-01-01T03:55:48.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "044114fc6306",
-      "title": "铂智家族·2026年度用车报告",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758134.shtml",
+      "id": "0e92dfbcd8e5",
+      "title": "元旦假期第一天 全国铁路预计发送旅客1888万人次",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758374.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T13:52:15.000Z",
+      "published": "2027-01-01T03:29:14.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "31c6dbb6657f",
-      "title": "中国首个海洋油气装备制造“智能工厂”码头获批口岸对外开放",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758231.shtml",
+      "id": "9e1a5b5ac85a",
+      "title": "习近平主席新年贺词里的数字",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758314.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2026-12-31T13:46:51.000Z",
+      "published": "2027-01-01T03:12:03.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
