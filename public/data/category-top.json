@@ -1,4 +1,54 @@
 {
+  "AI": [
+    {
+      "id": "6399d2c29093",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-31T19:27:58.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "score": 80,
+      "tags": []
+    },
+    {
+      "id": "cc29d2aa4a16",
+      "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-31T18:30:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "524361ee2908",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "How to get the AI pop-ups in your Google Docs to go away",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-30T15:27:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+      "score": 70,
+      "tags": []
+    },
+    {
+      "id": "ef3dd68f0378",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "summary": "Is Kalshi stacked against the little guy",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-30T18:49:46.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
+      "score": 65,
+      "tags": []
+    }
+  ],
   "科技": [
     {
       "id": "321337058073",
@@ -14,14 +64,14 @@
     },
     {
       "id": "c7326540fa3b",
-      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "summary": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "summary": "The next wave of fusion power startups promises to do it cheaper and faster",
       "source": "TechCrunch",
       "category": "科技",
       "published": "2026-12-31T16:10:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -33,7 +83,7 @@
       "category": "科技",
       "published": "2026-12-31T16:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -58,44 +108,6 @@
       "published": "2026-12-30T15:43:18.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?resize=1200,900",
       "score": 55,
-      "tags": []
-    }
-  ],
-  "AI": [
-    {
-      "id": "ef3dd68f0378",
-      "title": "Is Kalshi stacked against the little guy?",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-      "summary": "Is Kalshi stacked against the little guy",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-30T18:49:46.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "524361ee2908",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "summary": "How to get the AI pop-ups in your Google Docs to go away",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-30T15:27:00.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
-      "score": 70,
-      "tags": []
-    },
-    {
-      "id": "1113fa956d80",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "summary": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-30T00:02:26.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-      "score": 60,
       "tags": []
     }
   ],
