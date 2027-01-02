@@ -9,7 +9,7 @@
       "category": "AI",
       "published": "2027-01-01T18:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -47,7 +47,7 @@
       "category": "科技",
       "published": "2027-01-01T17:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
       "category": "科技",
       "published": "2027-01-01T19:01:50.000Z",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -71,7 +71,7 @@
       "category": "科技",
       "published": "2027-01-01T17:01:02.000Z",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
-      "score": 75,
+      "score": 70,
       "tags": []
     },
     {
@@ -83,7 +83,7 @@
       "category": "科技",
       "published": "2027-01-01T00:27:13.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
-      "score": 70,
+      "score": 65,
       "tags": []
     },
     {
@@ -149,19 +149,28 @@
       "tags": []
     },
     {
-      "id": "03b66f3effb9",
-      "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
-      "summary": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办",
+      "id": "a96d65040f7b",
+      "title": "国家高等教育智慧教育平台2.0正式发布",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
+      "summary": "昨天(29日)，教育部正式发布国家高等教育智慧教育平台2。0，为高等教育人才培养模式改革提供有力数智支撑",
       "source": "中新网教育",
       "category": "社会",
-      "published": "2026-12-28T07:37:08.000Z",
+      "published": "2026-12-29T23:26:22.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png",
-      "score": 50,
+      "score": 45,
       "tags": []
     }
   ],
   "开发": [
+    {
+      "id": "ac398a64e1a0",
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&amp;utm_medium=article",
+      "source": "InfoQ中文",
+      "category": "开发",
+      "published": "2027-01-02T10:00:00.000Z",
+      "image": "https://static001.infoq.cn/resource/image/b2/3f/b28a468cf67b540ab7dfc99631130c3f.jpg"
+    },
     {
       "id": "6810afe94f80",
       "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
@@ -197,61 +206,52 @@
       "category": "开发",
       "published": "2027-01-01T00:12:00.000Z",
       "image": "https://static001.infoq.cn/resource/image/10/46/10cc76b5273af36618d625cf54607a46.png"
-    },
-    {
-      "id": "91a73ee94a60",
-      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&amp;utm_medium=article",
-      "source": "InfoQ中文",
-      "category": "开发",
-      "published": "2026-12-31T22:53:46.000Z",
-      "image": "https://static001.infoq.cn/resource/image/10/83/1039e9a132f514f2d10afcfd918d8783.png"
     }
   ],
   "财经": [
     {
-      "id": "2fae4ffac386",
-      "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+      "id": "a05f3ec64d1b",
+      "title": "地面低空太空三层布局 长春新一代通信网迭代成型",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758859.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2027-01-01T15:48:13.000Z",
+      "published": "2027-01-02T02:09:28.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "8d4f4ee8e4c3",
-      "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+      "id": "d43ff73c63c4",
+      "title": "海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2027-01-01T13:31:38.000Z",
+      "published": "2027-01-02T02:06:14.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "3f925ff95d11",
-      "title": "云南算力聚合平台上线 助力AI产业发展",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+      "id": "03a07dea7688",
+      "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2027-01-01T13:28:02.000Z",
+      "published": "2027-01-02T01:19:39.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "2d94afbc4cfe",
-      "title": "2026年杭州二手房网签约8.79万套",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758762.shtml",
+      "id": "7126e0183875",
+      "title": "1月5日起国内航线燃油附加费将下调 买春运机票最多降低60元",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758824.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2027-01-01T13:26:50.000Z",
+      "published": "2027-01-02T01:09:08.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     },
     {
-      "id": "bd318cfa9deb",
-      "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml",
+      "id": "c96669fafd6b",
+      "title": "“沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml",
       "source": "中新网财经",
       "category": "财经",
-      "published": "2027-01-01T12:43:31.000Z",
+      "published": "2027-01-01T22:32:51.000Z",
       "image": "https://www.chinanews.com.cn/fileftp/2025/07/2025-07-17/U947P4T47D55580F24532DT20250717134135.png"
     }
   ]
